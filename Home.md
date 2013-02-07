@@ -1,5 +1,7 @@
 #### DBpedia information Extraction Framework
 
+(copied from DBpedia spotlight #TODO adapt for DBpedia)
+
 If you are a **user**, you may want to check:
 * 
 
