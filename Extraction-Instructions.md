@@ -1,6 +1,6 @@
 ## Download
 
-    $git clone git://github.com/dbpedia/extraction-framework.git
+    $ git clone git://github.com/dbpedia/extraction-framework.git
 
 ## Dump-Based Extraction
 
