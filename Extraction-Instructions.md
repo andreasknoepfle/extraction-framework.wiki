@@ -1,3 +1,7 @@
+## Download
+
+    $git clone git://github.com/dbpedia/extraction-framework.git
+
 ## Dump-Based Extraction
 
 In the root directory run the following commands
