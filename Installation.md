@@ -1,4 +1,4 @@
-# Dump-Based Extraction
+## Dump-Based Extraction
 
 In the root directory run the following commands
 
