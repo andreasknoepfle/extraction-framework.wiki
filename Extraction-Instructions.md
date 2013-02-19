@@ -49,3 +49,9 @@ To download a fresh copy of the DBpedia ontology from the mappings wiki, use the
     $ cd ../core
     $ ../run download-ontology
 
+## Server Module
+TODO
+## Live Module
+TODO
+## Wiktionary Module
+TODO
