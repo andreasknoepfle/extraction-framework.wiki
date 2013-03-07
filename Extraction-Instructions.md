@@ -40,7 +40,9 @@ Then you need to cd to dump/ and call
 
 This should import all the templates into the MySQL tables. 
 
-To set up the local Wikipedia instance you have to use the modified MediaWiki code from here: https://github.com/dbpedia/dbpedia/tree/master/abstractExtraction and configure it to listen to the URL from [here](https://github.com/dbpedia/extraction-framework/blob/master/core/src/main/scala/org/dbpedia/extraction/mappings/AbstractExtractor.scala#L38)
+To set up the local Wikipedia instance you have to use the modified MediaWiki code from here: https://github.com/dbpedia/extraction-framework/tree/master/dump/src/main/mediawiki and configure it to listen to the URL from [here](https://github.com/dbpedia/extraction-framework/blob/master/core/src/main/scala/org/dbpedia/extraction/mappings/AbstractExtractor.scala#L38)
+
+See http://wiki.dbpedia.org/AbstractExtraction for a few more details. TODO: move content from that page here.
 
 ## Core Module
 ### Download Ontology
