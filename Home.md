@@ -1,9 +1,11 @@
 #### DBpedia information Extraction Framework
 
-(copied from DBpedia spotlight #TODO adapt for DBpedia)
+<p align="center">[[http://wiki.dbpedia.org/images/dbpedia_logo.png]]</p>
+
+*DBpedia* is a crowd-sourced community effort to extract structured information from Wikipedia and to make this information available on the Web. DBpedia allows you to make sophisticated queries against Wikipedia, and to link other data sets on the Web to Wikipedia data. We hope this will make it easier for the amazing amount of information in Wikipedia to be used in new and interesting ways, and that it might inspire new mechanisms for navigating, linking, and improving the encyclopedia itself.
 
 If you are a **user**, you may want to check:
-* 
+* a few [DBpedia applications](http://wiki.dbpedia.org/Applications).
 
 If you are a **developer**:
 * Some [extraction instructions](wiki/Extraction-Instructions)
