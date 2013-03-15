@@ -16,6 +16,10 @@ If you are a **developer**:
 If you are a **researcher**:
 * [Publications](http://wiki.dbpedia.org/Publications)
 
+If you are a GSoC student
+* [DBpedia GSoC 2013 page](gsoc)
+* [[Warm-up-tasks]]
+
 ## Support and Feedback
 The best way to get help with DBpedia is to send a message to our [discussion mailing list](https://lists.sourceforge.net/lists/listinfo/dbpedia-discussion) at *dbpedia-discussion@lists.sourceforge.net* or our [developers mailing list](https://lists.sourceforge.net/lists/listinfo/dbpedia-developers) at *dbpedia-developers@lists.sourceforge.net*.
 
