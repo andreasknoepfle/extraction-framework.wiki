@@ -1,4 +1,3 @@
-#### DBpedia information Extraction Framework
 
 <p style="float:left;">[[http://wiki.dbpedia.org/images/dbpedia_logo.png]]</p>
 
