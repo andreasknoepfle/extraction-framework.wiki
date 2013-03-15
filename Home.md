@@ -17,7 +17,7 @@ If you are a **researcher**:
 * [Publications](http://wiki.dbpedia.org/Publications)
 
 If you are a GSoC student
-* [DBpedia GSoC 2013](wiki/gsoc)
+* [DBpedia GSoC 2013](wiki/Google-Summer-of-Code)
 * [[Warm-up-tasks]]
 
 ## Support and Feedback
