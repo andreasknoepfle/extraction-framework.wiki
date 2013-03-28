@@ -1,71 +1,6 @@
-Google Summer of Code
+# Google Summer of Code / joint proposal for DBpedia & DBpedia Spotlight
 
-(joint proposal for \
-DBpedia and DBpedia Spotlight )
-
-TIMELINE
-========
-
-Mo, March 25th: This document will be moved to
-[http://wiki.dbpedia.org/gsoc2013](http://wiki.dbpedia.org/gsoc2013/ideas/)
-
-Fri, March 29th, 19:00, UTC+0: Deadline for submission at Google Melange
-
-TODO
-====
-
-1.  help expand the introduction section
-2.  add ideas in the idea section
-3.  add comments to this document
-4.  add yourself as mentor
-
-[TIMELINE](#h.osdbypxuylck)
-
-[TODO](#h.wt4r323g45a5)
-
-[Introduction](#h.p7xc5fl8aavi)
-
-[GSoC-2013 Ideas](#h.45tme72vlbn5)
-
-[DBpedia Ideas](#h.uzchvnwfd7sh)
-
-[Mapping service from Wikidata properties to DBpedia
-ontology](#h.p4bbf2h70ksz)
-
-[Extend infobox mapping syntax](#h.1to9s8dofzgz)
-
-[Continuous extraction](#h.woeutmwb2lj0)
-
-[I18n data fusion](#h.5yjqt3uhwton)
-
-[Type inference to extend coverage](#h.nojbhc7j1i1j)
-
-[Design a better / interactive display page](#h.vy70knocbljj)
-
-[Ontology consistency check](#h.qz7q6jl3sgh)
-
-[Wiktionary2RDF Assistance GUI (also any other MediaWiki, e.g.
-TravelWiki)](#h.m1778o47h5gv)
-
-[Massive extraction of triples from MediaWikis](#h.h72z15bbft87)
-
-[Crowdsource tests and extraction rules](#h.l21mlbwd2xie)
-
-[DBpedia Spotlight Ideas](#h.tgws3on9vgor)
-
-[Generalize input formats and add support for Google mention
-corpus](#h.2bfzkl9v8p3v)
-
-[Efficient graph-based disambiguation and general performance
-improvements](#h.1ubj5vijpss1)
-
-[Prerequisites](#h.2qpv65wbac27)
-
-[Mentors (alphabetically)](#h.tsmjjneqkik8)
-
-[More Information](#h.9tfocihs7269)
-
-Introduction
+## Introduction
 ============
 
 Almost every major Web company has now announced their work on a
@@ -102,8 +37,7 @@ Identifiers and data provided by
 [DBpedia](http://wtlab.um.ac.ir/parameters/wtlab/filemanager/LD_resources/other/eswc2009-bbc-dbpedia.pdf)
 was greatly involved in creating this knowledge graph.
 
-Furthermore, Watson used DBpedia in the Jeopardy challenge.
-^[[a]](#cmnt1)^
+Furthermore, [Watson used DBpedia in the Jeopardy challenge.](http://www.aaai.org/Magazine/Watson/watson.php)
 
 [DBpedia Spotlight](http://spotlight.dbpedia.org/) is an open source
 (Apache license) text annotation tool that connects text to Linked Data
@@ -124,10 +58,6 @@ too!
 
 GSoC-2013 Ideas
 ===============
-
-will be moved to
-[http://wiki.dbpedia.org/gsoc2013/ideas/](http://wiki.dbpedia.org/gsoc2013/ideas/)
-later
 
 DBpedia Ideas
 -------------
@@ -163,7 +93,7 @@ Depending on the work load (d) could be omitted from the deliverables.
 
 mentors: Dimitris, Marco
 
-### Continuous extraction^[[b]](#cmnt2)^
+### Continuous extraction
 
 Make the extraction framework always check for an available new dump,
 download it, extract it and update the static version of DBpedia.
@@ -222,8 +152,6 @@ Merge data from across different DBpedia / Wikipadia language editions.
 See [this
 paper](http://www.wiwiss.fu-berlin.de/en/institute/pwo/bizer/research/publications/Mendes-Muehleisen-Bizer-Sieve-LWDM2012.pdf)
 for more details.
-
-![image](images/image00.png)
 
 mentors: (Pablo?), (DImitris?)
 
@@ -387,7 +315,7 @@ One of the results of last year’s GSoC is an implementation of
 graph-based disambiguation. You would integrate this implementation with
 the existing database-backed backend in an efficient manner. Further,
 you would benchmark and optimize the general annotation time
-performance.^[[e]](#cmnt5)^
+performance.
 
 Prerequisites
 =============
@@ -500,7 +428,8 @@ More Information
     a[template
     application](http://wiki.dbpedia.org/spotlight/gsoc2012/apply) for
     you.
-6.  DBpedia
+
+#### DBpedia
 
 1.  [publications](http://dbpedia.org/Publications)
 2.  Documentation: DBpedia ([public
@@ -516,7 +445,7 @@ More Information
 7.  [Our developers mailing list
     archives](http://lists.sourceforge.net/mailman/listinfo/dbpedia-developers)
 
-7.  DBpedia Spotlight
+#### DBpedia Spotlight
 
 1.  [Our
     publications](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/publications)
@@ -529,38 +458,3 @@ More Information
     archives](http://sourceforge.net/mailarchive/forum.php?forum_name=dbp-spotlight-users)
 6.  [Our developers mailing list
     archives](http://sourceforge.net/mailarchive/forum.php?forum_name=dbp-spotlight-developers)
-
-[[a]](#cmnt_ref1)Sebastian Hellmann:
-
-Todo: add reference link
-
-* * * * *
-
-Jona Christopher Sahnwaldt:
-
-http://www.aaai.org/Magazine/Watson/watson.php
-
-[[b]](#cmnt_ref2)Sebastian Hellmann:
-
-this doesn't sound like a 5000 USD task, yet
-
-* * * * *
-
-Jona Christopher Sahnwaldt:
-
-I extended it. What do you think? Is it too long?
-
-[[c]](#cmnt_ref3)Marco Fossati:
-
-already pointed out above:
-
-Pohl, Gangemi and Palmero Aprosio
-
-[[d]](#cmnt_ref4)Jona Christopher Sahnwaldt:
-
-Too long? Let me know and I'll shorten it.
-
-[[e]](#cmnt_ref5)Joachim Daiber:
-
-Both of these together would make 1 GSoC project supervised be me, Max
-and Pablo.
