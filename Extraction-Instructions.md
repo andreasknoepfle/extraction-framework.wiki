@@ -44,6 +44,8 @@ To set up the local Wikipedia instance you have to use the modified MediaWiki co
 
 See http://wiki.dbpedia.org/AbstractExtraction for a few more details. TODO: move content from that page here.
 
+See https://github.com/dbpedia/extraction-framework/wiki/Dbpedia-Abstract-Extraction--Step-by-step for Step by step approach.
+
 ## Core Module
 ### Download Ontology
 To download a fresh copy of the DBpedia ontology from the mappings wiki, use the following commands
