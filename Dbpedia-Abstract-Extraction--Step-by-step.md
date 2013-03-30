@@ -1,9 +1,9 @@
 **Software Requirement-**
-Mysql
-PHP with xml and apc
-Scala
-Maven
-MediaWiki
+Mysql,
+PHP with xml and apc,
+Scala,
+Maven,
+MediaWiki,
 
 **Steps to be followed-**
 
