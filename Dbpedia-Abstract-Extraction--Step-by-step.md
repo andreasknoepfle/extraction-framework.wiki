@@ -99,7 +99,7 @@ Configure your mediawiki directory as web-directory by adding configuration info
 **“**
 
 
-Step 6- Check if MediaWiki and php configuration is proper or not?
+**Step 6- Check if MediaWiki and php configuration is proper or not?**
 Now fire the url at your browserhttp://machine/mediawiki/api.php?uselang=en
 
 If you get some usages instructions at you browser than mediawiki configuration has no issue. Skip every thing below for this step and Go to next step.
