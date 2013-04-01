@@ -33,13 +33,14 @@ With the part after ```uri-policy.```, each URI policy gets a unique name - in t
 
 ## Formats
 
-The format configuration lines define which files should be written and which RDF format (N-Triples, N-Quads, etc.), URI policy and compression they use.
+The format configuration lines define which files are written and which RDF format (N-Triples, N-Quads, etc.), URI policy and compression they use.
 
-The part after ```format.``` is the file suffix. If the last part of the suffix is ```.gz``` or ```.bz2```, the file will be compressed using gzip or gzip2. Other parts of the suffix. e.g. ```.nt``` or ```.ttl```, have no meaning for the configuration.
+The part after ```format.``` is the file suffix. If the last part of the suffix is ```.gz``` or ```.bz2```, the file will be compressed using gzip or gzip2. Other parts of the suffix. e.g. ```.nt``` or ```.ttl```, have no meaning for the configuration, but should match the given RDF format.
 
-The value of a ```format.``` property has two parts: RDF format and URI policy.
+The value of a ```format.``` property has two parts: RDF format and URI policy. If no URI policy is given, the default policies are used: IRIs with generic domains, no xml-safe predicates.
+
+### Examples for complete lines
 
     format.nt.gz=n-triples;uri-policy.uri
-    format.nq.gz=n-quads;uri-policy.uri
-    format.ttl.gz=turtle-triples;uri-policy.iri
-    format.tql.gz=turtle-quads;uri-policy.iri
+
+means that extracted triples/quads are written to files with suffix ```.nt.gz``` as RDF N-Triples and URI policy ```uri-policy.uri```. It is an error if no URI policy with this name exists.
