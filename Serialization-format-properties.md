@@ -4,7 +4,7 @@ This page explains the meaning of lines starting with ```uri-policy.``` and ```f
  
 ## URI policies
 
-URI policies modify the URI serialization format in three ways (as of April 2013 - there may be more the future):
+URI policies modify the URI serialization format in three ways (as of April 2013 - there may be more in the future):
 
 1. ```uri```: Write URIs, not IRIs. IRIs are the default.
 1. ```generic```: Use the _generic_ DBpedia domain, i.e. http://dbpedia.org/... instead of _local_ DBpedia domains like http://de.dbpedia.org/... _Local_ domains are the default.
@@ -29,9 +29,15 @@ means that the ```uri``` and ```generic``` policies should be applied to URIs in
     uri-policy.uri=uri:en; generic:en; xml-safe-predicates:*
     uri-policy.iri=generic:en; xml-safe-predicates:*
 
-With the part after ```uri-policy.```, each URI policy gets a unique name - in this case, ```uri-policy.uri``` and ```uri-policy.iri```. These names can be used in the format configuration lines.
+With the part after ```uri-policy.```, each URI policy gets a unique name - in this case, ```uri-policy.uri``` and ```uri-policy.iri```. These URI policy names can be used in the format configuration lines. See below.
 
 ## Formats
+
+The format configuration lines define which files should be written and which RDF format (N-Triples, N-Quads, etc.), URI policy and compression they use.
+
+The part after ```format.``` is the file suffix. If the last part of the suffix is ```.gz``` or ```.bz2```, the file will be compressed using gzip or gzip2. Other parts of the suffix. e.g. ```.nt``` or ```.ttl```, have no meaning for the configuration.
+
+The value of a ```format.``` property has two parts: RDF format and URI policy.
 
     format.nt.gz=n-triples;uri-policy.uri
     format.nq.gz=n-quads;uri-policy.uri
