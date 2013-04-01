@@ -1,0 +1,39 @@
+This page explains the meaning of lines starting with ```uri-policy.``` and ```format.``` in extraction configuration files like [extraction.default.properties](https://github.com/dbpedia/extraction-framework/blob/master/dump/extraction.default.properties).
+
+**Note**: Unless otherwise noted, in this text the term _URI_ also includes _IRI_.
+ 
+## URI policies
+
+URI policies modify the URI serialization format in three ways (as of April 2013 - there may be more the future):
+
+1. ```uri```: Write URIs, not IRIs. IRIs are the default.
+1. ```generic```: Use the _generic_ DBpedia domain, i.e. http://dbpedia.org/... instead of _local_ DBpedia domains like http://de.dbpedia.org/... _Local_ domains are the default.
+1. ```xml-safe```: Make predicate URIs safe for use in RDF/XML by adding an underscore at the end of URIs that could otherwise not be serialized as predicates in RDF/XML. Only makes sense for the predicate position, i.e. ```xml-safe-predicates```.
+
+By appending one of ```-subjects```, ```-predicates```, ```-objects```, ```-datatypes``` or ```-contexts``` to a policy name, the user can specify to which URIs in a triple/quad the policy should be applied. If no suffix is given, the policy is applied to **all** URIs.
+
+URI policy names like ```xml-safe-predicates``` are used as keys, while their values specify for which languages a policy should be used. An asterisk ```*``` means that a policy is used for **all** languages. **Note**: One cannot use the article-count ranges and the _@mappings_ keyword that specify sets of languages in other DBpedia configuration arguments.
+
+### Examples for key-value-pairs
+
+    xml-safe-predicates:*
+
+means that the ```xml-safe``` policy should be applied for **all** languages, but only to **predicate** URIs, not to subjects etc.
+
+    uri:en; generic:en
+
+means that the ```uri``` and ```generic``` policies should be applied to URIs in **all** triple/quad positions, but only for language **en**. In other words, English DBpedia quads are serialized using the **generic** domain and **URIs** (not IRIs), e.g. http://dbpedia.org/resource/%C3%85hus, while all other languages use the default policies, namely **local** domains and **IRIs** (not URIs), e.g. http://de.dbpedia.org/resource/Åhus.
+
+### Examples for complete lines
+
+    uri-policy.uri=uri:en; generic:en; xml-safe-predicates:*
+    uri-policy.iri=generic:en; xml-safe-predicates:*
+
+With the part after ```uri-policy.```, each URI policy gets a unique name - in this case, ```uri-policy.uri``` and ```uri-policy.iri```. These names can be used in the format configuration lines.
+
+## Formats
+
+    format.nt.gz=n-triples;uri-policy.uri
+    format.nq.gz=n-quads;uri-policy.uri
+    format.ttl.gz=turtle-triples;uri-policy.iri
+    format.tql.gz=turtle-quads;uri-policy.iri
