@@ -37,10 +37,12 @@ The format configuration lines define which files are written and which RDF form
 
 The part after ```format.``` is the file suffix. If the last part of the suffix is ```.gz``` or ```.bz2```, the file will be compressed using gzip or gzip2. Other parts of the suffix. e.g. ```.nt``` or ```.ttl```, have no meaning for the configuration, but should match the given RDF format.
 
-The value of a ```format.``` property has two parts: RDF format and URI policy. If no URI policy is given, the default policies are used: IRIs with generic domains, no xml-safe predicates.
+The value of a ```format.``` property has two parts: RDF format and URI policy.
+
+If no URI policy is given, the default policies are used: IRIs with generic domains, no xml-safe predicates. It is an error if the URI policy name is not defined in the current settings.
 
 ### Examples for complete lines
 
     format.nt.gz=n-triples;uri-policy.uri
 
-means that extracted triples/quads are written to files with suffix ```.nt.gz``` as RDF N-Triples and URI policy ```uri-policy.uri```. It is an error if no URI policy with this name exists.
+means that extracted triples/quads are written to files with suffix ```.nt.gz``` as RDF N-Triples and URI policy ```uri-policy.uri```.
