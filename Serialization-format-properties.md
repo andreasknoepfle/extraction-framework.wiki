@@ -45,10 +45,19 @@ The part after ```format.``` is the file suffix. If the last part of the suffix 
 
 The value of a ```format.``` property has two parts: RDF format and URI policy.
 
+The following RDF formats are available (as of April 2013, there may be more in the future):
+
+1. ```n-triples```: write [N-Triples](http://en.wikipedia.org/wiki/N-Triples) - hardly human-readable for many languages because non-ASCII characters have to be escaped.
+1. ```n-quads```: write [N-Quads](http://en.wikipedia.org/wiki/N-Quads) - hardly human-readable for many languages because non-ASCII characters have to be escaped.
+1. ```turtle-triples```: write [Turtle](http://en.wikipedia.org/wiki/Turtle_(syntax\)) triples - like N-Triples, but human-readable because very few Unicode characters have to be escaped.
+1. ```turtle-quads```: write [Turtle](http://en.wikipedia.org/wiki/Turtle_(syntax\)) quads - like N-Quads, but human-readable because very few Unicode characters have to be escaped.
+1. ```trix-triples```: write [TriX](http://en.wikipedia.org/wiki/TriX_(syntax\)) triples.
+1. ```trix-quads```: write [TriX](http://en.wikipedia.org/wiki/TriX_(syntax\)) quads, where the context URI is given as the graph URI.
+
 If no URI policy is given, the default policies are used: IRIs with generic domains, no xml-safe predicates. It is an error if the URI policy name is not defined in the current settings.
 
 ### Examples for complete lines
 
     format.nt.gz=n-triples;uri-policy.uri
 
-means that extracted triples/quads are written to files with suffix ```.nt.gz``` as RDF N-Triples and URI policy ```uri-policy.uri```.
+means that extracted triples/quads are written to gzip-compressed files with suffix ```.nt.gz``` as RDF N-Triples, using URI policy ```uri-policy.uri```.
