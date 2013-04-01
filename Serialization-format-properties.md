@@ -35,7 +35,7 @@ means that the ```uri``` and ```generic``` policies should be applied to URIs in
     uri-policy.uri=uri:en; generic:en; xml-safe-predicates:*
     uri-policy.iri=generic:en; xml-safe-predicates:*
 
-With the part after ```uri-policy.```, each URI policy gets a unique name - in this case, ```uri-policy.uri``` and ```uri-policy.iri```. These URI policy names can be used in the format configuration lines. See below.
+With the part after ```uri-policy.``` each URI policy gets a unique name - in this case, ```uri-policy.uri``` and ```uri-policy.iri```. These URI policy names can be used in the format configuration lines. See below.
 
 ## Formats
 
