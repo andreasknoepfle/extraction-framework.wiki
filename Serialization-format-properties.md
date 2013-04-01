@@ -10,7 +10,7 @@ URI policies modify the URI serialization format in three ways (as of April 2013
 1. ```generic```: Use the _generic_ DBpedia domain, i.e. http://dbpedia.org/... instead of _local_ DBpedia domains like http://de.dbpedia.org/... _Local_ domains are the default.
 1. ```xml-safe```: Make predicate URIs safe for use in RDF/XML by adding an underscore at the end of URIs that could otherwise not be serialized as predicates in RDF/XML. Only makes sense for the predicate position, i.e. ```xml-safe-predicates```.
 
-By appending one of the following positions to a policy name, the user can specify to which URIs in a triple/quad the policy should be applied. If no suffix is given, the policy is applied to **all** URIs.
+By appending one of the following positions to a policy prefix, the user can specify to which URIs in a triple/quad the policy should be applied. If no suffix is given, the policy is applied to **all** URIs.
 
 1. ```-subjects```: apply policy only to subject URIs
 1. ```-predicates```: apply policy only to predicate URIs
