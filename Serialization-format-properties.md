@@ -10,7 +10,13 @@ URI policies modify the URI serialization format in three ways (as of April 2013
 1. ```generic```: Use the _generic_ DBpedia domain, i.e. http://dbpedia.org/... instead of _local_ DBpedia domains like http://de.dbpedia.org/... _Local_ domains are the default.
 1. ```xml-safe```: Make predicate URIs safe for use in RDF/XML by adding an underscore at the end of URIs that could otherwise not be serialized as predicates in RDF/XML. Only makes sense for the predicate position, i.e. ```xml-safe-predicates```.
 
-By appending one of ```-subjects```, ```-predicates```, ```-objects```, ```-datatypes``` or ```-contexts``` to a policy name, the user can specify to which URIs in a triple/quad the policy should be applied. If no suffix is given, the policy is applied to **all** URIs.
+By appending one of the following positions to a policy name, the user can specify to which URIs in a triple/quad the policy should be applied. If no suffix is given, the policy is applied to **all** URIs.
+
+1. ```-subjects```: apply policy only to subject URIs
+1. ```-predicates```: apply policy only to predicate URIs
+1. ```-objects```: apply policy only to object URIs
+1. ```-datatypes```: apply policy only to datatype URIs
+1. ```-contexts```: apply policy only to context URIs (only useful if a RDF quad format is used, ignored otherwise)
 
 URI policy names like ```xml-safe-predicates``` are used as keys, while their values specify for which languages a policy should be used. An asterisk ```*``` means that a policy is used for **all** languages. **Note**: One cannot use the article-count ranges and the _@mappings_ keyword that specify sets of languages in other DBpedia configuration arguments.
 
