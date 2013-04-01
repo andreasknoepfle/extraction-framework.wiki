@@ -45,7 +45,7 @@ The part after ```format.``` is the file suffix. If the last part of the suffix 
 
 The value of a ```format.``` property has two parts: RDF format and URI policy.
 
-The following RDF formats are available (as of April 2013, there may be more in the future):
+The following RDF formats are available (as of April 2013 - there may be more in the future):
 
 1. ```n-triples```: write [N-Triples](http://en.wikipedia.org/wiki/N-Triples) - hardly human-readable for many languages because non-ASCII characters have to be escaped. Recommended filename extension: ```.nt```.
 1. ```n-quads```: write [N-Quads](http://en.wikipedia.org/wiki/N-Quads) - hardly human-readable for many languages because non-ASCII characters have to be escaped. Recommended filename extension: ```.nq```.
