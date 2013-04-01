@@ -58,6 +58,10 @@ If no URI policy is given, the default policies are used: IRIs with generic doma
 
 ### Examples for complete lines
 
+    format.nq.bz2=n-quads;uri-policy.iri
+
+means that extracted triples/quads are written to bzip2-compressed files with suffix ```.nq.bz2``` as N-Quads, using URI policy ```uri-policy.iri```.
+
     format.nt.gz=n-triples;uri-policy.uri
 
-means that extracted triples/quads are written to gzip-compressed files with suffix ```.nt.gz``` as RDF N-Triples, using URI policy ```uri-policy.uri```.
+means that extracted triples/quads are written to gzip-compressed files with suffix ```.nt.gz``` as N-Triples, using URI policy ```uri-policy.uri```.
