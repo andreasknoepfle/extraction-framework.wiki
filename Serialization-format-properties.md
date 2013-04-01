@@ -41,18 +41,18 @@ With the part after ```uri-policy.``` each URI policy gets a unique name - in th
 
 The format configuration lines define which files are written and which RDF format (N-Triples, N-Quads, etc.), URI policy and compression they use.
 
-The part after ```format.``` is the file suffix. If the last part of the suffix is ```.gz``` or ```.bz2```, the file will be compressed using gzip or gzip2. Other parts of the suffix. e.g. ```.nt``` or ```.ttl```, have no meaning for the configuration, but should match the given RDF format.
+The part after ```format.``` is the file suffix. If the last part of the suffix is ```.gz``` or ```.bz2```, the file will be compressed using gzip or bzip2. Other parts of the suffix. e.g. ```.nt``` or ```.ttl```, have no meaning for the configuration, but should match the given RDF format.
 
 The value of a ```format.``` property has two parts: RDF format and URI policy.
 
 The following RDF formats are available (as of April 2013, there may be more in the future):
 
-1. ```n-triples```: write [N-Triples](http://en.wikipedia.org/wiki/N-Triples) - hardly human-readable for many languages because non-ASCII characters have to be escaped.
-1. ```n-quads```: write [N-Quads](http://en.wikipedia.org/wiki/N-Quads) - hardly human-readable for many languages because non-ASCII characters have to be escaped.
-1. ```turtle-triples```: write [Turtle](http://en.wikipedia.org/wiki/Turtle_(syntax\)) triples - like N-Triples, but human-readable because very few Unicode characters have to be escaped.
-1. ```turtle-quads```: write [Turtle](http://en.wikipedia.org/wiki/Turtle_(syntax\)) quads - like N-Quads, but human-readable because very few Unicode characters have to be escaped.
+1. ```n-triples```: write [N-Triples](http://en.wikipedia.org/wiki/N-Triples) - hardly human-readable for many languages because non-ASCII characters have to be escaped. Recommended filename extension: ```.nt```.
+1. ```n-quads```: write [N-Quads](http://en.wikipedia.org/wiki/N-Quads) - hardly human-readable for many languages because non-ASCII characters have to be escaped. Recommended filename extension: ```.nq```.
+1. ```turtle-triples```: write [Turtle](http://en.wikipedia.org/wiki/Turtle_(syntax\)) triples - like N-Triples, but human-readable because very few Unicode characters have to be escaped. Recommended filename extension: ```.ttl```.
+1. ```turtle-quads```: write [Turtle](http://en.wikipedia.org/wiki/Turtle_(syntax\)) quads - like N-Quads, but human-readable because very few Unicode characters have to be escaped. Recommended filename extension: ```.tql```.
 1. ```trix-triples```: write [TriX](http://en.wikipedia.org/wiki/TriX_(syntax\)) triples.
-1. ```trix-quads```: write [TriX](http://en.wikipedia.org/wiki/TriX_(syntax\)) quads, where the context URI is given as the graph URI.
+1. ```trix-quads```: write [TriX](http://en.wikipedia.org/wiki/TriX_(syntax\)) quads. The context URI is given as the graph URI.
 
 If no URI policy is given, the default policies are used: IRIs with generic domains, no xml-safe predicates. It is an error if the URI policy name is not defined in the current settings.
 
