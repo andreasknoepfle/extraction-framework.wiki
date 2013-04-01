@@ -18,17 +18,17 @@ By appending one of the following positions to a policy prefix, the user can spe
 1. ```-datatypes```: apply policy only to datatype URIs
 1. ```-contexts```: apply policy only to context URIs (only useful if a RDF quad format is used, ignored otherwise)
 
-URI policy names like ```xml-safe-predicates``` are used as keys, while their values specify for which languages a policy should be used. An asterisk ```*``` means that a policy is used for **all** languages. **Note**: One cannot use the article-count ranges and the _@mappings_ keyword that specify sets of languages in other DBpedia configuration arguments.
+URI policy specifiers like ```xml-safe-predicates``` are used as keys, while their values define for which languages a policy should be used. An asterisk ```*``` means that a policy is used for **all** languages. **Note**: One cannot use the article-count ranges and the _@mappings_ keyword that may specify language sets in other DBpedia configuration properties.
 
 ### Examples for key-value-pairs
-
-    xml-safe-predicates:*
-
-means that the ```xml-safe``` policy should be applied for **all** languages, but only to **predicate** URIs, not to subjects etc.
 
     uri:en; generic:en
 
 means that the ```uri``` and ```generic``` policies should be applied to URIs in **all** triple/quad positions, but only for language **en**. In other words, English DBpedia quads are serialized using the **generic** domain and **URIs** (not IRIs), e.g. http://dbpedia.org/resource/%C3%85hus, while all other languages use the default policies, namely **local** domains and **IRIs** (not URIs), e.g. http://de.dbpedia.org/resource/Åhus.
+
+    xml-safe-predicates:*
+
+means that the ```xml-safe``` policy should be applied for **all** languages, but only to **predicate** URIs, not to subjects etc.
 
 ### Examples for complete lines
 
