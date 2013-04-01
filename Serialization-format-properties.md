@@ -1,4 +1,4 @@
-This page explains the meaning of lines starting with ```uri-policy.``` and ```format.``` in extraction configuration files like [extraction.default.properties](https://github.com/dbpedia/extraction-framework/blob/master/dump/extraction.default.properties).
+This page explains the meaning of lines starting with ```uri-policy``` and ```format.``` in extraction configuration files like [extraction.default.properties](https://github.com/dbpedia/extraction-framework/blob/master/dump/extraction.default.properties).
 
 **Note**: Unless otherwise noted, in this text the term _URI_ also includes _IRI_.
  
