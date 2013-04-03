@@ -17,6 +17,7 @@ If you are a **researcher**:
 * [Publications](http://wiki.dbpedia.org/Publications)
 
 If you are a GSoC student
+* Subscribe to the [GSoC mailing list](https://lists.sourceforge.net/lists/listinfo/dbpedia-gsoc). All GSoC related questions will be discussed there to reduce the overload on the developers lists.
 * [DBpedia GSoC 2013](wiki/Google-Summer-of-Code)
 * [[Warm-up-tasks]]
 
