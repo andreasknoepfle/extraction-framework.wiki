@@ -1,6 +1,6 @@
 Wikimedia started to move data from the Wikipedias to Wikidata. DBpedia will need to adapt to this one way or other.
 
-Also see https://github.com/dbpedia/extraction-framework/issues/30
+Also see [issue 30](https://github.com/dbpedia/extraction-framework/issues/30).
 
 Currently (April 2013), inter-language links are removed from many Wikipedias. Other data probably hasn't changed much.
 
