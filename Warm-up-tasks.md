@@ -14,4 +14,8 @@ Download the latest code, build and try to run the software. Add to the document
 ### Learn Scala, Basic Functional and Solid OO Programming 
 You will quickly fall in love with the elegance of Scala's functional programming combined with object-oriented programming. We don't need to be the most idiomatic Scala programmers, but you'll quickly notice that [some patterns just stick with you](http://www.codecommit.com/blog/scala/defining-scala-design-idioms). You should invest at least an hour a day during the "community bonding period" to learn Scala. See, for example, the [Scala School](http://twitter.github.com/scala_school/) by the Twitter folks. We learned the language while building DBpedia Spotlight, so you can do it too.
 
+## It would be really cool if you could
 
+### Fix some bugs / implement feature requests
+
+We already tagged some tasks with the "[GSoC Warm-Up Tasks](https://github.com/dbpedia/extraction-framework/issues?labels=GSoC+Warmup+task&page=1&state=open)". An easy task to start with could be [issue #33 (ontology enrichment)](https://github.com/dbpedia/extraction-framework/issues/33) or [issue #12 (Disambiguate configuration)](https://github.com/dbpedia/extraction-framework/issues/12). The former will give you an overview of the mapping process, while the latter of the framework internals.
