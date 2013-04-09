@@ -134,3 +134,43 @@ If you really not want to use php-apc than please set $wgMainCacheType=CACHE_ANY
 **Step 7- Trigger the abstract export with proper setting in abstract.properties file**
 
 ../clean-install-run extraction extraction.abstracts.properties
+
+## Notes by Christopher
+
+Here are a few more notes I took when I ran the abstract extraction in summer 2012.
+
+If possible, use the MySQL, PHP and MediaWiki versions shown at [Special:Version](http://en.wikipedia.org/wiki/Special:Version). This is probably most important for MediaWiki, not so much for MySQL and PHP.
+
+The default MySQL installation of Ubuntu didn't work for me. [MySQL bug 34981](http://bugs.mysql.com/bug.php?id=34981) caused problems. I don't remember exactly what else went wrong. In the end, I just downloaded and unzipped the appropriate MySQL version and removed the Ubuntu version because it somehow interfered with my installation.
+
+I also wrote [a little script](https://github.com/dbpedia/extraction-framework/blob/master/dump/src/main/bash/mysql.sh) that uses this MySQL installation to create the necessary data directories and start/stop the server. This script is not well documented and not really finished. :-(
+
+Here's the rest of my notes from summer 2012. Version numbers and a few other things may have changed by now.
+
+Clone production version of MediaWiki in your projects folder:
+
+* mkdir mediawiki
+* cd mediawiki/
+* git clone https://gerrit.wikimedia.org/r/p/mediawiki/core.git
+* cd core/
+* git branch -r     # list branches / tags
+* git checkout origin/wmf/1.20wmf4     # current tag as of 2012-06-13
+* git submodule update --init     # gets all the extensions
+
+Install MySQL, create tables:
+
+* DO NOT install the Ubuntu MySQL package. If it is installed, remove it.
+* Install MySQL 5.1.63 or a similar version: Download and unzip the tarball.
+* ./mysql.sh install
+* ./mysql.sh run /home/release/mysql test <../mediawiki/core/maintenance/tables.sql
+
+Install Ubuntu packages php, php-cli, php-apc, php-intl
+Add symlink in /var/www:
+ln -s …./mediawiki/core mediawiki
+Install Ubuntu package php-mysql. This also installs mysql-common, but that doesn’t seem to interfere with our local MySQL (see above).
+
+Install Ubuntu package ploticus (for Timeline extension)
+
+Add APC setting to php.ini: apc.stat = 0
+
+To make extraction faster, we should try [HipHop](https://github.com/facebook/hiphop-php), the PHP compiler / virtual machine created by Facebook. I tried to follow the instructions at https://github.com/facebook/hiphop-php/wiki/Building-and-installing-on-ubuntu-10.10 but didn't succeed.
