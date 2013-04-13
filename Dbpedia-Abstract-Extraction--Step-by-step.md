@@ -24,7 +24,7 @@ In download configuration file (i.e. download.minimal.properties) you define bas
 **Step 3- Install Basic Software**
 You need to install Mysql,PHP,apache and other software.
 
-To install and start the MySQL server, you can use dump/src/main/bash/mysql.sh . If you do not want to use this script that fine. Just make sure that all the configuration parameters specified in this script have been updated into mysql configuration file -- my.conf.
+To install and start the MySQL server, you can use dump/src/main/bash/mysql.sh . If you do not want to use this script that fine. Just make sure that all the configuration parameters specified in this script have been updated into mysql configuration file -- my.conf. (or my.cnf )
 
 Install PHP,Aapache & Mysql properly. The installation of these software is out of scope.Please refer other proper documentations for it.
 
