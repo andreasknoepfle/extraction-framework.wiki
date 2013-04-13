@@ -2,6 +2,7 @@
 
 If you are going to develop with the DBpedia team, it is important that you do the "everybody should do" tasks. It will be nice to look for tasks in our [**issue tracker**](https://github.com/dbpedia/extraction-framework/issues/), assign yourself, if nobody already is, and start discussing/working on the issue.
 
+> Note that these warm up tasks are targeted mainly to the selected GSoC students. Candidate students are also encouraged to try but it is not a requirement. 
 
 ## Everybody should do 
 
