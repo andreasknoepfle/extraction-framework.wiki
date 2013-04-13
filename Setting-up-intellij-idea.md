@@ -1,4 +1,4 @@
-For developing DBpedia Spotlight on Ubuntu. (The guide below was created using version 12.0 of IDEA.)
+For developing DBpedia extraction-framework on Ubuntu. (The guide below was created using version 12.0 of IDEA.)
 
 ## Download IDEA
 1. From http://www.jetbrains.com/idea/download/index.html download the Community version available for Ubuntu(Linux).
