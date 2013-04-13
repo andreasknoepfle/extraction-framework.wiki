@@ -45,6 +45,7 @@ In order to generate clean abstracts from Wikipedia articles one needs to render
 To import the data, you need to run the Scala 'import' launcher:
 
 Before importing you have to adapt the settings for the 'import' launcher in dump/pom.xml as below.
+(Note: dump/pom.xml may be found in extraction-framework/pom.xml)
 
 **"<launcher>**
 **<id>import</id>**
