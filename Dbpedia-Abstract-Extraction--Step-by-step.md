@@ -12,7 +12,7 @@ Please download or pull the extraction framework using git utility.
 **"git clone git://github.com/dbpedia/extraction-framework.git"**
 
 **Step 2- Download dbpedia dumps if required**
-If you want to download dbpedia dump file than please do below.
+If you want to download dbpedia dump file then please do below.
 **"cd dump;../clean-install-run download download.minimal.properties"**
 There are already some configuration files to download with the repository dump;Customize file according to your need and fire above command to download dump.
 In download configuration file you define base-dir; above will download dump inside this directory in below structure.
