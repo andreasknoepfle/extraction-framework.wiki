@@ -14,8 +14,8 @@ Please download or pull the extraction framework using git utility.
 **Step 2- Download dbpedia dumps if required**
 If you want to download dbpedia dump file then please do below.
 **"cd dump;../clean-install-run download download.minimal.properties"**
-There are already some configuration files to download with the repository dump;Customize file according to your need and fire above command to download dump.
-In download configuration file you define base-dir; above will download dump inside this directory in below structure.
+There are already some configuration files to download with the repository dump; Customize file according to your need and fire above command to download dump.
+In download configuration file (i.e. download.minimal.properties) you define base-dir; above will download dump inside this directory in below structure.
 **/path_to_download_folder/yyyymmdd/[language_code]wiki-yyyymmdd.-pages-articles.xml.bz2**
 
 **NOTE-** If you have downloaded above page-article dump already manually(without using this utility), than please skip step 2.But make sure that the above naming convention for directory-structure name have been followed. If not, than create this directory structure manually.
