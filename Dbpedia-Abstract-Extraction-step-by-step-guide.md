@@ -35,9 +35,23 @@ The DBpedia extraction framework uses the following structure when storing dump 
 
 You need to install MySQL, PHP, Apache and other software.
 
-To install and start the MySQL server, you can use the provided `dump/src/main/bash/mysql.sh` script. 
+#### MySQL configuration
 
-If you do not want to use this script you only have to make sure that all the configuration parameters specified in this script have been updated into MySQL configuration files, i.e. `my.conf` (or `my.cnf`)
+* step 1 : install mysql
+* step 2 : open my.cnf file (in mysql root directory if installed by hand or in `/etc/mysql/` if installed with ubuntu packages)
+* step 3 : add these parameters in the `[mysqld]` section to have the utf8 encoding by default :
+
+`character-set-server=utf8` and `skip-character-set-client-handshake`
+
+* step 4 : change `max_allowed_packet=16M` to `max_allowed_packet=1G`
+* step 5 : change `key_buffer=16M` to `key_buffer=1G`
+* step 6 : change `query_cache_size=16M` to `query_cache_size=1G`
+
+These next step are made for those who installed mysql by hand. Otherwise if you installed MySQL with the repositories of your Linux distribution you can pass them.
+
+* step 7 : set `socket` parameter to `$MYDIR/mysqld.sock`
+* step 8 : set `datadir` parameter to `$MYDIR/data`
+* step 9 : open your `~/.bashrc` file to add : `export MYDIR=/path/where/you/installed/mysql`
 
 Now you need to install PHP and Apache. The installation of these tools is out of scope for this guide. Please refer to the tools documentation.
 
