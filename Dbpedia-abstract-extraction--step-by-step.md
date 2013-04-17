@@ -1,1 +1,1 @@
-[Article has moved...](https://github.com/dbpedia/extraction-framework/wiki/DBpedia-abstract-extraction-step-by-step-guide)
+The article has been [moved here...](https://github.com/dbpedia/extraction-framework/wiki/DBpedia-abstract-extraction-step-by-step-guide) but on the other hand, having this page in the list of pages is confusing. Can someone delete this page please? Thanks. :-)
