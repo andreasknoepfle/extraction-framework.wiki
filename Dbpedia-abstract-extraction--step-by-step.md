@@ -1,0 +1,1 @@
+[Article has moved...](https://github.com/dbpedia/extraction-framework/wiki/DBpedia-abstract-extraction-step-by-step-guide)
