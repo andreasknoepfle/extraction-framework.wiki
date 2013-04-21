@@ -105,7 +105,7 @@ Now to import data into MySQL fire:
 
 **NOTE:**
 
-If while importing you get error `ERROR 1283: Column 'si_title' cannot be part of FULLTEXT index than collate should be specified for table 'searchindex'` then please change line for table searchindex from `ENGINE=MyISAM` to `ENGINE=MyISAM COLLATE='utf8_general_ci';`
+If while importing you get error `ERROR 1283: Column 'si_title' cannot be part of FULLTEXT index than collate should be specified for table 'searchindex'` then please change line for table searchindex from `ENGINE=MyISAM` to `ENGINE=MyISAM COLLATE='utf8_general_ci';`. This change should be done on the file : /path_to_wikimedia_parent_dir/mediawiki/maintenance/tables.sql
 
 ### Prepare MediaWiki - Configuration and Settings
 
