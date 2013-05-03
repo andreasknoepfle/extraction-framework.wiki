@@ -1,6 +1,6 @@
 ## DBpedia infrastructure
 
-A quick overview of the DBpedia servers and modules. Not complete.
+A quick overview of the DBpedia servers, processes and modules. Not complete.
 
 There are several components involved: the mappings wiki (http://mappings.dbpedia.org/), the DBpedia server (for lack of a better name, http://mappings.dbpedia.org/server/) , the dump extraction (executed by someone somewhere), the live extraction (running continuously), the continuous build system, and possibly others.
 
