@@ -1,5 +1,7 @@
 ## DBpedia infrastructure
 
+A quick overview of the DBpedia servers and modules. Not complete.
+
 There are several components involved: the mappings wiki (http://mappings.dbpedia.org/), the DBpedia server (for lack of a better name, http://mappings.dbpedia.org/server/) , the dump extraction (executed by someone somewhere), the live extraction (running continuously), the continuous build system, and possibly others.
 
 The mappings wiki is just a MediaWiki instance that holds configuration data: the ontology and the mappings. Not much code here. We extended MediaWiki a bit: when a user updates an ontology or mapping page, the new page is sent to the DBpedia server, which tries to load it and reports any errors back to the wiki, which in turn displays them to the user.
