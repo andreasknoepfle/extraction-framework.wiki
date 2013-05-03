@@ -13,3 +13,5 @@ The dump extraction is another module that allows users to configure and run an 
 The live extraction is another module with Scala and Java code, but it's also continuously running process that extracts data from the latest Wikipedia pages. Its extraction results are available at http://live.dbpedia.org.
 
 The continous build system is hosted by the good people at [Travis CI](https://travis-ci.org/dbpedia/extraction-framework). We just provide a configuration script for it. Whenever there is a change in the DBpedia code on GitHub, Travis downloads the latest version, builds and tests it. (Well, it should run tests, but we don't really have any.)
+
+And then of course there's Wikipedia, which we use in a variety of ways: The core module downloads settings from the different Wikipedia language editions so we can correctly parse Wikipedia pages, the dump extraction downloads Wikipedia dumps from http://dumps.wikimedia.org/ and extracts RDF data, the live extraction receives live updates about the latest changes on Wikipedia, and finally the DBpedia server pulls some Wikipedia pages when it runs a sample extraction.
