@@ -5,6 +5,7 @@
 
 If you are a **user**, you may want to check:
 * a few [DBpedia applications](http://wiki.dbpedia.org/Applications).
+* How to [access DBpedia Data](http://wiki.dbpedia.org/OnlineAccess)
 
 If you are a **developer**:
 * Some [extraction instructions](wiki/Extraction-Instructions)
