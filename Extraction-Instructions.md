@@ -13,8 +13,9 @@ In the root directory run the following commands
     $ ../run download config=download-config-file # Downloads the wikipedia dumps
     $ ../run extraction extraction-config-file # Extracts triples form the downloaded dumps
 
-For _download-config-file_ & _extract-config-file_ you can either re-use existing files from the repository or adapt them to your needs
-Before running the config files, open the config file with a editor and modify according to your environment. 
+For _download-config-file_ & _extract-config-file_ you can either re-use existing files from the repository or adapt them to your needs.
+
+Before running the existing config files, open the config file with a editor and modify according to your environment. 
 
 For fine-grained serialization options you can [read this page](Serialization-format-properties).
 
