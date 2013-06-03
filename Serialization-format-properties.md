@@ -20,6 +20,8 @@ By appending one of the following positions to a policy prefix, the user can spe
 
 URI policy specifiers like ```xml-safe-predicates``` are used as keys, while their values define for which languages a policy should be used. An asterisk ```*``` means that a policy is used for **all** languages. **Note**: One cannot use the article-count ranges and the _@mappings_ keyword that may specify language sets in other DBpedia configuration properties.
 
+If the URI policy value is empty, the default policies are used: IRIs with generic domains and arbitrary length, no xml-safe predicates.
+
 ### Examples for key-value-pairs
 
     uri:en; generic:en
