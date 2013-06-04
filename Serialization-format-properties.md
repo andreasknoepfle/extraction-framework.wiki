@@ -6,10 +6,10 @@ This page explains the meaning of lines starting with ```uri-policy``` and ```fo
 
 URI policies modify the URI serialization format in four ways (as of May 2013 - there may be more in the future):
 
-1. ```reject-long```: Reject IRIs longer than 500 characters. Overly long URIs are most often caused by faulty extraction.
 1. ```uri```: Write URIs, not IRIs. IRIs are the default. URIs are hardly human-readable for many languages because non-ASCII characters have to be escaped.
 1. ```generic```: Use the _generic_ DBpedia domain, i.e. http://dbpedia.org/... instead of _local_ DBpedia domains like http://de.dbpedia.org/... _Local_ domains are the default.
 1. ```xml-safe```: Make URIs safe for use in RDF/XML by adding an underscore at the end of URIs that could otherwise not be serialized as predicates in RDF/XML. Only necessary for the predicate position, i.e. ```xml-safe-predicates```. By default, no URIs are made safe for RDF/XML.
+1. ```reject-long```: Reject IRIs longer than 500 characters. Overly long URIs are most often caused by faulty extraction.
 
 By appending one of the following positions to a policy prefix, the user can specify to which URIs in a triple/quad the policy should be applied. If no suffix is given, the policy is applied to **all** URIs.
 
