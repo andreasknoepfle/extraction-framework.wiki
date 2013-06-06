@@ -1,0 +1,22 @@
+## integrating WikiData in DBpedia
+
+### proposal
+[full project proposal](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2013/hadyelsahar/25001)
+
+### Students
+* [Hady Elsahar](https://github.com/hadyelsahar)
+
+### Mentors
+* Sebastian Hellman 
+* Dimitris kontokostas 
+
+#Project Progress:
+
+### **week 1 :**
+* [public clone](https://github.com/hadyelsahar/extraction-framework) of Extraction framework
+* preparing development environment 
+* compiling the Extraction framework
+* Getting to know DBpedia main classes structures of the extraction framework
+
+**important discussions :**
+* [Warmup task - URI Schema to use for wikiData - using or not the WikiData RDF format](https://sourceforge.net/mailarchive/forum.php?thread_name=CA%2Bu4%2Ba3apMLtJY0S0UY-fM%3DEpA96jTRvjc2D7WuoL4uD0DZDkw%40mail.gmail.com&forum_name=dbpedia-developers)
