@@ -18,5 +18,9 @@
 * compiling the Extraction framework
 * Getting to know DBpedia main classes structures of the extraction framework
 
+**readings**
+* papers No. #1 #2 #4  in [DBpedia publications](http://wiki.dbpedia.org/Publications)
+* http://wiki.dbpedia.org/Documentation
+
 **important discussions :**
 * [Warmup task - URI Schema to use for wikiData - using or not the WikiData RDF format](https://sourceforge.net/mailarchive/forum.php?thread_name=CA%2Bu4%2Ba3apMLtJY0S0UY-fM%3DEpA96jTRvjc2D7WuoL4uD0DZDkw%40mail.gmail.com&forum_name=dbpedia-developers)
