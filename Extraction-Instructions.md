@@ -57,6 +57,18 @@ To download a fresh copy of the DBpedia ontology from the mappings wiki, use the
     $ cd ../core
     $ ../run download-ontology
 
+### Download Mappings
+You can download the mappings from http://mappings.dbpedia.org offline and use the local files for the extraction (configuration in extract.config file)
+
+    $ cd ../core
+    $ ../run download-mappings
+
+### Generate Settings
+Updates various settings for all Wikipedia language editions
+
+    $ cd ../core
+    $ ../run generate-settings
+
 ## Server Module
 TODO
 ## Live Module
