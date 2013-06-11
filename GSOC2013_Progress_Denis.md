@@ -5,6 +5,7 @@ DBpedia Viewer
 * Claus Stadler
 * Dimitris Kontokostas
 * Sebastian Hellmann
+
 # Progress
 see also [dbpv.wordpress.com](dbpv.wordpress.com)
 ## Warming up:
