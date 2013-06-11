@@ -7,6 +7,6 @@ DBpedia Viewer
 * Sebastian Hellmann
 
 # Progress
-see also [dbpv.wordpress.com](dbpv.wordpress.com)
+see also [dbpv.wordpress.com](http://dbpv.wordpress.com)
 ## Warming up:
 Setting up DBpedia mirror (right now)
