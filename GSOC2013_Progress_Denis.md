@@ -9,7 +9,8 @@ DBpedia Viewer
 # Progress
 see also [dbpv.wordpress.com](http://dbpv.wordpress.com)
 ## Warming up:
-### Set up DBpedia mirror
+### Set up DBpedia mirror: DONE
 * DBpedia datasets import ([blogpost](http://dbpv.wordpress.com/2013/06/11/importing-dbpedia-3-8/)):
    * Opensource Virtuoso server up and running locally
-   * importing English 3.8 datasets
+   * imported most English DBpedia 3.8 datasets (except pagelinks and some problematic datasets)
+### Install DBpedia plugin in Virtuoso: TODO (next)
