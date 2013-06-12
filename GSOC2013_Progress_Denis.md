@@ -13,4 +13,5 @@ see also [dbpv.wordpress.com](http://dbpv.wordpress.com)
 * DBpedia datasets import ([blogpost](http://dbpv.wordpress.com/2013/06/11/importing-dbpedia-3-8/)):
    * Opensource Virtuoso server up and running locally
    * imported most English DBpedia 3.8 datasets (except pagelinks and some problematic datasets)
+
 ### Install DBpedia plugin in Virtuoso: TODO (next)
