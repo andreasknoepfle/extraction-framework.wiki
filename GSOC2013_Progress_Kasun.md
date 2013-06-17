@@ -6,6 +6,10 @@
 ### Project Updates
 **Warm Up period (27th May - 16th June)**
 
-Setup the public clone of [Extraction Framework](https://github.com/kkasunperera/extraction-framework/)
+* Setup the public clone of [Extraction Framework](https://github.com/kkasunperera/extraction-framework/)
+* Setting up extraction-framework code on IDEA IDE, Building the code ect. 
+* Working on the [Issue#33](https://github.com/dbpedia/extraction-framework/issues/33)
+* Familiarize with Scala, git, and IDEA 
 
-Working on the issue#33
+**Week 1 (17th June- 23rd June)**
+*  integrate the [Airpedia](http://www.airpedia.org/resource) types to the[Dbpedia-links](https://github.com/kkasunperera/dbpedia-links) 
