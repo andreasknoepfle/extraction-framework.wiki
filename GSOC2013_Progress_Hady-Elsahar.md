@@ -24,3 +24,10 @@
 
 **important discussions :**
 * [Warmup task - URI Schema to use for wikiData - using or not the WikiData RDF format](https://sourceforge.net/mailarchive/forum.php?thread_name=CA%2Bu4%2Ba3apMLtJY0S0UY-fM%3DEpA96jTRvjc2D7WuoL4uD0DZDkw%40mail.gmail.com&forum_name=dbpedia-developers)
+
+
+### **week 2 [17-6-2013] :**
+* exploring the PubSubHubbub Protocol 
+* installing a local Hub and subscribing to some RSS Feed
+* collecting metrics and testing reliability 
+
