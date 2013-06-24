@@ -14,3 +14,5 @@
 **Week 1 (17th June- 23rd June)**
 *  integrate the Airpedia [triples classes in 31 languages](http://www.airpedia.org/download/dbpedia-entity-types-in-31-languages/) to the[Dbpedia-links](https://github.com/kkasunperera/dbpedia-links). 
 * Integrate triples obtained from the Wikipedia infoboxes, introductory sentences, categories and direct mapping between Wikipedia and Cyc to the Dbpedia-links. [Aleksander's classification outputs ](http://klon.wzks.uj.edu.pl/wiki-types/)
+
+**Week 2 (24th June- 30th June)**
