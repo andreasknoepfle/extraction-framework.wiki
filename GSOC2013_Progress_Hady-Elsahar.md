@@ -29,5 +29,13 @@
 ### **week 2 [17-6-2013] :**
 * exploring the PubSubHubbub Protocol 
 * installing a local Hub and subscribing to some RSS Feed
-* collecting metrics and testing reliability 
+
+[Overview about the PubSubHubbub protocol](https://docs.google.com/document/d/1aUKksUAbCkgx9jsTDIlz_FXhHKrwJioxW7t1p9mC5oc/edit)
+
+**readings**
+* PubSubHubbub home page : https://code.google.com/p/pubsubhubbub/
+
+**important discussions :**
+* [Reliability and Hadware Requirements of PubSubHubbub](https://groups.google.com/forum/#!topic/pubsubhubbub/NcgvDIzWysU)
+* [Rate of new changes in WikiData](http://lists.wikimedia.org/pipermail/wikidata-l/2013-June/002418.html)
 
