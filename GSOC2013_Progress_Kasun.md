@@ -1,6 +1,6 @@
 ### Proposal
 
-[Project Proposal](https://docs.google.com/document/d/17lCj6axY2ub-gtukcIuAgVr0Xv2Svv11GHONvajNwMM/edit?usp=sharing)
+Type inference to extend coverage [Project Proposal](https://docs.google.com/document/d/17lCj6axY2ub-gtukcIuAgVr0Xv2Svv11GHONvajNwMM/edit?usp=sharing)
 
 [Sources for type inference.](https://docs.google.com/document/d/19iAwQzfXtkAiAUE0w4PKAZF1jGkKyRZYZoyEIEfhGws/edit?usp=sharing) The list is based on the comments by Aleksander Pohl on the project proposal 
 ### Project Updates
