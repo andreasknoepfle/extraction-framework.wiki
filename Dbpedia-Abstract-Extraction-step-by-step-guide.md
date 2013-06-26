@@ -111,7 +111,7 @@ If while importing you get error `ERROR 1283: Column 'si_title' cannot be part o
 
 In order to get the MediaWiki instance working with the DBpedia extraction framework, just copy the three files from [https://github.com/dbpedia/extraction-framework/tree/master/dump/src/main/mediawiki](https://github.com/dbpedia/extraction-framework/tree/master/dump/src/main/mediawiki) to the appropriate directory (e.g. `/path_to_mediawiki_parent_dir/mediawiki/extensions`).
 
-Please make sure the patch [https://github.com/dbpedia/extraction-framework/commit/e36913dabe0715672cbf0f2e6c5d86ec424b08b3has](https://github.com/dbpedia/extraction-framework/commit/e36913dabe0715672cbf0f2e6c5d86ec424b08b3has) has been applied to `ApiParse.php`.
+Please make sure the patch [https://github.com/dbpedia/extraction-framework/commit/e36913dabe0715672cbf0f2e6c5d86ec424b08b3](https://github.com/dbpedia/extraction-framework/commit/e36913dabe0715672cbf0f2e6c5d86ec424b08b3) has been applied to `ApiParse.php`.
 
 Now download the required MediaWiki extensions listed at the end of the `LocalSetting.php` file. 
 
