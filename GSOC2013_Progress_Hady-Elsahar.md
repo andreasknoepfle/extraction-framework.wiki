@@ -39,3 +39,10 @@
 * [Reliability and Hadware Requirements of PubSubHubbub](https://groups.google.com/forum/#!topic/pubsubhubbub/NcgvDIzWysU)
 * [Rate of new changes in WikiData](http://lists.wikimedia.org/pipermail/wikidata-l/2013-June/002418.html)
 
+
+### **week 3 [24-6-2013] :**
+* Create a RDF dump out of 1-2K WikiData entities
+* work on the language links from API 
+* Create a few mappings in the mappings wiki (as owl:equivalentProperty). The most common ones in the dumps
+
+**important discussions :**
