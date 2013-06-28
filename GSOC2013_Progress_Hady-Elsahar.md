@@ -10,8 +10,9 @@
 * Sebastian Hellman 
 * Dimitris kontokostas 
 
-#Project Progress:
 
+***
+#Project Progress:
 ### **week 1 :**
 * [public clone](https://github.com/hadyelsahar/extraction-framework) of Extraction framework
 * preparing development environment 
@@ -26,6 +27,7 @@
 * [Warmup task - URI Schema to use for wikiData - using or not the WikiData RDF format](https://sourceforge.net/mailarchive/forum.php?thread_name=CA%2Bu4%2Ba3apMLtJY0S0UY-fM%3DEpA96jTRvjc2D7WuoL4uD0DZDkw%40mail.gmail.com&forum_name=dbpedia-developers)
 
 
+***
 ### **week 2 [17-6-2013] :**
 * exploring the PubSubHubbub Protocol 
 * installing a local Hub and subscribing to some RSS Feed
@@ -40,9 +42,13 @@
 * [Rate of new changes in WikiData](http://lists.wikimedia.org/pipermail/wikidata-l/2013-June/002418.html)
 
 
+
+***
 ### **week 3 [24-6-2013] :**
 * Create a RDF dump out of 1-2K WikiData entities
-* work on the language links from API 
+* work on the language links from API:
+  1.  process Wikidata info, generate master IL links file.
+  2.  produce language-specific same_as files from master IL links file,
 * Create a few mappings in the mappings wiki (as owl:equivalentProperty). The most common ones in the dumps
 
 **important discussions :**
