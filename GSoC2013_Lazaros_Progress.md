@@ -19,3 +19,5 @@ https://github.com/larjohn/metamin
 17/06/2013: Started integrating components
 
 27/06/2013: Working on facets and filters, going to have a demo soon!
+
+03/07/2013: Item viewing for errors
