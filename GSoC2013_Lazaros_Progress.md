@@ -21,3 +21,5 @@ https://github.com/larjohn/metamin
 27/06/2013: Working on facets and filters, going to have a demo soon!
 
 03/07/2013: Item viewing for errors
+
+10/07/2013: Created details view - demo available @ http://dbpedia.med.auth.gr/metamin/public/list
