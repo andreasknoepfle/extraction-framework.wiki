@@ -52,3 +52,10 @@ _CREATE TABLE IF NOT EXISTS `edges` (_
 _) ENGINE=InnoDB DEFAULT CHARSET=utf8;_
  
 **Week 3 (1st July- 7th July)**
+The leaf node detection, finding parent-child relationship approach mentioned in the 2nd week was abandoned due to following reasons.
+
+* "categories that don't have a broader category are not included in skos_categories dump"  
+evidence for this claim is discussed here [1](https://github.com/dbpedia/dbpedia-links/issues/16) [2](http://sourceforge.net/mailarchive/forum.php?thread_name=51CD5F8D.1080009%40fbk.eu&forum_name=dbpedia-developers)
+* data freshness issues- since Dbpedia dumps nearly 1 year old and unavailability of synchronized sub-dumps for data analyze 
+
+New approach using Wikipedia Category and Categorylinks SQL dumps is drafted [here] (https://docs.google.com/document/d/1kXhaQu4UrEKX-v1DPwC6V2Sk9SNTDIwvgDtOZX5bZgk/edit?usp=sharing)  
