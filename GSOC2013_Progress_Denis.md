@@ -40,6 +40,7 @@ WHERE {
    * will go back to hash-routing when HTML5 history not supported
 * did a test on how to combine hash(less) routing of AngularJS with noscript (this is not yet RDFa scraping)
    * test succeeded
+
 [end July 9]
 
 ### TODO:
