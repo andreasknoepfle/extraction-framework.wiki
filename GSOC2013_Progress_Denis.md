@@ -43,5 +43,13 @@ WHERE {
 
 [end July 9]
 
+* moved SPARQL query logic to a Angular service (Entity service).
+* did a test about an idea how to combine SPARQLing with retrieving info from the loaded page in the Entity service 
+   * extended the service so it first looks for a piece of descriptive and correct JSON on a loaded page and if none found, SPARQLs the database. If a "preloaded" entity description is available, this JSON is fed to the proper Angular part of system. After this is done, the DOM element containing the preloaded description is removed.
+       * this means we can just include a JSON var with a list of triples at the server (in the HTML) and these will be shown then
+       * when we go from the page that was Angularilly built from a server-preloaded JSON, the new page where we go to is loaded in the Angular way (SPA). To ensure the Entity service doesn't read the preloaded JSON again, it is "burnt after reading".
+
+[end July 10]
+
 ### TODO:
-* RDFa scraping from noscript version to avoid double-loading on first DBpedia load
+* research RDFa scraping in JS instead of including JSON at server (less to send vs. more to compute)
