@@ -10,11 +10,11 @@ DBpedia Viewer
 see also [dbpv.wordpress.com](http://dbpv.wordpress.com)
 ## Warming up:
 ### Set up DBpedia mirror: DONE
-* DBpedia datasets import ([blogpost](http://dbpv.wordpress.com/2013/06/11/importing-dbpedia-3-8/)):
+* DBpedia datasets import ([blogpost](http://dbpv.wordpress.com/importing-dbpedia-3-8/)):
    * Opensource Virtuoso server up and running locally
    * imported most English DBpedia 3.8 datasets (except pagelinks and some problematic datasets)
 
-### Install DBpedia plugin in Virtuoso: TODO (next)
+### Install DBpedia plugin in Virtuoso: [done](http://dbpv.wordpress.com/installing-dbpedia-virtuoso-plugin/)
 
 ## Work:
 ### AngularJS:
@@ -51,8 +51,8 @@ WHERE {
 
 [end July 10]
 
-* installed dbpedia-dav.vad (DBpedia Virtuoso plugin) and [documented it](http://dbpv.wordpress.com/2013/07/11/installing-dbpedia-virtuoso-plugin/).
-* wrote a couple of blog posts describing [AngularJS](http://dbpv.wordpress.com/2013/07/11/angularjs-for-dbpv/) for this project and [no-JS support](http://dbpv.wordpress.com/2013/07/11/no-js-and-angularjs/).
+* installed dbpedia-dav.vad (DBpedia Virtuoso plugin) and [documented it](http://dbpv.wordpress.com/installing-dbpedia-virtuoso-plugin/).
+* wrote a couple of blog posts describing [AngularJS](http://dbpv.wordpress.com/angularjs-for-dbpv/) for this project and [no-JS support](http://dbpv.wordpress.com/no-js-and-angularjs/).
 * did some research on two-step loading of entity triples (to speed up perceived loading time) using the Angular way.
    * would require quite some refactoring
 
