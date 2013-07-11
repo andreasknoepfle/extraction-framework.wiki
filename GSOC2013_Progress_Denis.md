@@ -51,5 +51,12 @@ WHERE {
 
 [end July 10]
 
+* installed dbpedia-dav.vad (DBpedia Virtuoso plugin) and [documented it](http://dbpv.wordpress.com/2013/07/11/installing-dbpedia-virtuoso-plugin/).
+* wrote a couple of blog posts describing [AngularJS](http://dbpv.wordpress.com/2013/07/11/angularjs-for-dbpv/) for this project and [no-JS support](http://dbpv.wordpress.com/2013/07/11/no-js-and-angularjs/).
+* did some research on two-step loading of entity triples (to speed up perceived loading time) using the Angular way.
+   * would require quite some refactoring
+
+[end July 11]
+
 ### TODO:
 * research RDFa scraping in JS instead of including JSON at server (less to send vs. more to compute)
