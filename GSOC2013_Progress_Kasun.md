@@ -55,7 +55,7 @@ _) ENGINE=InnoDB DEFAULT CHARSET=utf8;_
 The leaf node detection, finding parent-child relationship approach mentioned in the 2nd week was abandoned due to following reasons.
 
 * "categories that don't have a broader category are not included in skos_categories dump"  
-evidence for this claim is discussed here [1](https://github.com/dbpedia/dbpedia-links/issues/16) [2](http://sourceforge.net/mailarchive/forum.php?thread_name=51CD5F8D.1080009%40fbk.eu&forum_name=dbpedia-developers)
+evidence for this claim is discussed here [1-issue#16](https://github.com/dbpedia/dbpedia-links/issues/16) [2- Mail Archive](http://sourceforge.net/mailarchive/forum.php?thread_name=51CD5F8D.1080009%40fbk.eu&forum_name=dbpedia-developers)
 * data freshness issues- since Dbpedia dumps nearly 1 year old and unavailability of synchronized sub-dumps for data analyze 
 
 ***
