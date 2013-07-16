@@ -86,3 +86,27 @@ More details on using Wikipedia Category and Categorylinks SQL dumps is drafted 
 ### Week 4 (8th July- 14th July)
 
 Identification on which are the administrative categories and how they are distributed according to 'cat_pages'
+
+Category (cat_id, cat_title,cat_pages,cat_subcats,cat_files,cat_hidden) 
+cat_pages - excludes pages in subcategories, but it contains  the count of other pages like talk:  pages, template: pages ect. with actual article pages
+
+Find out a way to filter out unnecessary pages(i.e. talk, help ect) from the these tables. 
+ 
+1.    Select all pages from “page” table where page_namespace=0 this would get us all article pages with 
+their ID’s
+
+2.   Then from the categorylinks table select entries “cl_from” for selected page_ID’s in step 1) 
+– this would give the categories only related to Actual pages
+
+3.    Use those selected categories in step 2)  to select leafnode candidates from the category table using 
+below query.
+SELECT * FROM `category` WHERE `cat_subcats`=0 AND `cat_pages`>0 AND `cat_pages`<threshold ";
+
+4. Then obtain parents of leaf nodes from the “categorylinks” table
+
+
+[YAGO approach recap](https://docs.google.com/document/d/1CM_VVOAW1Fmr6BL6y21w4cCrj3_SXx8Wvbz0H0wuABs/edit)
+
+[Lessons learned by analyzing category system](https://docs.google.com/document/d/1KKIamnKdlfSQVCQ-eX5OXgjAEAe64O00XHwFbA5L8HM/edit)
+
+### Week 5 (15th July- 21st July)
