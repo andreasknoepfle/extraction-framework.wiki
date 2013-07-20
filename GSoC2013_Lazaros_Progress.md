@@ -23,3 +23,5 @@ https://github.com/larjohn/metamin
 03/07/2013: Item viewing for errors
 
 10/07/2013: Created details view - demo available @ http://dbpedia.med.auth.gr/metamin/public/list
+
+20/07/2013: Working on views tests vs. errors
