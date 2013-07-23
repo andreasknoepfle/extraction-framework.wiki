@@ -110,3 +110,13 @@ SELECT * FROM `category` WHERE `cat_subcats`=0 AND `cat_pages`>0 AND `cat_pages`
 [Lessons learned by analyzing category system](https://docs.google.com/document/d/1KKIamnKdlfSQVCQ-eX5OXgjAEAe64O00XHwFbA5L8HM/edit)
 
 ### Week 5 (15th July- 21st July)
+
+Tried to export Wikipedia dumps in to Mysql database in local computer- this takes huge amount of time since Wikipedia dumps have larger dump files (Categorylinks dump ~8.5GB, Page dump ~2.5GB), Still import process is going on.
+
+Moved to lucene based approach for implementing algorithm mentioned in week 4
+
+1) Implement to lucene code for indexing and searching page dump for "select pages where page_namespace=0" (1st point of the algorithm mention in week 4)  DONE
+
+2) Implement to lucene code for indexing and searching categorylinks dump for "select entries “cl_from” for selected page_ID’s in step 1)". Filter duplicate categorynames (“cl_from”) -done
+
+3) Running  query SELECT * FROM `category` WHERE `cat_subcats`=0 AND `cat_pages`>0 AND `cat_pages`<threshold "; for selected category'ids in step 2) - IN PROGRESS
