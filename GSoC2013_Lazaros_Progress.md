@@ -25,3 +25,7 @@ https://github.com/larjohn/metamin
 10/07/2013: Created details view - demo available @ http://dbpedia.med.auth.gr/metamin/public/list
 
 20/07/2013: Working on views tests vs. errors
+
+28/07/2013: Introduced new concepts, bubble chart showcase for queries (todo: load real queries)
+
+----will be off for vacation till Aug 4th.
