@@ -120,3 +120,17 @@ Moved to lucene based approach for implementing algorithm mentioned in week 4
 2) Implement to lucene code for indexing and searching categorylinks dump for "select entries “cl_from” for selected page_ID’s in step 1)". Filter duplicate categorynames (“cl_from”) -done
 
 3) Running  query SELECT * FROM `category` WHERE `cat_subcats`=0 AND `cat_pages`>0 AND `cat_pages`<threshold "; for selected category'ids in step 2) - IN PROGRESS
+
+### Week 6 (22nd July- 28th July)
+
+New ideas for Identifying prominent categories, that emerged from the Skype call
+
+Wikipedia template rendering engines automatically creates consistent amount of leaf conceptual categories. The Set of categories generated upon templates can be extracted by querying the 'page' SQL dump. 
+
+        Here is an example to fix the idea (may not actually apply): Bill clinton uses the 'Persondata' template [1]. The rendering engine automatically creates the '1946 births' category given the 'DATE OF BIRTH' template property value.
+
+But need more clarification on how to select such data?
+
+'traverse back to the Nth parent', to identify prominent nodes rather than traversing only to the first parent. The reasons are by only traversing to first parent, the amount of conceptual categories getting could be large. 
+ 
+DBpedia resource clustering can be done by directly analyzing DBpedia data, since the category extractor already links each resource to all Wikipedia categories. After prominent leaves obtained, it can intersect them with category data.
