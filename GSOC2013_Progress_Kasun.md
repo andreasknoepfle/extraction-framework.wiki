@@ -134,3 +134,17 @@ But need more clarification on how to select such data?
 'traverse back to the Nth parent', to identify prominent nodes rather than traversing only to the first parent. The reasons are by only traversing to first parent, the amount of conceptual categories getting could be large. 
  
 DBpedia resource clustering can be done by directly analyzing DBpedia data, since the category extractor already links each resource to all Wikipedia categories. After prominent leaves obtained, it can intersect them with category data.
+
+Implementation/modification of the prominent node detection algorithm. However this algorithm is need to be tested also need to be extended to handling traverse back to the n-th parent 
+ 
+
+        FOR EACH leaf node
+        FOR EACH parent node 
+            {
+             traverse back to the parent
+             check whether all children are leaf nodes
+             IF all the children are leaf nodes
+             THEN group all children into a cluster and make it a prominent node
+            }
+        IF none of the parent node is a prominent node
+        THEN make the leaf node a prominent node
