@@ -148,3 +148,7 @@ Implementation/modification of the prominent node detection algorithm. However t
             }
         IF none of the parent node is a prominent node
         THEN make the leaf node a prominent node
+
+### Week 7 (29th July- 05th August) (Mid Term Evaluation Week)
+
+Running/ Calculation/ filtering of leaf node candidates  
