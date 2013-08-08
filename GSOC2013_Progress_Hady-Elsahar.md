@@ -73,11 +73,10 @@ important links/Discussions :
 --- off to Leipzig 2-8 > 6-8 
 ***
 ### **week 8 [5-8-2013] - [11-8-2013] :**
-
+* Running [wda-export-data.py](https://github.com/mkroetzsch/wda) script on lgd server 
 
 
 important discussions/Links :
 *  [**WikiData RDF export available**](http://www.mail-archive.com/dbpedia-developers@lists.sourceforge.net/msg00203.html) 
-
 
 
