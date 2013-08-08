@@ -55,7 +55,7 @@
 * [Different Language links Files ](http://sourceforge.net/mailarchive/message.php?msg_id=31106920)
 
 ***
-### **Language Links Extraction [1-7-2013] -> [1-8-2013] :**
+### Weeks 4,5,6,7 **Language Links Extraction [1-7-2013] -> [1-8-2013] :**
 
 * step 1: Creating Master LLinks file (replacing the old bash commands with scala code) 
 * Step 2: Creating specific LLinks extraction in folders (after some number of code iterations we agreed upon that we can depend on that [links comes in blocks](http://www.mail-archive.com/dbpedia-developers@lists.sourceforge.net/msg00173.html) ) , [Implemented Algorithm](http://www.mail-archive.com/dbpedia-developers@lists.sourceforge.net/msg00167.html)
