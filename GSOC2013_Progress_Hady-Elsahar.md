@@ -53,3 +53,18 @@
 
 **important discussions :**
 * [Different Language links Files ](http://sourceforge.net/mailarchive/message.php?msg_id=31106920)
+
+***
+### ** Language Links Extraction [1-7-2013] -> [1-8-2013] :**
+
+* step 1: Creating Master LLinks file (replacing the old bash commands with scala code) 
+* Step 2: Creating specific LLinks extraction in folders (after some number of code iterations we agreed upon that we can depend on that [links comes in blocks](http://www.mail-archive.com/dbpedia-developers@lists.sourceforge.net/msg00173.html) ) , [Implemented Algorithm](http://www.mail-archive.com/dbpedia-developers@lists.sourceforge.net/msg00167.html)
+* updating code to utilize some Extraction framework utilities instead of rewriting them 
+* Code Reviews [1](http://www.mail-archive.com/dbpedia-developers@lists.sourceforge.net/msg00179.html) , [2](http://www.mail-archive.com/dbpedia-developers@lists.sourceforge.net/msg00190.html) ,[3](http://www.mail-archive.com/dbpedia-developers@lists.sourceforge.net/msg00191.html) 
+* More code reviews , some code conflicts 
+
+important links/Discussions :
+* [implicit conversions in Scala](http://www.mail-archive.com/dbpedia-developers@lists.sourceforge.net/msg00194.html)
+* [Master branch uses Scala 2.9 , Dump branch uses Scala 2.10 ](http://www.mail-archive.com/dbpedia-developers@lists.sourceforge.net/msg00189.html)
+* [Updating RichReader.foreach to support end of lines detection](http://www.mail-archive.com/dbpedia-developers@lists.sourceforge.net/msg00200.html) 
+* recent commits : https://github.com/hadyelsahar/extraction-framework/commits/lang-link-extract
