@@ -68,3 +68,16 @@ important links/Discussions :
 * [Master branch uses Scala 2.9 , Dump branch uses Scala 2.10 ](http://www.mail-archive.com/dbpedia-developers@lists.sourceforge.net/msg00189.html)
 * [Updating RichReader.foreach to support end of lines detection](http://www.mail-archive.com/dbpedia-developers@lists.sourceforge.net/msg00200.html) 
 * recent commits : https://github.com/hadyelsahar/extraction-framework/commits/lang-link-extract
+
+***
+--- off to Leipzig 2-8 > 6-8 
+***
+### **week 8 [5-8-2013] - [11-8-2013] :**
+
+
+
+important discussions/Links :
+*  [**WikiData RDF export available**](http://www.mail-archive.com/dbpedia-developers@lists.sourceforge.net/msg00203.html) 
+
+
+
