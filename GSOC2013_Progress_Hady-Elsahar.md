@@ -107,4 +107,4 @@ ps: in steps 3 and 4 update the arguments of each script (the location of input 
 **Updates #2:**
 * Running the new version of wda python script
 * Running rapper on the resulted dump (`/Datasets/turtle-20130811-links.ttl`)
-* [**Bugs Found **] only 7.5M  .nt  triples extracted found in (`/Datasets/turtle-20130811-links.nt`)
+* [Bugs Found] only 7.5M triples extracted (500K more) in (`/Datasets/turtle-20130811-links.nt`)
