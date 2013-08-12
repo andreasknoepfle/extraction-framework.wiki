@@ -80,6 +80,7 @@ important links/Discussions :
 important discussions/Links :
 *  [**WikiData RDF export available**](http://www.mail-archive.com/dbpedia-developers@lists.sourceforge.net/msg00203.html) 
 
+------------------------------------------------------------
 
 ### **week 9 [12-8-2013] - [18-8-2013] :**
 
@@ -92,19 +93,18 @@ important discussions/Links :
 * Generate specific Language links files : 
  `sudo mvn scala:run -Dlauncher=GenerateLLSpecificFiles`
 
-ps: in steps 3 and 4 update the arguments of each script (the location of input / output dumps ) in the pom.xml file inside the scripts folder 
+ps: in steps 3 and 4 update the arguments of each script (the location of input / output dumps ) in the pom.xml file inside the scripts folder
 
-what's done so far : 
-* 7 millions triples that passed from rapper phase without encountering a bug 
-* Running Master LL files extraction   ( the output dump in  /root/hady_wikidata_extraction/Datasets/languagelinks/MasterLLfile.nt )
-* Running Specific LL files extraction ( the output now is in /root/hady_wikidata_extraction/Datasets/languagelinks/LLfiles/ )
+**what's done so far :**
+* 7M triples that passed from rapper phase without encountering a bug 
+* Running Master LL files extraction   ( the output dump in `/root/hady_wikidata_extraction/Datasets/languagelinks/MasterLLfile.nt` )
+* Running Specific LL files extraction ( the output now is in `/root/hady_wikidata_extraction/Datasets/languagelinks/LLfiles/` )
 
-**Benchmark ( for the 7 Million triples on the lgd server):**
+**Benchmark (for the 7 Million triples on the lgd server):**
 * Generating Master LLfile  : 28 secs
 * Generating Sepcific Files : 3 Minutes ,10 seconds
 
-----------------------------------------------
-* Running the new version of wda python script 
-* Running rapper on the resulted dump ( /Datasets/turtle-20130811-links.ttl )
-* [**Bugs Found **] only 7.5M  .nt  triples extracted found in (/Datasets/turtle-20130811-links.nt)
-
+**Updates #2:**
+* Running the new version of wda python script
+* Running rapper on the resulted dump (`/Datasets/turtle-20130811-links.ttl`)
+* [**Bugs Found **] only 7.5M  .nt  triples extracted found in (`/Datasets/turtle-20130811-links.nt`)
