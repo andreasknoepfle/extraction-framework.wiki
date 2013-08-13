@@ -162,10 +162,23 @@ Following query is executed on the categories that are having more than 0 catego
 
    SELECT COUNT(*) FROM `page_category` WHERE `cat_subcats`=0  AND `cat_pages`< Threshold
 
-where Threshold varied from 1 to 1000
+where Threshold varied from 1 to 1000, making `cat_subcats`=0 enable to select categories that don't have sub categories, i.e. leaf node categories 
 
 [Calculation Satistics](https://docs.google.com/spreadsheet/ccc?key=0Aoa--sBI41cCdGx3SFE3am9rTGZQeFNXZG5XSWx0d3c#gid=0)
 Obtained following graph through calculations ![No of Pages vs No of Categories](http://i.imgur.com/iPNwK2Z.png)
 
-This shows how many categories have given number of pages, e.g. there are 341446 categories having less than 10 pages. 
+This shows how many categories have given number of pages, e.g. there are 341446 categories having less than 10 pages.
 
+A proper Threshold is needed to be selected to justify the above heuristic.
+
+Once leaf node candidates selected, calculation of parent-child relationship is done by this method.
+
+1) Obtain leafnode category names(CATEGORY_NAME) from (3 , get the page_id for that category
+ from the “page” table 
+(SELECT page_id FROM `page` WHERE `page_title`=”CATEGORY_NAME” AND `page_namespace`=14) 
+
+2) Use that category page_id to get the parent of that category from categorylinks table
+ (SELECT cl_to FROM `categorylinks` WHERE `cl_from`=”category page_id”
+
+parent-child relationship is obtained
+    
