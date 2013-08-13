@@ -29,3 +29,5 @@ https://github.com/larjohn/metamin
 28/07/2013: Introduced new concepts, bubble chart showcase for queries (todo: load real queries)
 
 ----will be off for vacation till Aug 4th.
+
+13/08/2013: Updated breadcrumbs, introduced Wikipedia category facets
