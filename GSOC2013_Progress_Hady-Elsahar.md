@@ -111,4 +111,4 @@ ps: in steps 3 and 4 update the arguments of each script (the location of input 
 
 
 ### important links :
-* [wda script Dumb Bugs](https://github.com/mkroetzsch/wda/issues/1#issuecomment-22529993)
+* [wda script Dump Bug report](https://github.com/mkroetzsch/wda/issues/1#issuecomment-22529993)
