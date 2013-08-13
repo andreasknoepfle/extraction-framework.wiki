@@ -151,4 +151,21 @@ Implementation/modification of the prominent node detection algorithm. However t
 
 ### Week 7 (29th July- 05th August) (Mid Term Evaluation Week)
 
-Running/ Calculation/ filtering of leaf node candidates  
+Running/ Calculation/ filtering of leaf node candidates 
+
+### Week 8 (06th August- 12th August)
+
+Filtering of categories based on following heuristic
+ Heuristic- Categories having more than certain number of pages are not actual categories, i.e. they are administrative or some other type. (e.g. Categories having more than 100 pages are not possibly actual categories)
+
+Following query is executed on the categories that are having more than 0 category pages 
+
+   SELECT COUNT(*) FROM `page_category` WHERE `cat_subcats`=0  AND `cat_pages`< Threshold
+
+where Threshold varied from 1 to 1000
+
+[Calculation Satistics](https://docs.google.com/spreadsheet/ccc?key=0Aoa--sBI41cCdGx3SFE3am9rTGZQeFNXZG5XSWx0d3c#gid=0)
+Obtained following graph through calculations ![No of Pages vs No of Categories](http://i.imgur.com/iPNwK2Z.png)
+
+This shows how many categories have given number of pages, e.g. there are 341446 categories having less than 10 pages. 
+
