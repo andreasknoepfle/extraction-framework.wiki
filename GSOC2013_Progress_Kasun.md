@@ -173,12 +173,56 @@ A proper Threshold is needed to be selected to justify the above heuristic.
 
 Once leaf node candidates selected, calculation of parent-child relationship is done by this method.
 
-1) Obtain leafnode category names(CATEGORY_NAME) from (3 , get the page_id for that category
- from the “page” table 
+1) Obtain leafnode category names(CATEGORY_NAME) from  the “page” table 
 (SELECT page_id FROM `page` WHERE `page_title`=”CATEGORY_NAME” AND `page_namespace`=14) 
 
-2) Use that category page_id to get the parent of that category from categorylinks table
+2) One page_id's of child nodes are obtained, use that category page_id to get the parent of that category from categorylinks table
  (SELECT cl_to FROM `categorylinks` WHERE `cl_from`=”category page_id”
 
-parent-child relationship is obtained
+3) Insert data obtained into parent-child relationship table below.(all categories(child- parent) inserted in to node table and their relationship inserted in to edge table)
+
+* Node Table
+
+***
+
+_CREATE TABLE IF NOT EXISTS `node` (_
+  _`node_id` int(10) NOT NULL AUTO_INCREMENT,_
+  _`category_name` varchar(40) NOT NULL,_
+  _`is_leaf` tinyint(1) NOT NULL,_
+  _`is_prominent` tinyint(1) NOT NULL,_
+  _`score_interlang` double DEFAULT NULL,_
+  _`score_edit_histo` double NOT NULL,_
+  _PRIMARY KEY (`node_id`),_
+  _UNIQUE KEY `category_name` (`category_name`)_
+_) ENGINE=InnoDB DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;_
+
+* Edge Table
+
+***
+
+_CREATE TABLE IF NOT EXISTS `edges` (_
+  _`parent_id` int(10) NOT NULL,_
+  _`child_id` int(10) NOT NULL,_
+  _PRIMARY KEY (`parent_id`,`child_id`)_
+_) ENGINE=InnoDB DEFAULT CHARSET=utf8;_
+ 
+
+### Week 9 (13th August- 19th August)
+
+Some problems- It's taking huge amount of time to do SQL query operations of the above(week #8) "1) 2) 3)" steps.
+
+Solutions- Came up with a different approach based on lucene index and search to handle above select queries.    
+
+Done lucne indexing for results of following queries, and relevant search queries. code is updated [here](http://i.imgur.com/iPNwK2Z.png)
+
+1) SELECT page_id, page FROM `page` WHERE `page_namespace`=14
+
+2) SELECT cl_from, cl_to FROM `categorylinks`
+
+### Week 10 (20th August- 26th August)
+
+
+
+
+
     
