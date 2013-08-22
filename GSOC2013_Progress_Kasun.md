@@ -213,7 +213,7 @@ Some problems- It's taking huge amount of time to do SQL query operations of the
 
 Solutions- Came up with a different approach based on lucene index and search to handle above select queries.    
 
-Done lucne indexing for results of following queries, and relevant search queries. code is updated [here](http://i.imgur.com/iPNwK2Z.png)
+Done lucne indexing for results of following queries, and relevant search queries. code is updated [here](https://github.com/kkasunperera/dbpedia/commit/6d0e4aafd9489326efc0751152a15e9277782c94)
 
 1) SELECT page_id, page FROM `page` WHERE `page_namespace`=14
 
