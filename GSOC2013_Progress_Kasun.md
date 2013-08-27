@@ -225,6 +225,17 @@ Done lucne indexing for results of following queries, and relevant search querie
 
 Download page-edit history data sets and interlaguagelinks.sql data sets and investigate mechanism to use them for the prominent node discovery.
 
+Interlanguagelinks
+
+--------------------
+ Done Lucene indexing of the table fields inorder to get the count of no of interlanguage links for each page.
+
+Page-edit-history data files
+
+----------------------------
+Downloaded 119 selected edit-history files that are contain info about category page edit history. List of files downloaded available [here] (https://docs.google.com/document/d/10uvr0_zlMitlsFyJ3eOknc31wPe8xftUx6Nc7nxhJJw/edit?usp=sharing) 
+But decompressed each file will take around ~40GB; BIG DATA (119*$40GB). Need to investigate different approach to extract information from these files.  
+
 Investigate on YAGO used Noun Group parser and Pling- Stemmer to extract conceptual categories.  
 
 
