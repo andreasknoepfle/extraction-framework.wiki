@@ -221,7 +221,11 @@ Done lucne indexing for results of following queries, and relevant search querie
 
 ### Week 10 (20th August- 26th August)
 
+(Waiting until parent-child data input to MySql database operation finish)
 
+Download page-edit history data sets and interlaguagelinks.sql data sets and investigate mechanism to use them for the prominent node discovery.
+
+Investigate on YAGO used Noun Group parser and Pling- Stemmer to extract conceptual categories.  
 
 
 
