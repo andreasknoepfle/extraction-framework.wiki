@@ -31,3 +31,5 @@ https://github.com/larjohn/metamin
 ----will be off for vacation till Aug 4th.
 
 13/08/2013: Updated breadcrumbs, introduced Wikipedia category facets
+
+01/09/2013: Implemented the debug ontology into the framework
