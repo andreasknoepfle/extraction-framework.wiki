@@ -115,13 +115,24 @@ ps: in steps 3 and 4 update the arguments of each script (the location of input 
 
 ------------------------------------------------------------
 ### **week 10 [19-8-2013] - [25-8-2013] :**
-
+* WikiData-DBpedia-Dump-Release-v.0.1 
 
 ### important links :
+* [WikiData DBpedia Dump-Release v.0.1](https://github.com/hadyelsahar/extraction-framework/wiki/WikiData-DBpedia-Dump-Release-v.0.1)
+
 ------------------------------------------------------------
 ### **week 11 [26-8-2013] - [1-9-2013] :**
 
 
 ### important links :
+------------------------------------------------------------
+### **week 12 [2-9-2013] - [8-9-2013] :**
+* Re-implementing Quad Method to accept Wikidata (String) properties with unknown language 
+```
+quads += new Quad(null , DBpediaDatasets.WikidataFacts, subjectUri, property ,fact , page.sourceUri, context.ontology.datatypes("xsd:string"))
+```
+* 
 
+
+### important links :
 
