@@ -240,4 +240,13 @@ Investigate on YAGO used Noun Group parser and Pling- Stemmer to extract concept
 
 ### Week 11 (27th August- 2nd September)
 
+Parent-child relationship calculation and pushing output to MySql database operation taken huge amount of time. Stopped the process and wrote code for a complete Lucene based calculations.
+
+Received access to Italian Dbpedia server to run the calculations/ database operations.
+Push all dumps to the Dbpedia server,set up the database and other configurations.
+
+Run code for the prominent node discovery on the Dbpedia server (Waiting for the process finish, Seems it's, taking some time,possible bug in the code??)
+
+### Week 12 (3rd September- 9th September)
+
     
