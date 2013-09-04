@@ -131,8 +131,11 @@ ps: in steps 3 and 4 update the arguments of each script (the location of input 
 ```
 quads += new Quad(null , DBpediaDatasets.WikidataFacts, subjectUri, property ,fact , page.sourceUri, context.ontology.datatypes("xsd:string"))
 ```
-* 
+* updated Ontology Reader class to get properties/class mappings between WikiData and DBpedia 
+* Wikidata Mapped Dump produced with Mapped properties for URI triples only
 
 
 ### important links :
+* update ontologyReader class commits : [1](https://github.com/hadyelsahar/extraction-framework/commit/a503473ffa4a6568c49a060ecc91c024fec74591), [2](https://github.com/hadyelsahar/extraction-framework/commit/72f6436538fe2e2c0fd460955608441d48686a4e)
+* [Discussion about using either Wikidata URIs or DBpedia new namespace for them](http://www.mail-archive.com/dbpedia-discussion@lists.sourceforge.net/msg05456.html)
 
