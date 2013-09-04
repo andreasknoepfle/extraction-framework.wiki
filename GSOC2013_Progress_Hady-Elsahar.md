@@ -133,7 +133,7 @@ quads += new Quad(null , DBpediaDatasets.WikidataFacts, subjectUri, property ,fa
 ```
 * updated Ontology Reader class to get properties/class mappings between WikiData and DBpedia 
 * Wikidata Mapped Dump produced with Mapped properties for URI triples only
-
+* added NodeType to SimpleNode for each extractor to know type of data returned from parser (LL,Labels,MappedFacts,Facts)
 
 ### important links :
 * update ontologyReader class commits : [1](https://github.com/hadyelsahar/extraction-framework/commit/a503473ffa4a6568c49a060ecc91c024fec74591), [2](https://github.com/hadyelsahar/extraction-framework/commit/72f6436538fe2e2c0fd460955608441d48686a4e)
