@@ -249,4 +249,14 @@ Run code for the prominent node discovery on the Dbpedia server (Waiting for the
 
 ### Week 12 (3rd September- 9th September)
 
+Filtering conceptual categories
+
+1) A category was broken into a pre-modiﬁer , a head  and a post-modiﬁer using the [Noun Group Parser] (http://www.mpi-inf.mpg.de/yago-naga/javatools/doc/javatools/parsers/NounGroup.html). 
+e.g. Naturalized citizens of the United States:- pre-modiﬁer (Naturalized), a head (citizens) and a post-modiﬁer (of the United States). 
+
+Heuristics obtained based on YAGO approach,
+If the head of the category name is a plural word, the category is most likely a conceptual category.
+
+2) Then used the [Pling-Stemmer] (http://www.mpi-inf.mpg.de/yago-naga/javatools/doc/javatools/parsers/PlingStemmer.html) to identify plural words and obtained a set of conceptual categories for Wikipedia categories. 
+
     
