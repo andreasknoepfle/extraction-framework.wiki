@@ -17,3 +17,8 @@ Edit the maintenace/tables.sql file of your mediawiki installation and append `D
       ufg_user int unsigned NOT NULL default 0,
       ufg_group varbinary(255) NOT NULL default ''
     ) /*$wgDBTableOptions*/ DEFAULT CHARACTER SET binary  ;`
+
+Create a MySQL database i.e. `dbpedia_live` and load the tables.sql in that database. Then run the following command
+    java -jar mwdumper.jar --format=sql:1.5 pages_full.xml.bz2 
+    | mysql -u <username> -p -f --default-character-set=utf8 <databasename>
+
