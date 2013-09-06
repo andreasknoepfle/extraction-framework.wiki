@@ -23,3 +23,4 @@ Create a MySQL database i.e. `dbpedia_live` and load the tables.sql in that data
     java -jar mwdumper.jar --format=sql:1.5 pages_full.xml.bz2 
     | mysql -u <username> -p -f --default-character-set=utf8 <databasename>
 
+If the import fails try a different dump. After a successful import, load the other tables dumps (image, imagelinks, langlinks, templatelinks) into the database.
