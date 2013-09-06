@@ -72,6 +72,7 @@ Updates various settings for all Wikipedia language editions
 ## Server Module
 TODO
 ## Live Module
-TODO
+If you want to setup a new DBpedia Live instance use [this page](DBpedia-live)
+
 ## Wiktionary Module
 TODO
