@@ -10,3 +10,10 @@ First download the following files from the latest [Wikipedia dump](http://dumps
 
 and unzip the latest [mediawiki](http://www.mediawiki.org/wiki/Download) into a folder visible to your apache server.
 
+Edit the maintenace/tables.sql file of your mediawiki installation and append `DEFAULT CHARACTER SET binary` after every table definition. E.g.:
+
+    CREATE TABLE /*_*/user_former_groups (
+      -- Key to user_id
+      ufg_user int unsigned NOT NULL default 0,
+      ufg_group varbinary(255) NOT NULL default ''
+    ) /*$wgDBTableOptions*/ DEFAULT CHARACTER SET binary  ;`
