@@ -199,7 +199,7 @@ quads += new Quad(null , DBpediaDatasets.WikidataFacts, subjectUri, property ,fa
 * [Update DateTime parser Commit ](https://github.com/hadyelsahar/extraction-framework/commit/7d7889ebb26d55ee04c8ac664dcb5dc70f90188e)
 
 ------------------------------------------------------------
-### **week 12 [9-9-2013] - [15-9-2013] :**
+### **week 13 [9-9-2013] - [15-9-2013] :**
 * updated WikidataMappedFactsExtractor to generate MappedFacts for wikidata properties of Datatype CommonMediafile and String in the form :
 ```
 <http://wikidata.dbpedia.org/resource/Q7194> <http://dbpedia.org/ontology/imageFlag> <http://commons.wikimedia.org/wiki/File:Flag_of_Girona_province_(unofficial).svg> .
