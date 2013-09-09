@@ -148,3 +148,13 @@ quads += new Quad(null , DBpediaDatasets.WikidataFacts, subjectUri, property ,fa
 * update ontologyReader class commits : [1](https://github.com/hadyelsahar/extraction-framework/commit/a503473ffa4a6568c49a060ecc91c024fec74591), [2](https://github.com/hadyelsahar/extraction-framework/commit/72f6436538fe2e2c0fd460955608441d48686a4e)
 * [Discussion about using either Wikidata URIs or DBpedia new namespace for them](http://www.mail-archive.com/dbpedia-discussion@lists.sourceforge.net/msg05456.html)
 * [DateTime format for Wikidata Properties](https://www.wikidata.org/wiki/Special:ListDatatypes#time)
+* [Update DateTime parser Commit ](https://github.com/hadyelsahar/extraction-framework/commit/7d7889ebb26d55ee04c8ac664dcb5dc70f90188e)
+
+------------------------------------------------------------
+### **week 12 [9-9-2013] - [15-9-2013] :**
+* updated WikidataMappedFactsExtractor to generate MappedFacts for wikidata properties of Datatype CommonMediafile and String.
+* 
+
+
+### important links :
+
