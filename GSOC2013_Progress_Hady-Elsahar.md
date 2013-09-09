@@ -148,7 +148,7 @@ ps: in steps 3 and 4 update the arguments of each script (the location of input 
 <http://wikidata.dbpedia.org/resource/Q549> <http://www.wikidata.org/entity/P18> "http://commons.wikimedia.org/wiki/File:HM_Orange_M_Sarawut.jpg"@en .
 <http://wikidata.dbpedia.org/resource/Q549> <http://www.wikidata.org/entity/P373> "Betta splendens"@en .
 ```
-* **WikiData-DBpedia-Dump-Release-v.0.1 **
+* **WikiData-DBpedia-Dump-Release-v.0.1**
 
 ### important links :
 * [WikiData DBpedia Dump-Release v.0.1](https://github.com/hadyelsahar/extraction-framework/wiki/WikiData-DBpedia-Dump-Release-v.0.1)
