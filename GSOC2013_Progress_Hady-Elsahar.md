@@ -156,8 +156,13 @@ ps: in steps 3 and 4 update the arguments of each script (the location of input 
 
 ------------------------------------------------------------
 ### **week 11 [26-8-2013] - [1-9-2013] :**
+* adding `Wikidata` namespace to the mapping wiki to allow using of `wikidata:xx` indicating wikidata entities 
+* writing some command lines to get updated Mappings properties from live owl file
+* building documents for allowing community contribution of adding Mappings between Wikidata and DBpedia properties
 
 ### important links :
+* [manual for adding Mappings between DBpedia and Wikidata properties](https://github.com/hadyelsahar/extraction-framework/wiki/Mapping-WikData-to-DBpedia-properties)
+* [GDoc for already Mapped properties ](https://docs.google.com/spreadsheet/ccc?key=0AiphXcnJyGG-dHFHY2JaMUlaOUFBaDRMclFaeUpYSEE#gid=0)
 ------------------------------------------------------------
 ### **week 12 [2-9-2013] - [8-9-2013] :**
 * Re-implementing Quad Method to accept Wikidata (String) properties with unknown language 
@@ -167,6 +172,13 @@ quads += new Quad(null , DBpediaDatasets.WikidataFacts, subjectUri, property ,fa
 * updated Ontology Reader class to get properties/class mappings between WikiData and DBpedia 
 * Wikidata Mapped Dump produced with Mapped properties for URI triples only
 * added NodeType to SimpleNode for each extractor to know type of data returned from parser (LL,Labels,MappedFacts,Facts)
+* updating JsonParser to return Data for Mapped extractor in nodes with it's NodeType
+* updating WikidataMappedFactsExtractor to generate triples for Wikidata properties of Type `globecoordinate` in the form 
+```
+<http://wikidata.dbpedia.org/resource/Q5689> <http://www.w3.org/2003/01/geo/wgs84_pos#lat> "60"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://wikidata.dbpedia.org/resource/Q5689> <http://www.georss.org/georss/point> "POINT(60 20)" .
+<http://wikidata.dbpedia.org/resource/Q5689> <http://www.w3.org/2003/01/geo/wgs84_pos#long> "20"^^<http://www.w3.org/2001/XMLSchema#float> .
+```
 * Adding Regex in DateTime Parser to parse Wikidata Time in the ISO8601 Format
 * updating WikidataMappedFactsExtractor to generate Triples with Wikidata Time facts , Mapped to DBpedia properties and DBpedia dataTypes 
 ```
@@ -185,7 +197,14 @@ quads += new Quad(null , DBpediaDatasets.WikidataFacts, subjectUri, property ,fa
 
 ------------------------------------------------------------
 ### **week 12 [9-9-2013] - [15-9-2013] :**
-* updated WikidataMappedFactsExtractor to generate MappedFacts for wikidata properties of Datatype CommonMediafile and String.
+* updated WikidataMappedFactsExtractor to generate MappedFacts for wikidata properties of Datatype CommonMediafile and String in the form :
+```
+<http://wikidata.dbpedia.org/resource/Q7194> <http://dbpedia.org/ontology/imageFlag> <http://commons.wikimedia.org/wiki/File:Flag_of_Girona_province_(unofficial).svg> .
+<http://wikidata.dbpedia.org/resource/Q5772> <http://dbpedia.org/ontology/imageFlag> <http://commons.wikimedia.org/wiki/File:Flag_of_the_Region_o
+f_Murcia.svg> .
+<http://wikidata.dbpedia.org/resource/Q9465> <http://dbpedia.org/ontology/individualisedGnd> "4015602-3" .
+<http://wikidata.dbpedia.org/resource/Q9957> <http://dbpedia.org/ontology/individualisedGnd> "118998935" .
+```
 
 
 ### important links :
