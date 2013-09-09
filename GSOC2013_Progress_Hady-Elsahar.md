@@ -115,14 +115,47 @@ ps: in steps 3 and 4 update the arguments of each script (the location of input 
 
 ------------------------------------------------------------
 ### **week 10 [19-8-2013] - [25-8-2013] :**
-* WikiData-DBpedia-Dump-Release-v.0.1 
+* Setting Extraction framework environment and Running initial Code added for WikiJsonParer Language links Extraction (locally and on the lgd server)
+* updating Extraction Framework to Download Wikidata Dumps and Daily Wikidata Dumps
+* Writing a WikidataLLExtractor for extraction of DBpedia Language links in the format 
+```
+<http://oc.dbpedia.org/resource/Betta_splendens> <http://www.w3.org/2002/07/owl#sameAs> <http://ceb.dbpedia.org/resource/Betta_splendens> .
+<http://oc.dbpedia.org/resource/Betta_splendens> <http://www.w3.org/2002/07/owl#sameAs> <http://war.dbpedia.org/resource/Betta_splendens> .
+<http://oc.dbpedia.org/resource/Betta_splendens> <http://www.w3.org/2002/07/owl#sameAs> <http://bn.dbpedia.org/resource/সিয়ামিজ_লড়াকু_মাছ> .
+```
+* updating WikidataJsonParser for extraction of WikiData Labels
+* Writing a WikidataLLExtractor for extraction of DBpedia Language links in the format 
+```
+<http://wikidata.dbpedia.org/resource/Q549> <http://www.w3.org/2000/01/rdf-schema#label> "Bojovnica pestrá"@sk .
+<http://wikidata.dbpedia.org/resource/Q549> <http://www.w3.org/2000/01/rdf-schema#label> "Beta"@tr .
+<http://wikidata.dbpedia.org/resource/Q549> <http://www.w3.org/2000/01/rdf-schema#label> "Жауынгер балық"@kk .
+```
+* Creating wikidataSameasExtractor to extract sameeas Mapping links between Wikidata entities and DBpedia URIs
+```
+<http://wikidata.dbpedia.org/resource/Q1934> <http://www.w3.org/2002/07/owl#sameAs> <http://da.dbpedia.org/resource/Sidney_Govou> .
+<http://wikidata.dbpedia.org/resource/Q1934> <http://www.w3.org/2002/07/owl#sameAs> <http://bg.dbpedia.org/resource/Сидни_Гову> .
+<http://wikidata.dbpedia.org/resource/Q1934> <http://www.w3.org/2002/07/owl#sameAs> <http://ar.dbpedia.org/resource/سيدني_غوفو> .
+```
+* updating WikidataJsonParser to allow wikidata Facts extraction 
+* Creating wikidataFactsExtractor to extract Wikidata Facts Triples in the form 
+```
+<http://wikidata.dbpedia.org/resource/Q1569> <http://www.wikidata.org/entity/P473> "040"@en .
+<http://wikidata.dbpedia.org/resource/Q1569> <http://www.wikidata.org/entity/P625> "53 10"@en .
+<http://wikidata.dbpedia.org/resource/Q1569> <http://www.wikidata.org/entity/P281> "20537"@en .
+<http://wikidata.dbpedia.org/resource/Q1569> <http://www.wikidata.org/entity/P131> <http://wikidata.dbpedia.org/resource/Q1626> .
+<http://wikidata.dbpedia.org/resource/Q1569> <http://www.wikidata.org/entity/P107> <http://wikidata.dbpedia.org/resource/Q618123> .
+<http://wikidata.dbpedia.org/resource/Q549> <http://www.wikidata.org/entity/P574> "+00000001910-01-01T00:00:00Z"@en .
+<http://wikidata.dbpedia.org/resource/Q549> <http://www.wikidata.org/entity/P18> "http://commons.wikimedia.org/wiki/File:HM_Orange_M_Sarawut.jpg"@en .
+<http://wikidata.dbpedia.org/resource/Q549> <http://www.wikidata.org/entity/P373> "Betta splendens"@en .
+```
+* **WikiData-DBpedia-Dump-Release-v.0.1 **
 
 ### important links :
 * [WikiData DBpedia Dump-Release v.0.1](https://github.com/hadyelsahar/extraction-framework/wiki/WikiData-DBpedia-Dump-Release-v.0.1)
+* [sample proposal for WikiData LiftJson Parser for Language links](https://github.com/dbpedia/extraction-framework/pull/35)
 
 ------------------------------------------------------------
 ### **week 11 [26-8-2013] - [1-9-2013] :**
-
 
 ### important links :
 ------------------------------------------------------------
@@ -153,8 +186,7 @@ quads += new Quad(null , DBpediaDatasets.WikidataFacts, subjectUri, property ,fa
 ------------------------------------------------------------
 ### **week 12 [9-9-2013] - [15-9-2013] :**
 * updated WikidataMappedFactsExtractor to generate MappedFacts for wikidata properties of Datatype CommonMediafile and String.
-* 
 
 
 ### important links :
-
+* [no Wikidata properties Yet for "numbers" and "numbers for units".](http://lists.wikimedia.org/pipermail/wikidata-l/2013-September/002844.html)
