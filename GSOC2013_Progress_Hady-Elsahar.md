@@ -151,7 +151,7 @@ ps: in steps 3 and 4 update the arguments of each script (the location of input 
 * **WikiData-DBpedia-Dump-Release-v.0.1**
 
 ### important links :
-* [WikiData DBpedia Dump-Release v.0.1](https://github.com/hadyelsahar/extraction-framework/wiki/WikiData-DBpedia-Dump-Release-v.0.1)
+* **[WikiData DBpedia Dump-Release v.0.1](https://github.com/hadyelsahar/extraction-framework/wiki/WikiData-DBpedia-Dump-Release-v.0.1)**
 * [sample proposal for WikiData LiftJson Parser for Language links](https://github.com/dbpedia/extraction-framework/pull/35)
 
 ------------------------------------------------------------
@@ -159,10 +159,12 @@ ps: in steps 3 and 4 update the arguments of each script (the location of input 
 * adding `Wikidata` namespace to the mapping wiki to allow using of `wikidata:xx` indicating wikidata entities 
 * writing some command lines to get updated Mappings properties from live owl file
 * building documents for allowing community contribution of adding Mappings between Wikidata and DBpedia properties
+* adding mappings for 21 Wikidata properties
 
 ### important links :
 * [manual for adding Mappings between DBpedia and Wikidata properties](https://github.com/hadyelsahar/extraction-framework/wiki/Mapping-WikData-to-DBpedia-properties)
 * [GDoc for already Mapped properties ](https://docs.google.com/spreadsheet/ccc?key=0AiphXcnJyGG-dHFHY2JaMUlaOUFBaDRMclFaeUpYSEE#gid=0)
+
 ------------------------------------------------------------
 ### **week 12 [2-9-2013] - [8-9-2013] :**
 * Re-implementing Quad Method to accept Wikidata (String) properties with unknown language 
