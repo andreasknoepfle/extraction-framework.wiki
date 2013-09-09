@@ -134,8 +134,17 @@ quads += new Quad(null , DBpediaDatasets.WikidataFacts, subjectUri, property ,fa
 * updated Ontology Reader class to get properties/class mappings between WikiData and DBpedia 
 * Wikidata Mapped Dump produced with Mapped properties for URI triples only
 * added NodeType to SimpleNode for each extractor to know type of data returned from parser (LL,Labels,MappedFacts,Facts)
+* Adding Regex in DateTime Parser to parse Wikidata Time in the ISO8601 Format
+* updating WikidataMappedFactsExtractor to generate Triples with Wikidata Time facts , Mapped to DBpedia properties and DBpedia dataTypes 
+```
+<http://wikidata.dbpedia.org/resource/Q41380> <http://dbpedia.org/ontology/deathDate> "1035-07-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://wikidata.dbpedia.org/resource/Q41380> <http://dbpedia.org/ontology/birthDate> "1000-06-28"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://wikidata.dbpedia.org/resource/Q40512> <http://dbpedia.org/ontology/deathDate> "1986-09-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://wikidata.dbpedia.org/resource/Q40512> <http://dbpedia.org/ontology/birthDate> "1914-09-23"^^<http://www.w3.org/2001/XMLSchema#date> .
+```
+
 
 ### important links :
 * update ontologyReader class commits : [1](https://github.com/hadyelsahar/extraction-framework/commit/a503473ffa4a6568c49a060ecc91c024fec74591), [2](https://github.com/hadyelsahar/extraction-framework/commit/72f6436538fe2e2c0fd460955608441d48686a4e)
 * [Discussion about using either Wikidata URIs or DBpedia new namespace for them](http://www.mail-archive.com/dbpedia-discussion@lists.sourceforge.net/msg05456.html)
-
+* [DateTime format for Wikidata Properties](https://www.wikidata.org/wiki/Special:ListDatatypes#time)
