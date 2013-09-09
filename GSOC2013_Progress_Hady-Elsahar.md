@@ -164,6 +164,7 @@ ps: in steps 3 and 4 update the arguments of each script (the location of input 
 ### important links :
 * [manual for adding Mappings between DBpedia and Wikidata properties](https://github.com/hadyelsahar/extraction-framework/wiki/Mapping-WikData-to-DBpedia-properties)
 * [GDoc for already Mapped properties ](https://docs.google.com/spreadsheet/ccc?key=0AiphXcnJyGG-dHFHY2JaMUlaOUFBaDRMclFaeUpYSEE#gid=0)
+* [the mappings wiki renders links for equivalent wikidata properties](http://sourceforge.net/mailarchive/message.php?msg_id=31343399)
 
 ------------------------------------------------------------
 ### **week 12 [2-9-2013] - [8-9-2013] :**
