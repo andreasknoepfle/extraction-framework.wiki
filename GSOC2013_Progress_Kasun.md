@@ -83,6 +83,10 @@ A suitable threshold value need to be selected.
 More details on using Wikipedia Category and Categorylinks SQL dumps is drafted [here] (https://docs.google.com/document/d/1kXhaQu4UrEKX-v1DPwC6V2Sk9SNTDIwvgDtOZX5bZgk/edit?usp=sharing)  
 * [Wikipedia Data Dump dated 2013/06/04] (http://dumps.wikimedia.org/enwiki/20130604/) was used for above mentioned work
 
+Related Wikipedia table Schema
+
+![Related Wikipedia table Schema](http://i.imgur.com/w6oaTav.png)
+
 ### Week 4 (8th July- 14th July)
 
 Identification on which are the administrative categories and how they are distributed according to 'cat_pages'
@@ -258,5 +262,36 @@ Heuristics obtained based on YAGO approach,
 If the head of the category name is a plural word, the category is most likely a conceptual category.
 
 2) Then used the [Pling-Stemmer] (http://www.mpi-inf.mpg.de/yago-naga/javatools/doc/javatools/parsers/PlingStemmer.html) to identify plural words and obtained a set of conceptual categories for Wikipedia categories. 
+
+### Week 13 (10th September- 16th September)
+
+As I mentioned in week 10, decompressed each Wikipedia edit-history file would take around ~40GB; BIG DATA (119*$40GB).  Simple reason would be those files contain all the information related to edit and not easy to manage since their large size.
+
+The MediaWiki provides an [API](https://www.mediawiki.org/wiki/API) to query data, all the nessasry data to form query to get Wikipedia page revision history contain in this [page. ](https://www.mediawiki.org/wiki/API%3aProperties#revisions_.2F_rv)
+
+English Wikipedia [API]( http://en.wikipedia.org/w/api.php )  
+
+We can obtain the Wikipedia revision history for each page as XML file. Then parsing the XML file the count of page edits can be obtained. 
+Sample query for API- 
+
+_http://en.wikipedia.org/w/api.php?action=query&format=xml&prop=revisions&pageids=67854&rvlimit=max&rvstart=20130604000000_
+
+query attributes-
+* format- result output format (xml)
+* prop= property that we need to get(revisions)
+* pageids= page id of the page that revision history is needed(67854)
+* rvlimit= limit of the output results(maximum)
+* rvstart= get results backward form this timestamp (timestamp June 4th, 2013 00:00:00 UTC=20130604000000)
+
+The maximum number of revision result is 500, if results exceeds this number it will contain a “rvcontinue” attribute in the results XML file. Then “rvcontinue” attribute need to be included and send the query again to get the next set of revision results. Sample query in this case look like 
+
+_http://en.wikipedia.org/w/api.php?action=query&format=xml&prop=revisions&pageids=67854&rvlimit=max&rvstart=20130604000000&rvcontinue=value_of_the _ rvcontinue_attribute_
+   
+All codes related to sending the query programmatically and parsing the result XML page is updated [here.](https://github.com/kkasunperera/dbpedia/commit/483ffa82f5c32b4fb11d72d711ae7c13649b920f)
+
+
+
+
+
 
     
