@@ -1,3 +1,7 @@
+## Requirements
+ * Java 7
+ * Maven2
+
 ## Download
 
     $ git clone git://github.com/dbpedia/extraction-framework.git
