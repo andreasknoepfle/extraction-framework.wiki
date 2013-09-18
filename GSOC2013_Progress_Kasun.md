@@ -289,6 +289,24 @@ _http://en.wikipedia.org/w/api.php?action=query&format=xml&prop=revisions&pageid
    
 All codes related to sending the query programmatically and parsing the result XML page is updated [here.](https://github.com/kkasunperera/dbpedia/commit/483ffa82f5c32b4fb11d72d711ae7c13649b920f)
 
+### Week 14 (17th September- 23rd September)
+
+Finishing the [#issue17](https://github.com/dbpedia/dbpedia-links/issues/17) i.e.  triple dump for dbpedia-links repo. Output file formatted as following RDF triples. 
+
+<page> rdf:type <prominent-leaf>
+
+* <page>- Wikipedia article page
+* <prominent-leaf> - Wikipedia category pages identified as prominent nodes using the algorithm produced through the GSOC project.
+From the distinct_head_of_categories  only common  concepts were kept and others filtered out i.e. a) no named entities b) no years. Named entities were chosen from following Freebase Named Entities. 
+
+* /people/person
+* /location/location
+* /organization/organization
+* /music/recording
+
+Full list above named entities were chosen from Freebase and each list was intersected with distinct_head_of_categories output.
+
+Freebase [Mql-API](https://developers.google.com/freebase/v1/mql-overview) was used to get all the named entities of each of above type.In above link “Querying with 'cursor' and paging through results” explains how to get all the Named Entities for each above by looping through the query.
 
 
 
