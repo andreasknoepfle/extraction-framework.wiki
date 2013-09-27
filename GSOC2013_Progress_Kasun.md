@@ -309,6 +309,10 @@ Full list above named entities were chosen from Freebase and each list was inter
 Freebase [Mql-API](https://developers.google.com/freebase/v1/mql-overview) was used to get all the named entities of each of above type.In above link “Querying with 'cursor' and paging through results” explains how to get all the Named Entities for each above by looping through the query.
 
 
+***
+
+### Documentation
+How to reproduce the results can be found [here](https://docs.google.com/document/d/1IMD8UhqXI3iX9jvZ38gHe1NlJo1X5Zrj3YKRx3wq_2s/edit)
 
 
 
