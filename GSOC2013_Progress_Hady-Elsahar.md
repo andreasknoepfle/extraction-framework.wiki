@@ -211,3 +211,17 @@ quads += new Quad(null , DBpediaDatasets.WikidataFacts, subjectUri, property ,fa
 
 ### important links :
 * [no Wikidata properties Yet for "numbers" and "numbers for units".](http://lists.wikimedia.org/pipermail/wikidata-l/2013-September/002844.html)
+
+-------------------------------------------------------------------------------------------------
+### **End of GSoC2013 period**
+-------------------------------------------------------------------------------------------------
+### **Refactoring the core to accept new formats :**
+
+* change Extractor Trait to accept [T] type argument [[see commit](https://github.com/hadyelsahar/extraction-framework/commit/e26ef813dad098d573be34191dfaef13c78b5986)]
+ - change all existing Extractors to accept type PageNode
+ - change functions in config.scala to load Extractors of type 'any' 
+ - check compositeExtractor.scala to check for Extractor Type 
+ - run and check that update works fine 
+
+* 
+
