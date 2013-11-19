@@ -223,5 +223,4 @@ quads += new Quad(null , DBpediaDatasets.WikidataFacts, subjectUri, property ,fa
  - check compositeExtractor.scala to check for Extractor Type 
  - run and check that update works fine 
 
-* 
-
+* change CompostiteExtractor class to load any type of classes not only PageNode [[seetcommit](https://github.com/hadyelsahar/extraction-framework/commit/17dcaa8b2988e7fc8676532fa849fff1eabec9d0)]
