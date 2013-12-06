@@ -1,4 +1,5 @@
 In order to use DBpedia from Maven you can use the following in your pom.xml
+
     <dependencies>
       ...
       <dependency>
@@ -26,4 +27,4 @@ In order to use DBpedia from Maven you can use the following in your pom.xml
 For `artifact` you can use any of `core,dump,server,live,wiktionary`
 and for `version` any of `3.7,3.8,3.9`
 
-We do not support snapshots so now. For the latest code you can use the our gitgub repo (but not that it might be unstable)
+We do not support snapshots so now but we plan in the near future. For the latest code you can use the our gitgub repo (but note that it might be unstable)
