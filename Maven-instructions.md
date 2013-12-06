@@ -1,10 +1,27 @@
 In order to use DBpedia from Maven you can use the following in your pom.xml
-
-    <dependency>
-      <groupId>org.dbpedia.extraction</groupId>
-      <artifactId>{artifact}</artifactId>
-      <version>{version}</version>
-    </dependency>
+    <dependencies>
+      ...
+      <dependency>
+        <groupId>org.dbpedia.extraction</groupId>
+        <artifactId>{artifact}</artifactId>
+        <version>{version}</version>
+      </dependency>
+      ...
+    </dependencies>
+    <repositories>
+      ...
+      <repository>
+      <id>maven.aksw.internal</id>
+        <name>University Leipzig, AKSW Maven2 Repository</name>
+        <url>http://maven.aksw.org/archiva/repository/internal</url>
+      </repository>
+      <repository>
+        <id>maven.aksw.snapshots</id>
+        <name>University Leipzig, AKSW Maven2 Repository</name>
+        <url>http://maven.aksw.org/archiva/repository/snapshots</url>
+      </repository>
+     ...   
+    </repositories>
 
 For `artifact` you can use any of `core,dump,server,live,wiktionary`
 and for `version` any of `3.7,3.8,3.9`
