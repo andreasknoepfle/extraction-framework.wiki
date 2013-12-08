@@ -59,9 +59,84 @@ The interlinking script takes the `owl:sameAs` links (output of the previous scr
 
 ## Loading triples
 
+You can use any triple store of your choice. Most i18n chapters use Virtuoso, so far. Instructions on how to load your triples into a Virtuoso triple store are available at:
+
+Step-by-step:<br />
+[http://www.openlinksw.com/dataspace/dav/wiki/Main/VirtAWSDBpedia351C](http://www.openlinksw.com/dataspace/dav/wiki/Main/VirtAWSDBpedia351C)<br />
+[http://www.openlinksw.com/blog/~kidehen/?id=1654](http://www.openlinksw.com/blog/~kidehen/?id=1654)<br />
+How Do I?<br />
+[http://virtuoso.openlinksw.com/dataspace/dav/wiki/Main/#How%20Do%20I...](http://virtuoso.openlinksw.com/dataspace/dav/wiki/Main/#How%20Do%20I..)<br />
+Guide by DBpedia Polish:<br />
+[http://translate.google.com/translate?sl=pl&tl=en&js=n&prev=_t&hl=en&ie=...](http://translate.google.com/translate?sl=pl&tl=en&js=n&prev=_t&hl=en&ie=..)<br />
+General Virtuoso instructions:<br />
+[http://virtuoso.openlinksw.com/dataspace/dav/wiki/Main/VirtRDFInsert](http://virtuoso.openlinksw.com/dataspace/dav/wiki/Main/VirtRDFInsert)<br />
+Example loading script (populate.sql):<br />
+[https://github.com/dbpedia/dbpedia-vad-i18n](https://github.com/dbpedia/dbpedia-vad-i18n)<br />
+There is a script made by DBpedia Greece to clear and reload datasets:<br />
+[https://github.com/dbpedia/dbpedia-vad-i18n/blob/master/populate.sql](https://github.com/dbpedia/dbpedia-vad-i18n/blob/master/populate.sql)<br />
+
 ## Dereferenceable IRIs / URIs
 
+After installing the Virtuoso server, execute the following statements to adjust Virtuoso registry values --
+<pre>
+registry_set ('dbp_decode_iri',   'off');                # (or 'on')
+registry_set ('dbp_domain',       'http://dbpedia.org'); # (the resource namespace)
+registry_set ('dbp_graph',        'http://dbpedia.org'); # (the graph, usually the same as dbp_domain)
+registry_set ('dbp_lang',         'en');                 # (the default language)
+registry_set ('dbp_DynamicLocal', 'on');                 # (You have to set DynamicLocal to 1 when in the official domain)
+registry_set ('dbp_category',     'Category');           # (The wikipedia Translation for Category)
+registry_set ('dbp_imprint',      'http://wiki.dbpedia.org/Imprint');
+registry_set ('dbp_website',      'http://wiki.dbpedia.org/');
+registry_set ('dbp_lhost',        ':80');
+registry_set ('dbp_vhost',        'dbpedia.org');
+</pre>
+
+The Virtuoso VAD file is now forked in https://github.com/dbpedia/dbpedia-vad-i18n . Note, that you must set the registry values above _before_ installing this VAD.<br />
+The default DBpedia plug-in was changed to parametrically accept these variables. Note that the HTTP protocol only accepts URIs, so an encoding/decoding strategy was implemented to dereference IRIs (just set `dbp_decode_iri` to `on~). All [TCN](http://virtuoso.openlinksw.com/dataspace/dav/wiki/Main/VirtuosoContentNegotiation) (Transparent Content Negotiation) rules have been implemented. (See [DBpedia I18n paper](http://svn.aksw.org/papers/2011/DBpedia_I18n/public.pdf), Section 6)
+
+When the server is accessible through the official direction, say `xx.dbpedia.org`, where `xx` stands for a language code, the virtual host must be declared. To do so, open the conductor interface `http://xx.dbpedia.org/conductor`, open tab `Web Application Server`, then subtab `Virtual Domains & Directories`. Define a host `xx.dbpedia.org` on port 80 and interface `0.0.0.0`. If you already installed dbpedia vad, you will need to uninstall it and reinstall it to configure this host as well.
+
+Download [DBpedia VAD](https://github.com/dbpedia/dbpedia-vad-i18n/blob/master/dbpedia_dav.vad?raw=true) and install it: `vad_install('[path/to/dbpedia_dav.vad]', 0);` (the file dbpedia_dav.vad must be stored in a folder listed in the entry `DirsAllowed` of the file `virtuoso.ini`).
+
+**Note:** <br />
+If you need to change the values, first uninstall DBpedia VAD : `vad_uninstall('dbpedia/[version]');`. <br />
+Last version is 1.3.25, you can check which one you installed by entrering `vad_list_packages ();`.<br />
+To check the registry values, use `select registry_get([entry_key]);`, for instance `select registry_get('dbp_website');`
+
+The Virtuoso server should now be configured properly and you should see something [like this](http://el.dbpedia.org/resource/Linux).
+
+If you get an "empty" page with code 404 (check with curl -I <url>), probably you should set `DynamicLocal = 0` in your `virtuoso.ini` configuration file under section `[URIQA]`.
+
+To 'resolve' namespaces like `it.dbpedia.org/property` to `dbprob` prefix, add and entry in virtuoso conductor under Linked Data / Namespaces tab.
+
 ## Setting up Apache
+Some chapters keep different services in different machines, or everything in one machine but with software for content management (e.g. Drupal), project management (e.g. TRAC), etc. Some of us chose to use Apache to handle redirects to different services.
+
+Here is an example virtual host configuration (make sure you have mod_rewrite enabled). In this example, 10.0.0.2 is the IP to the main server, and two other servers are located at dataserver.example.com and anothermachine.example.com.
+
+<pre>
+  <VirtualHost *:80> 
+    ServerName pt.dbpedia.org 
+    ServerAdmin youremail@example.com
+    DocumentRoot "/var/www/dbpedia" 
+    ErrorLog "logs/pt.dbpedia.org-error.log" 
+    CustomLog "logs/pt.dbpedia.org-access.log" common 
+    # For CORS 
+    Header set Access-Control-Allow-Origin "*" 
+    RewriteEngine on 
+    RewriteRule ^/$ http://10.0.0.2/ [P,L] 
+    RewriteRule ^/download/(.*) http://dataserver.example.com/download/$1 [P,L] 
+    RewriteRule ^/demo/(.*) http://anothermachine.example.com/demo/$1 [P,L] 
+    RewriteRule ^/(.*) http://10.0.0.2/$1 [P,L] 
+  </VirtualHost> 
+</pre>
+
+RewriteRule may cause problems with URIs containing non-ASCII characters. In that case, make sure that mod_proxy is enabled and use [ProxyPass](http://httpd.apache.org/docs/current/mod/mod_proxy.html#proxypass) instead. For example:
+
+<pre>
+    ProxyPass /download/ http://dataserver.example.com/download/ 
+</pre>
+
 
 ## Setting up your i18n chapter
 If you want to set up a new DBpedia chapter, you first have to download the extraction framework and look at the i18n-specific changes described in this page.
