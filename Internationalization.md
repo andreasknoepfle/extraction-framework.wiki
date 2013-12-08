@@ -1,7 +1,5 @@
 # Create a better DBpedia for your language / new DBpedia language chapter
 
-TODO
-
 ## Guide for Internationalization Developers
 General information about the [extraction framework](https://github.com/dbpedia/extraction-framework/wiki/The-DBpedia-Information-Extraction-Framework) is in the main [documentation](https://github.com/dbpedia/extraction-framework/wiki/Extraction-Instructions). The procedure is exactly the same but you will have to change some configuration files for better results. Most internationalization (I18n) configuration options are in the core module under org.dbpedia.extraction.config
 
