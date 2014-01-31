@@ -32,6 +32,68 @@ If the import fails due to UTF-8 errors, try to "clean" the xml dump with the fo
 
 ## Apache configuration
 
+You must place the following in you apache website configuration
+
+    # Enable cross origin policy
+    Header set Access-Control-Allow-Origin "*"  
+
+    # Avoid open your server to proxying
+    ProxyRequests Off
+
+    # Let apache pass the original host not the ProxyPass one
+    ProxyPreserveHost On
+    ProxyTimeout 1200
+
+    # Virtuoso / DBpedia VAD proxying
+    ProxyPass        /conductor   http://localhost:XXXX/conductor
+    ProxyPassReverse /conductor   http://localhost:XXXX/conductor
+    ProxyPass        /about       http://localhost:XXXX/about
+    ProxyPassReverse /about       http://localhost:XXXX/about
+    ProxyPass        /category    http://localhost:XXXX/category
+    ProxyPassReverse /category    http://localhost:XXXX/category
+    ProxyPass        /class       http://localhost:XXXX/class
+    ProxyPassReverse /class       http://localhost:XXXX/class
+    ProxyPass        /data4       http://localhost:XXXX/data4
+    ProxyPassReverse /data4       http://localhost:XXXX/data4
+    ProxyPass        /data3       http://localhost:XXXX/data3
+    ProxyPassReverse /data3       http://localhost:XXXX/data3
+    ProxyPass        /data2       http://localhost:XXXX/data2
+    ProxyPassReverse /data2       http://localhost:XXXX/data2
+    ProxyPass        /data        http://localhost:XXXX/data
+    ProxyPassReverse /data        http://localhost:XXXX/data
+    ProxyPass        /describe    http://localhost:XXXX/describe
+    ProxyPassReverse /describe    http://localhost:XXXX/describe
+    ProxyPass        /delta.vsp   http://localhost:XXXX/delta.vsp
+    ProxyPassReverse /delta.vsp   http://localhost:XXXX/delta.vsp
+    ProxyPass        /fct         http://localhost:XXXX/fct
+    ProxyPassReverse /fct         http://localhost:XXXX/fct
+    ProxyPass        /isparql     http://localhost:XXXX/isparql
+    ProxyPassReverse /isparql     http://localhost:XXXX/isparql
+    ProxyPass        /ontology    http://localhost:XXXX/ontology
+    ProxyPassReverse /ontology    http://localhost:XXXX/ontology
+    ProxyPass        /page        http://localhost:XXXX/page
+    ProxyPassReverse /page        http://localhost:XXXX/page
+    ProxyPass        /property    http://localhost:XXXX/property
+    ProxyPassReverse /property    http://localhost:XXXX/property
+    ProxyPass        /rdfdesc     http://localhost:XXXX/rdfdesc
+    ProxyPassReverse /rdfdesc     http://localhost:XXXX/rdfdesc
+    ProxyPass        /resource    http://localhost:XXXX/resource
+    ProxyPassReverse /resource    http://localhost:XXXX/resource
+    ProxyPass        /services    http://localhost:XXXX/services
+    ProxyPassReverse /services    http://localhost:XXXX/services
+    ProxyPass        /snorql      http://localhost:XXXX/snorql
+    ProxyPassReverse /snorql      http://localhost:XXXX/snorql
+    ProxyPass        /sparql-auth http://localhost:XXXX/sparql-auth
+    ProxyPassReverse /sparql-auth http://localhost:XXXX/sparql-auth
+    ProxyPass        /sparql      http://localhost:XXXX/sparql
+    ProxyPassReverse /sparql      http://localhost:XXXX/sparql
+    ProxyPass        /statics     http://localhost:XXXX/statics
+    ProxyPassReverse /statics     http://localhost:XXXX/statics
+    ProxyPass        /void        http://localhost:XXXX/void
+    ProxyPassReverse /void        http://localhost:XXXX/void
+    ProxyPass        /wikicompany http://localhost:XXXX/wikicompany
+    ProxyPassReverse /wikicompany http://localhost:XXXX/wikicompany
+
 ### NginX configuration
  ???
 
