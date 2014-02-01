@@ -1,6 +1,6 @@
 ## Requirements
  * Java 7
- * Maven2
+ * Maven3
 
 ## Download
 
