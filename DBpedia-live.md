@@ -49,7 +49,7 @@ Import some SQL to your Wikipedia database.
     $ mysql dbpedia_live -uroot -p < OAI/oaiuser_table.sql
     $ mysql dbpedia_live -uroot -p < OAI/oaiharvest_table.sql
     $ mysql dbpedia_live -uroot -p < OAI/oaiaudit_table.sql
-    $ echo  "INSERT INTO /*$wgDBprefix*/oaiuser(ou_name, ou_password_hash) VALUES ('dbpedia', md5('<aPasswordForLocalOAI>') );" | mysql dbpedia_live -u root -p
+    $ echo "INSERT INTO /*$wgDBprefix*/oaiuser(ou_name, ou_password_hash) VALUES ('dbpedia', md5('<aPasswordForLocalOAI>') );" | mysql dbpedia_live -u root -p
 
 Before we forget it, create a new file _pw.txt_ that contains your `<aPasswordForLocalOAI>`.
 
