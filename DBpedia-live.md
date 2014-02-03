@@ -1,5 +1,5 @@
 ## Local Wikipedia mirror of Wikipedia
-To setup a running DBpedia Live instance you need to import a local wikipedia mirror. We use the [mwdumper](https://www.mediawiki.org/wiki/Manual:MWDumper) for this job.
+To setup a running DBpedia Live instance you need to setup a local Wikipedia mirror. We use the [mwdumper](https://www.mediawiki.org/wiki/Manual:MWDumper) for this job.
 
 First download the following files from the latest [Wikipedia dump](http://dumps.wikimedia.org/)
 
@@ -9,7 +9,7 @@ First download the following files from the latest [Wikipedia dump](http://dumps
 1. langlinks.sql.gz
 1. templatelinks.sql.gz
 
-and unzip the latest [mediawiki](http://www.mediawiki.org/wiki/Download) into a folder visible to your apache server.
+and unzip the latest [mediawiki](http://www.mediawiki.org/wiki/Download) into a folder visible to your Apache server.
 
 Edit the maintenace/tables.sql file of your mediawiki installation and append `DEFAULT CHARACTER SET binary` after every table definition. E.g.:
 
@@ -19,7 +19,7 @@ Edit the maintenace/tables.sql file of your mediawiki installation and append `D
       ufg_group varbinary(255) NOT NULL default ''
     ) /*$wgDBTableOptions*/ DEFAULT CHARACTER SET binary  ;`
 
-Create a MySQL database i.e. `dbpedia_live` and load the tables.sql in that database. Then run the following command:
+Create a MySQL database, e.g. `dbpedia_live`, and load the tables.sql in that database. Then run the following command:
 
     java -jar mwdumper.jar --format=sql:1.5 pages_full.xml.bz2 
     | mysql -u <username> -p -f --default-character-set=utf8 <databasename>
@@ -28,7 +28,35 @@ If the import fails due to UTF-8 errors, try to "clean" the xml dump with the fo
 
 ### Setup OAI
 
+Since your Wikipedia mirror needs to keep track with the changes made to its source, you need to install the [OAI extension](http://www.mediawiki.org/wiki/Extension:OAIRepository) on your clone.
+
+    cd /var/www/wikipedia/extensions/
+    git clone http://git.wikimedia.org/git/mediawiki/extensions/OAI.git
+
+The configuration happens in the `LocalSettings.php` file (adjust the credentials for the OAI source repository):
+
+    require_once("$IP/extensions/OAI/OAIHarvest.php");
+    $oaiSourceRepository = "http://<user>:<password>@<oaiserverurl>";
+    # OAI repository for update server
+    require_once("$IP/extensions/OAI/OAIRepo.php");
+    $oaiAuth = true;
+    $wgDebugLogGroups['oai'] = '<pathToLog>/oai.log';
+
+#### MySQL part
+
+Import some SQL to your Wikipedia database.
+
+    mysql dbpedia_live -uroot -p < OAI/update_table.sql
+    mysql dbpedia_live -uroot -p < OAI/oaiuser_table.sql
+    mysql dbpedia_live -uroot -p < OAI/oaiharvest_table.sql
+    mysql dbpedia_live -uroot -p < OAI/oaiaudit_table.sql
+    echo  "INSERT INTO /*$wgDBprefix*/oaiuser(ou_name, ou_password_hash) VALUES ('dbpedia', md5('<aPasswordForLocalOAI>') );" | mysql dbpedia_live -u root -p
+
+Before we forget it, create a new file `pw.txt` that contains your <aPasswordForLocalOAI>.
+
 ## Generate initial cache
+
+Create a MySQL database for caching extracted triples, e.g. `dbpedia_live_cache`, and load the [dbstructure.sql](https://github.com/dbpedia/extraction-framework/blob/master/live/src/main/SQL/dbstructure.sql) in that database.
 
 ## Apache configuration
 
