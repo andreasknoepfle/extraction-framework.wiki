@@ -64,9 +64,9 @@ There exists also a script which may be used for this setup. It has not been tes
 https://github.com/saxenap/install-php-apc-mysql-amazon-linux-centos/blob/master/php-apc-mysql-script.sh
 
 Finally download MediaWiki from http://www.mediawiki.org/wiki/Download . 
-It is recommended to use the latest stable release.
+It is recommended to use the latest stable release. (Note! I have tried most of thr 2.something versions, I would recommend using the MediaWiki 1.19.11  legacy lts release since it seems to work best, early 2 releases seem to work too, but might require some changes)
 
-You can also use download latest release from git:
+You can also use download latest release from git: (Note! the current Git version does not work, do not use it)
 
 `git clone https://gerrit.wikimedia.org/r/p/mediawiki/core.git`
 
@@ -109,9 +109,9 @@ If while importing you get error `ERROR 1283: Column 'si_title' cannot be part o
 
 ### Prepare MediaWiki - Configuration and Settings
 
-In order to get the MediaWiki instance working with the DBpedia extraction framework, just copy the three files from [https://github.com/dbpedia/extraction-framework/tree/master/dump/src/main/mediawiki](https://github.com/dbpedia/extraction-framework/tree/master/dump/src/main/mediawiki) to the appropriate directory (e.g. `/path_to_mediawiki_parent_dir/mediawiki/extensions`).
+In order to get the MediaWiki instance working with the DBpedia extraction framework, just copy the three files from [https://github.com/dbpedia/extraction-framework/tree/master/dump/src/main/mediawiki](https://github.com/dbpedia/extraction-framework/tree/master/dump/src/main/mediawiki) to the appropriate directory (e.g. `/path_to_mediawiki_parent_dir/mediawiki/extensions`). (Note! when copying don't overwrite ApiParse.php with the one from the repository, the repository version is old and will make the abstract extraction unusable, make the changes to ApiParse.php by hand)
 
-Please make sure the patch [https://github.com/dbpedia/extraction-framework/commit/e36913dabe0715672cbf0f2e6c5d86ec424b08b3](https://github.com/dbpedia/extraction-framework/commit/e36913dabe0715672cbf0f2e6c5d86ec424b08b3) has been applied to `ApiParse.php`.
+Please make sure the patch [https://github.com/dbpedia/extraction-framework/commit/e36913dabe0715672cbf0f2e6c5d86ec424b08b3](https://github.com/dbpedia/extraction-framework/commit/e36913dabe0715672cbf0f2e6c5d86ec424b08b3) has been applied to `ApiParse.php`. (Note! don't overwrite the file, find the lines by hand and copy paste the changes, the position of those lines has changes so automatic patches won't work)
 
 Now download the required MediaWiki extensions listed at the end of the `LocalSetting.php` file. 
 
@@ -198,7 +198,7 @@ Clone production version of MediaWiki in your projects folder:
 
 Install MySQL, create tables:
 
-* DO NOT install the Ubuntu MySQL package. If it is installed, remove it.
+* DO NOT install the Ubuntu MySQL package. If it is installed, remove it. (Note: The bug has been fixed in the newer versions of Ubuntu and Debian, you don't need to follow this steps anymore and can just use the version from the packages  )
 * Install MySQL 5.1.63 or a similar version: Download and unzip the tarball.
 * ./mysql.sh install
 * ./mysql.sh run /home/release/mysql test <../mediawiki/core/maintenance/tables.sql
