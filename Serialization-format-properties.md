@@ -52,10 +52,10 @@ The following RDF formats are available (as of April 2013 - there may be more in
 
 1. ```n-triples```: write [N-Triples](http://en.wikipedia.org/wiki/N-Triples). Not human-readable for many languages because non-ASCII characters have to be escaped. Recommended filename extension: ```.nt```.
 1. ```n-quads```: write [N-Quads](http://en.wikipedia.org/wiki/N-Quads). Not human-readable for many languages because non-ASCII characters have to be escaped. Recommended filename extension: ```.nq```.
-1. ```turtle-triples```: write [Turtle](http://en.wikipedia.org/wiki/Turtle_(syntax\)) triples. Like N-Triples, but human-readable because very few Unicode characters have to be escaped. Recommended filename extension: ```.ttl```.
-1. ```turtle-quads```: write [Turtle](http://en.wikipedia.org/wiki/Turtle_(syntax\)) quads. Like N-Quads, but human-readable because very few Unicode characters have to be escaped. Recommended filename extension: ```.tql```.
-1. ```trix-triples```: write [TriX](http://en.wikipedia.org/wiki/TriX_(syntax\)) triples.
-1. ```trix-quads```: write [TriX](http://en.wikipedia.org/wiki/TriX_(syntax\)) quads. The context URI is given as the graph URI.
+1. ```turtle-triples```: write [Turtle](http://en.wikipedia.org/wiki/Turtle_(syntax)) triples. Like N-Triples, but human-readable because very few Unicode characters have to be escaped. Recommended filename extension: ```.ttl```.
+1. ```turtle-quads```: write [Turtle](http://en.wikipedia.org/wiki/Turtle_(syntax)) quads. Like N-Quads, but human-readable because very few Unicode characters have to be escaped. Recommended filename extension: ```.tql```.
+1. ```trix-triples```: write [TriX](http://en.wikipedia.org/wiki/TriX_(syntax)) triples.
+1. ```trix-quads```: write [TriX](http://en.wikipedia.org/wiki/TriX_(syntax)) quads. The context URI is given as the graph URI.
 1. ```rdf-json```: write [RDF/JSON](https://dvcs.w3.org/hg/rdf/raw-file/default/rdf-json/index.html#) triples. This is experimental support for now and only through the _live_ module.
 
 It is an error if the URI policy name is not defined in the current settings.
