@@ -27,7 +27,7 @@ Save parent-child relationship of the categories to a MySQL database in-order to
 
 * Created tables
 * Node Table
-
+//'node_id' is same as 'page_id'
 ***
 
 _CREATE TABLE IF NOT EXISTS `node` (_
