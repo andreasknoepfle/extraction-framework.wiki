@@ -45,13 +45,17 @@ The configuration happens in the _LocalSettings.php_ file (adjust the credential
 
 Import some SQL to your Wikipedia database.
 
-    $ mysql dbpedia_live -uroot -p < OAI/update_table.sql
+    $ mysql dbpedia_live -uroot -p < OAI/update_table.sql (Note, importing this file can take a long time and/or give errors, best approach is to run the create table statement from the commandline, followed by the insert/updates statements)
     $ mysql dbpedia_live -uroot -p < OAI/oaiuser_table.sql
     $ mysql dbpedia_live -uroot -p < OAI/oaiharvest_table.sql
     $ mysql dbpedia_live -uroot -p < OAI/oaiaudit_table.sql
     $ echo "INSERT INTO /*$wgDBprefix*/oaiuser(ou_name, ou_password_hash) VALUES ('dbpedia', md5('<aPasswordForLocalOAI>') );" | mysql dbpedia_live -u root -p
 
 Before we forget it, create a new file _pw.txt_ that contains your `<aPasswordForLocalOAI>`.
+
+More information about how to install/setup and configure the OAI extension can be found here:
+http://www.mediawiki.org/wiki/Extension_talk:OAIRepository
+http://www.sciencemedianetwork.org/wiki/Mediawiki/OAI_mirror/OAIRepository
 
 ## Install Extraction Framework
 
