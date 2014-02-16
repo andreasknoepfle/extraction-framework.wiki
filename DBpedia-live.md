@@ -54,8 +54,8 @@ Import some SQL to your Wikipedia database.
 Before we forget it, create a new file _pw.txt_ that contains your `<aPasswordForLocalOAI>`.
 
 More information about how to install/setup and configure the OAI extension can be found here:
-http://www.mediawiki.org/wiki/Extension_talk:OAIRepository
-http://www.sciencemedianetwork.org/wiki/Mediawiki/OAI_mirror/OAIRepository
+   * http://www.mediawiki.org/wiki/Extension_talk:OAIRepository
+   * http://www.sciencemedianetwork.org/wiki/Mediawiki/OAI_mirror/OAIRepository
 
 ## Install Extraction Framework
 
