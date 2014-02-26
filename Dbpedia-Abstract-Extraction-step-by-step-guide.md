@@ -109,7 +109,7 @@ If while importing you get error `ERROR 1283: Column 'si_title' cannot be part o
 
 ### Prepare MediaWiki - Configuration and Settings
 
-In order to get the MediaWiki instance working with the DBpedia extraction framework, just copy the three files from [https://github.com/dbpedia/extraction-framework/tree/master/dump/src/main/mediawiki](https://github.com/dbpedia/extraction-framework/tree/master/dump/src/main/mediawiki) to the appropriate directory (e.g. `/path_to_mediawiki_parent_dir/mediawiki/extensions`). (Note! when copying don't overwrite ApiParse.php with the one from the repository, the repository version is old and will make the abstract extraction unusable, make the changes to ApiParse.php by hand)
+In order to get the MediaWiki instance working with the DBpedia extraction framework, just copy the three files from [https://github.com/dbpedia/extraction-framework/tree/master/dump/src/main/mediawiki](https://github.com/dbpedia/extraction-framework/tree/master/dump/src/main/mediawiki) to the appropriate directory (e.g. `/path_to_mediawiki_parent_dir/mediawiki`). (Note! when copying don't overwrite ApiParse.php with the one from the repository, the repository version is old and will make the abstract extraction unusable, make the changes to ApiParse.php by hand)
 
 Please make sure the patch [https://github.com/dbpedia/extraction-framework/commit/e36913dabe0715672cbf0f2e6c5d86ec424b08b3](https://github.com/dbpedia/extraction-framework/commit/e36913dabe0715672cbf0f2e6c5d86ec424b08b3) has been applied to `ApiParse.php`. (Note! don't overwrite the file, find the lines by hand and copy paste the changes, the position of those lines has changes so automatic patches won't work)
 
