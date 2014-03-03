@@ -23,6 +23,13 @@ Before running the existing config files, open the config file with a editor and
 
 For fine-grained serialization options you can [read this page](Serialization-format-properties).
 
+### Windows instructions
+
+Note that `run` is a linux script, for windows you should replace the last two steps with:
+
+    $mvn scala:run "-Dlauncher=download"   "-DaddArgs=config=download-config-file" 
+    $mvn scala:run "-Dlauncher=extraction" "-DaddArgs=extraction-config-file" 
+
 ### Abstract Extraction
 
 Note: Besides the following instructions you can simply download the abstracts triples from the DBpedia dumps directory. For example, here you can find the abstracts files (long and sort versions)  for the Spanish (es) chapter: http://downloads.dbpedia.org/3.9/es/
