@@ -1,6 +1,6 @@
 == Google Summer of Code 2014 / joint proposal for DBpedia and DBpedia Spotlight ==
 
-{{ToC numerate=1}}
+<p style="float:left;">[[http://wiki.dbpedia.org/images/dbpedia_logo.png]]</p>
 
 Almost every major Web company has now announced their work on a knowledge graph, including Google’s Knowledge Graph, Yahoo!’s Web of Objects, Walmart Lab’s Social Genome, Microsoft's Satori Graph / Bing Snapshots and Facebook’s Entity Graph.
 
