@@ -64,16 +64,16 @@ $ php oaiUpdate.php (this actually starts the synchronization)
 
 Attention ! The synchronization does not include any kind of delay, so you will hammer the wikiproxy. Since the wikiproxy is relatively slow it will stop responding and the oaiUpdate.php will crash with an error.
 
-More information about how to install/setup and configure the OAI extension can be found here:
-   * http://www.mediawiki.org/wiki/Extension_talk:OAIRepository
-   * http://www.sciencemedianetwork.org/wiki/Mediawiki/OAI_mirror/OAIRepository
-   * http://wiki.dbpedia.org/DBpediaLiveTutorial?show_comments=1
-
 In order to introduce a delay go to the oaiHarvest.php file:
 look for the following line: 
 "function fetchURL( $url, &$resultCode ) {" 
 introduce the following line after it: 
 "sleep(delay)" (where delay is the number of seconds between update calls. I recommend at least a value of 10.)
+
+More information about how to install/setup and configure the OAI extension can be found here:
+   * http://www.mediawiki.org/wiki/Extension_talk:OAIRepository
+   * http://www.sciencemedianetwork.org/wiki/Mediawiki/OAI_mirror/OAIRepository
+   * http://wiki.dbpedia.org/DBpediaLiveTutorial?show_comments=1
 
 ## Install Extraction Framework
 
