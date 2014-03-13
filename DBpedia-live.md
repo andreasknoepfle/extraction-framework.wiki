@@ -41,18 +41,8 @@ The configuration happens in the _LocalSettings.php_ file (adjust the credential
     $oaiAuth = true;
     $wgDebugLogGroups['oai'] = '<pathToLog>/oai.log';
 
-Running the synchronization
 
-$ cd /var/www/wiki/extensions/OAI/ (or equivalent, this is however the path I recommend)
-$ php oaiUpdate.php (this actually starts the synchronization)
 
-Attention ! The synchronization does not include any kind of delay, so you will hammer the wikiproxy. Since the wikiproxy is relatively slow it will stop responding and the oaiUpdate.php will crash with an error.
-
-In order to introduce a delay go to the oaiHarvest.php file:
-look for the following line: 
-"function fetchURL( $url, &$resultCode ) {" 
-introduce the following line after it: 
-"sleep(delay)" (where delay is the number of seconds between update calls. I recommend at least a value of 10.)
 
 #### MySQL part
 
@@ -66,9 +56,24 @@ Import some SQL to your Wikipedia database.
 
 Before we forget it, create a new file _pw.txt_ that contains your `<aPasswordForLocalOAI>`.
 
+
+#### Running the synchronization
+
+$ cd /var/www/wiki/extensions/OAI/ (or equivalent, this is however the path I recommend)
+$ php oaiUpdate.php (this actually starts the synchronization)
+
+Attention ! The synchronization does not include any kind of delay, so you will hammer the wikiproxy. Since the wikiproxy is relatively slow it will stop responding and the oaiUpdate.php will crash with an error.
+
 More information about how to install/setup and configure the OAI extension can be found here:
    * http://www.mediawiki.org/wiki/Extension_talk:OAIRepository
    * http://www.sciencemedianetwork.org/wiki/Mediawiki/OAI_mirror/OAIRepository
+   * http://wiki.dbpedia.org/DBpediaLiveTutorial?show_comments=1
+
+In order to introduce a delay go to the oaiHarvest.php file:
+look for the following line: 
+"function fetchURL( $url, &$resultCode ) {" 
+introduce the following line after it: 
+"sleep(delay)" (where delay is the number of seconds between update calls. I recommend at least a value of 10.)
 
 ## Install Extraction Framework
 
