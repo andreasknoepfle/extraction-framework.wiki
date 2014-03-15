@@ -8,6 +8,7 @@ If you are a **user**, you may want to check:
 * How to [access DBpedia Data](http://wiki.dbpedia.org/OnlineAccess)
 
 If you are a **developer**:
+* [Environment set up]
 * Some [extraction instructions](wiki/Extraction-Instructions)
 * Use [DBpedia from Maven](wiki/Maven-Instructions)
 * See some tips on [how to join the community](wiki/Joining-the-Community)
