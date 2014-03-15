@@ -1,1 +1,16 @@
-=Getting started=
+Before you can start developing you need to take care of some prerequisites:
+
+* **DBpedia Extraction Framework** Get the most recent revision from the [Github repository](https://github.com/dbpedia/extraction-framework).
+
+     `$ git clone git://github.com/dbpedia/extraction-framework.git`
+* **Java Development Kit** The DBpedia extraction framework uses Java. Get the most recent JDK from [http://java.sun.com/](http://java.sun.com/). DBpedia requires at least Java 7 (v1.7.0). To compile and run it with an earlier version, delete or blank the following two files. 
+
+* **Maven** is used for project management and build automation. Get it from: [http://maven.apache.org/](http://maven.apache.org/). Please download Maven 3.
+
+This is enough to compile and run the DBpedia extraction framework. The required input files, the wikimedia dumps, will be downloaded by extractor code if configured to do so (see below).
+
+If you'd like to use a IDE for coding there are a number of options:
+
+* **IntelliJ IDEA** Currently the most stable IDE for developing with Scala (prefered). To get the most recent Scala Plugin get the current early access version and install the Scala plugin from the official repository. Please follow the [DBpedia & IntelliJ Quick Start Guide] (DBpedia_IntelliJ_Quick_Start_Guide)
+* **Eclipse**: Please follow the [DBpedia & Eclipse Quick Start Guide](wiki/DBpedia_Eclipse_Quick_Start_Guide).
+* **Netbeans** also offers a Scala plugin.
