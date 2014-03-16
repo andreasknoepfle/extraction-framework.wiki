@@ -34,13 +34,25 @@ Please select project SDK:
 
 ## Set Run/Debug configurations
 
-* Run -> Edit Configurations... -> click "+" -> Application ->
-* Set the following : 
+* Run -> Edit Configurations... -> 
+
+* click "+" -> Application ->
+(set the config for download)
+Set the following : 
+Name: download
+Main class: org.dbpedia.extraction.dump.extract.Download (type it yourself)
+program arguments ->  config = "your config file name"   (config=download.minimal.properties  for example)
+working directory  ->   path-to-your-extraction-framework/extraction-framework/dump
+use classpath of module  -> dump 
+
+* click "+" -> Application ->
+Set the following : 
 Name: extraction
 Main class: org.dbpedia.extraction.dump.extract.Extraction (type it yourself)
 program arguments ->  your config file name   (extraction.default.properties  for example)
 working directory  ->   path-to-your-extraction-framework/extraction-framework/dump
 use classpath of module  -> dump 
+
 -> OK
 
 *  Save this configuration ,  select it when running  run or Debug from the interface next time (next to the run green button above).
