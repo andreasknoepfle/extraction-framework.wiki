@@ -227,8 +227,8 @@ quads += new Quad(null , DBpediaDatasets.WikidataFacts, subjectUri, property ,fa
 
 
 ### **Merging pull Request and update for wikidata changes :**
-* [[Wikidata integration + Refactoring Core to accept new formats #155 pull request Merged](https://github.com/dbpedia/extraction-framework/pull/155)]
+* [Wikidata integration + Refactoring Core to accept new formats #155 pull request Merged](https://github.com/dbpedia/extraction-framework/pull/155)
 
-* [[adapted wikidata extraction to wikidata dump changes #188 pull request Merged](https://github.com/dbpedia/extraction-framework/pull/188)]
+* [adapted wikidata extraction to wikidata dump changes #188 pull request Merged](https://github.com/dbpedia/extraction-framework/pull/188)
 
-* Run Extraction on Wikidata latest Dump 20140226 - [[v3.0 Extracted Wikidata output Triples](http://wiktionary.dbpedia.org/wikidata_tmp/v.0.3/)]
+* Run Extraction on Wikidata latest Dump 20140226 - [v3.0 Extracted Wikidata output Triples](http://wiktionary.dbpedia.org/wikidata_tmp/v.0.3/)
