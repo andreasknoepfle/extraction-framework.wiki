@@ -53,7 +53,7 @@ program arguments ->  your config file name   (extraction.default.properties  fo
 working directory  ->   path-to-your-extraction-framework/extraction-framework/dump
 use classpath of module  -> dump 
 
--> OK
+* click OK
 
 *  Save this configuration ,  select it when running  run or Debug from the interface next time (next to the run green button above).
 
