@@ -1,7 +1,7 @@
 ## integrating WikiData in DBpedia
 
 ### proposal
-[full project proposal](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2013/hadyelsahar/25001)
+[full project proposal](https://www.google-melange.com/gsoc/proposal/review/student/google/gsoc2013/hadyelsahar/5764017909923840)
 
 ### Students
 * [Hady Elsahar](https://github.com/hadyelsahar)
