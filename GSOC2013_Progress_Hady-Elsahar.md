@@ -224,3 +224,11 @@ quads += new Quad(null , DBpediaDatasets.WikidataFacts, subjectUri, property ,fa
  - run and check that update works fine 
 
 * change CompostiteExtractor class to load any type of classes not only PageNode [[seetcommit](https://github.com/hadyelsahar/extraction-framework/commit/17dcaa8b2988e7fc8676532fa849fff1eabec9d0)]
+
+
+### **Merging pull Request and update for wikidata changes :**
+* [[Wikidata integration + Refactoring Core to accept new formats #155 pull request Merged](https://github.com/dbpedia/extraction-framework/pull/155)]
+
+* [[adapted wikidata extraction to wikidata dump changes #188 pull request Merged](https://github.com/dbpedia/extraction-framework/pull/188)]
+
+* Run Extraction on Wikidata latest Dump 20140226 - [[v3.0 Extracted Wikidata output Triples](http://wiktionary.dbpedia.org/wikidata_tmp/v.0.3/)]
