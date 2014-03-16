@@ -25,6 +25,24 @@ File > New project... > Import project from external model > Maven > Root direct
 
 Tick "Import maven projects automatically"
 
-Next > Next > Finish
+Next > Next > 
+
+Please select project SDK:
+ add Java JDK (1.7)
+
+-> Finish
+
+## Set Run/Debug configurations
+
+* Run -> Edit Configurations... -> click "+" -> Application ->
+* Set the following : 
+Name: extraction
+Main class: org.dbpedia.extraction.dump.extract.Extraction (type it yourself)
+program arguments ->  your config file name   (extraction.default.properties  for example)
+working directory  ->   path-to-your-extraction-framework/extraction-framework/dump
+use classpath of module  -> dump 
+-> OK
+
+*  Save this configuration ,  select it when running  run or Debug from the interface next time (next to the run green button above).
 
 You are good to go
