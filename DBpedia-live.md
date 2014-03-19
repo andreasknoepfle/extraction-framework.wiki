@@ -43,6 +43,8 @@ The configuration happens in the _LocalSettings.php_ file (adjust the credential
     $oaiAuth = true;
     $wgDebugLogGroups['oai'] = '<pathToLog>/oai.log';
 
+A preconfigured wiki can be found [here](https://github.com/alexandrutodor/extraction-framework/tree/master/live/scripts/syncwiki/wiki)
+
 #### MySQL part
 
 Import some SQL to your Wikipedia database.
