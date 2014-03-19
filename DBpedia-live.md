@@ -59,8 +59,8 @@ You can also use [this shell script](https://github.com/alexandrutodor/extractio
 
 #### Running the synchronization
 
-$ cd /var/www/wiki/extensions/OAI/ (or equivalent, this is however the path I recommend)
-$ php oaiUpdate.php (this actually starts the synchronization)
+`$ cd /var/www/wiki/extensions/OAI/` (or equivalent, this is however the path I recommend)  
+`$ php oaiUpdate.php `(this actually starts the synchronization)
 
 Attention ! The synchronization does not include any kind of delay, so you will hammer the wikiproxy. Since the wikiproxy is relatively slow it will stop responding and the oaiUpdate.php will crash with an error. (This plugins needs to be refactored in order to introduce better exception handling, but for now the following hack works.)
 
@@ -82,7 +82,7 @@ More information about how to install/setup and configure the OAI extension can 
     $ cd extraction-framework
     $ mvn clean install # Compiles the code
 
-Adjust the settings in _live.ini_ and _live.xml_ according to your language and needs. Put the _pw.txt_ file in the _live_ folder.
+Adjust the settings in _live.ini_ and _live.xml_ according to your language and needs. Put the _pw.txt_ file in the _live_ folder. (Examples of preconfigured files for German can be found [here](https://github.com/alexandrutodor/extraction-framework/tree/master/live))
 
 ## Generate initial cache
 
