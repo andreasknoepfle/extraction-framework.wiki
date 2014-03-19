@@ -40,7 +40,7 @@ Please select project SDK:
 (set the config for download)
 Set the following : 
 Name: download
-Main class: org.dbpedia.extraction.dump.extract.Download (type it yourself)
+Main class: org.dbpedia.extraction.dump.download.Download (type it yourself)
 program arguments ->  config = "your config file name"   (config=download.minimal.properties  for example)
 working directory  ->   path-to-your-extraction-framework/extraction-framework/dump
 use classpath of module  -> dump 
