@@ -11,6 +11,8 @@ First download the following files from the latest [Wikipedia dump](http://dumps
 
 and unzip the latest [mediawiki](http://www.mediawiki.org/wiki/Download) into a folder visible to your Apache server.
 
+You can also use [this shell script](https://github.com/alexandrutodor/extraction-framework/blob/master/live/scripts/syncwiki/downloadDumps.sh) to download the latest dumps for your language. 
+
 Edit the _maintenace/tables.sql_ file of your mediawiki installation and append `DEFAULT CHARACTER SET binary` after every table definition. E.g.:
 
     CREATE TABLE /*_*/user_former_groups (
@@ -41,9 +43,6 @@ The configuration happens in the _LocalSettings.php_ file (adjust the credential
     $oaiAuth = true;
     $wgDebugLogGroups['oai'] = '<pathToLog>/oai.log';
 
-
-
-
 #### MySQL part
 
 Import some SQL to your Wikipedia database.
@@ -56,19 +55,21 @@ Import some SQL to your Wikipedia database.
 
 Before we forget it, create a new file _pw.txt_ that contains your `<aPasswordForLocalOAI>`.
 
+You can also use [this shell script](https://github.com/alexandrutodor/extraction-framework/blob/master/live/scripts/syncwiki/databaseImport.sh) to load all the relevant files into your database.
 
 #### Running the synchronization
 
 $ cd /var/www/wiki/extensions/OAI/ (or equivalent, this is however the path I recommend)
 $ php oaiUpdate.php (this actually starts the synchronization)
 
-Attention ! The synchronization does not include any kind of delay, so you will hammer the wikiproxy. Since the wikiproxy is relatively slow it will stop responding and the oaiUpdate.php will crash with an error.
+Attention ! The synchronization does not include any kind of delay, so you will hammer the wikiproxy. Since the wikiproxy is relatively slow it will stop responding and the oaiUpdate.php will crash with an error. (This plugins needs to be refactored in order to introduce better exception handling, but for now the following hack works.)
 
 In order to introduce a delay go to the oaiHarvest.php file:
-look for the following line: 
-"function fetchURL( $url, &$resultCode ) {" 
-introduce the following line after it: 
-"sleep(delay)" (where delay is the number of seconds between update calls. I recommend at least a value of 10.)
+look for the following line:    
+`"function fetchURL( $url, &$resultCode ) {"`   
+introduce the following line after it:   
+`"sleep(delay)"`    
+(where delay is the number of seconds between update calls. I recommend at least a value of 10.)
 
 More information about how to install/setup and configure the OAI extension can be found here:
    * http://www.mediawiki.org/wiki/Extension_talk:OAIRepository
