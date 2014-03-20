@@ -7,6 +7,7 @@ in Eclipse: “File” >> “New” >> “Project” >> Mercurial >> “Clone Ex
 read-only access: https://github.com/dbpedia/extraction-framework/
 
 (This text is outdated, - It still need an update)
+
 Minimal Eclipse installation
 I used Eclipse 3.6 (because in February 2012 I read somewhere that the Scala Plugin doesn’t work well with 3.7, but that seems to have changed). 
 **For Eclipse 3.6, go to http://download.eclipse.org/eclipse/downloads/drops/R-3.6.2-201102101200/. 
