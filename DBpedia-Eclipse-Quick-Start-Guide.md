@@ -8,6 +8,7 @@ Additionnaly, Eclipse requires:
 * Git support
 * There is a Maven integration plugin for Eclipse (M2E), but it is discouraged: there are [conflicts between M2E and canonical Maven] (https://bugs.eclipse.org/bugs/show_bug.cgi?id=374332#c14) that seem unlikely to be fixed, even though [there is a workaround for it](https://stackoverflow.com/questions/10564684/how-to-fix-error-updating-maven-project-unsupported-iclasspathentry-kind-4)
 * GitHub Repository read-only URL: https://github.com/dbpedia/extraction-framework/
+
 In Eclipse: “File” >> “New” >> “Project” >> Git >> “Clone Existing Git Repository”
 
 
