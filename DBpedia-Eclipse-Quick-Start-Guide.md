@@ -25,6 +25,8 @@ In Eclipse: “File” >> “New” >> “Project” >> Git >> “Clone Existing
 http://alchim31.free.fr/m2e-scala/update-site/m2eclipse-scala/ (includes m2eclipse)
 Or http://download.eclipse.org/technology/m2e/releases
 
+This might also be useful: http://www.mkyong.com/maven/how-to-configure-m2_repo-variable-in-eclipse-ide/
+
 
 * install [Scala Plugin](http://www.scala-lang.org/node/94) (eclipse update site: [http://download.scala-ide.org/nightly-scala-ide-4.0.x-210x](http://download.scala-ide.org/nightly-scala-ide-4.0.x-210x))
 
