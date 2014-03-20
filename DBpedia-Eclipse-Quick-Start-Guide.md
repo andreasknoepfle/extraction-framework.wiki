@@ -12,8 +12,12 @@ Additionnaly, Eclipse requires:
 In Eclipse: “File” >> “New” >> “Project” >> Git >> “Clone Existing Git Repository”
 
 
+***
+
 (The text below needs cleaning up)
 
+
+***
 
 * install [m2eclipse Plugin](http://m2eclipse.sonatype.org/) (eclipse update site: [http://download.eclipse.org/technology/m2e/releases](http://download.eclipse.org/technology/m2e/releases))
 
