@@ -27,7 +27,8 @@ You can use either:
 
 ***
 
-* Minimal Eclipse installation
+Minimal Eclipse installation
+
 Go to http://download.eclipse.org/eclipse/downloads/
 Select the Eclipse version you want to use.
 
