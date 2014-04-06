@@ -7,7 +7,7 @@ Additionnaly, Eclipse requires:
 * Scala support
 * Git support
 
-Note: Maven support within Eclipes is discouraged (read below)
+Note: Maven support within Eclipse is discouraged (read below)
 
 * In Eclipse: “File” >> “New” >> “Project” >> Git >> “Clone Existing Git Repository”
 * GitHub Repository read-only URL: https://github.com/dbpedia/extraction-framework/
