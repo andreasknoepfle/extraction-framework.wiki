@@ -32,7 +32,9 @@ Go to http://download.eclipse.org/eclipse/downloads/
 Select the Eclipse version you want to use.
 
 Download only the following:
+
 *Platform Runtime Binary
+
 *JDT Runtime Binary. To install this component from within Eclipse: Start Eclipse >> Help >> Install >> add New Update Site >> Archive... >> (select the ZIP file).
 Deactivate “Contact all update sites”!!! Otherwise installation takes forever. Deactivate “group items”, otherwise Eclipse won’t list any items in the archive.
 
