@@ -3,7 +3,7 @@ Name: Sergey Skovorodkin
 
 Mentors: Marco Fossati, Michel Dumontier
 
-Github project: [dbpedia-wikidata-mappings](https://github.com/skovorodkin/dbpedia-wikidata-mappings)
+Github project: [dbpedia/wikidata-mapper](https://github.com/dbpedia/wikidata-mapper)
 
 Proposal: [Automated Wikidata mappings to DBpedia ontology](https://docs.google.com/document/d/16lAqKLAsAGQW0cp9SA0Egb1vlb6mPCcHYezVN-zB870/edit?usp=sharing)
 
