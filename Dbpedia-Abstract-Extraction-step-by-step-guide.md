@@ -137,6 +137,8 @@ git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/Math.git
 
 You need to adjust your `LocalSettings.php` according to [https://github.com/dbpedia/extraction-framework/blob/master/dump/src/main/mediawiki/LocalSettings.php](https://github.com/dbpedia/extraction-framework/blob/master/dump/src/main/mediawiki/LocalSettings.php).
 
+To make Lua faster, please read the Scribunto instructions: [http://www.mediawiki.org/wiki/Extension:Scribunto](http://www.mediawiki.org/wiki/Extension:Scribunto)
+
 Configure your MediaWiki directory as web-directory by adding configuration information into Apache `httpd.conf` as below:
 
 ```
