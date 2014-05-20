@@ -109,13 +109,33 @@ If while importing you get error `ERROR 1283: Column 'si_title' cannot be part o
 
 ### Prepare MediaWiki - Configuration and Settings
 
-In order to get the MediaWiki instance working with the DBpedia extraction framework, just copy the three files from [https://github.com/dbpedia/extraction-framework/tree/master/dump/src/main/mediawiki](https://github.com/dbpedia/extraction-framework/tree/master/dump/src/main/mediawiki) to the appropriate directory (e.g. `/path_to_mediawiki_parent_dir/mediawiki`). (Note! when copying don't overwrite ApiParse.php with the one from the repository, the repository version is old and will make the abstract extraction unusable, make the changes to ApiParse.php by hand)
+**Download Mediawiki & extensions**
 
-Please make sure the patch [https://github.com/dbpedia/extraction-framework/commit/e36913dabe0715672cbf0f2e6c5d86ec424b08b3](https://github.com/dbpedia/extraction-framework/commit/e36913dabe0715672cbf0f2e6c5d86ec424b08b3) has been applied to `ApiParse.php`. (Note! don't overwrite the file, find the lines by hand and copy paste the changes, the position of those lines has changes so automatic patches won't work)
+```
+git clone https://gerrit.wikimedia.org/r/p/mediawiki/core.git mediawiki
+cd mediawiki/extensions
 
-Now download the required MediaWiki extensions listed at the end of the `LocalSetting.php` file. 
+git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/timeline.git
+git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/CharInsert.git
+git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/MobileFrontend.git
+git clone  https://gerrit.wikimedia.org/git/mediawiki/extensions/Cite.git
+git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/Interwiki.git
+git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/SyntaxHighlight_GeSHi.git
+git clone  https://gerrit.wikimedia.org/r/p/mediawiki/php/luasandbox.git
+git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/InputBox.git
+git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/GeoData.git
+git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/ExpandTemplates.git
+git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/Babel.git
+git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/Scribunto.git
+git clone  https://gerrit.wikimedia.org/git/mediawiki/extensions/ParserFunctions.git
+git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/Poem.git
+git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/ImageMap.git
+git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/Math.git
+```
 
-For downloading extensions you may refer to [http://www.mediawiki.org/wiki/Download_from_Git](http://www.mediawiki.org/wiki/Download_from_Git)
+**Set up MediaWiki**
+
+You need to adjust your `LocalSettings.php` according to [https://github.com/dbpedia/extraction-framework/blob/master/dump/src/main/mediawiki/LocalSettings.php](https://github.com/dbpedia/extraction-framework/blob/master/dump/src/main/mediawiki/LocalSettings.php).
 
 Configure your MediaWiki directory as web-directory by adding configuration information into Apache `httpd.conf` as below:
 
