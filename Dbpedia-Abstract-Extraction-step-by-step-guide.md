@@ -118,6 +118,7 @@ cd mediawiki/extensions
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/timeline.git
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/CharInsert.git
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/MobileFrontend.git
+git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/CategoryTree.git
 git clone  https://gerrit.wikimedia.org/git/mediawiki/extensions/Cite.git
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/Interwiki.git
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/SyntaxHighlight_GeSHi.git
@@ -129,8 +130,10 @@ git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/Babel.git
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/Scribunto.git
 git clone  https://gerrit.wikimedia.org/git/mediawiki/extensions/ParserFunctions.git
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/Poem.git
+git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/TextExtracts.git
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/ImageMap.git
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/Math.git
+git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/wikihiero.git
 ```
 
 **Set up MediaWiki**
