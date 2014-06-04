@@ -28,3 +28,7 @@ The goal of the project is to create a system that automatically maps items and 
 
 ###Week 3 (June 2 - June 9)
 * Minimal dump of DBPedia classes and properties
+
+**TBD**
+* Build a training (80%) + test (20%) set
+* Issues https://github.com/dbpedia/wikidata-mapper/issues/12 and https://github.com/dbpedia/wikidata-mapper/issues/13
