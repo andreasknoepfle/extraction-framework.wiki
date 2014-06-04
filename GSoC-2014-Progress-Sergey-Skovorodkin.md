@@ -32,3 +32,7 @@ The goal of the project is to create a system that automatically maps items and 
 **TBD**
 * Build a training (80%) + test (20%) set
 * Issues https://github.com/dbpedia/wikidata-mapper/issues/12 and https://github.com/dbpedia/wikidata-mapper/issues/13
+
+Some keywords: continuous system evaluation, precision/recall measure, F1 score.
+
+###Week 4 (June 9 - June 16)
