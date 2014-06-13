@@ -235,11 +235,11 @@ server {
         }
   
         location ~ \.php$ {
-                include fastcgi_params;
+		include fastcgi_params;
 		fastcgi_index index.php;
 		try_files $uri =404;
-                fastcgi_split_path_info ^(.+\.php)(/.+)$;
-                fastcgi_pass unix:/var/run/php5-fpm.sock;
+		fastcgi_split_path_info ^(.+\.php)(/.+)$;
+		fastcgi_pass unix:/var/run/php5-fpm.sock;
 		fastcgi_buffers 32 16k;
         }
 }
@@ -285,4 +285,3 @@ Install Ubuntu package ploticus (for Timeline extension)
 Add APC setting to php.ini: apc.stat = 0
 
 To make extraction faster, we should try [HipHop](https://github.com/facebook/hiphop-php), the PHP compiler / virtual machine created by Facebook. I tried to follow the instructions at https://github.com/facebook/hiphop-php/wiki/Building-and-installing-on-ubuntu-10.10 but didn't succeed.
-
