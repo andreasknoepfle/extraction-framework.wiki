@@ -4,6 +4,7 @@
 * Scala
 * Maven
 * MediaWiki
+* Web Server (nginx seems to perform way better than Apache))
 
 ## Steps
 
@@ -199,6 +200,52 @@ Execute the following command after making the appropriate changes to the `extra
  
 `../clean-install-run extraction extraction.abstracts.properties`
 
+
+## NGINX Configuration
+
+Install nginx server
+```
+# For debian based systems run
+sudo apt-get install nginx nginx-extras lua-nginx-memcached php5-fpm
+```
+
+If you use the `LuaSandbox` option for the Scrbibunto mw extension (recommended) keep in mind that the nginx/php-fpm php.ini file is located in `/etc/php5/fpm/php.ini`
+
+Add the following configuration in `/etc/nginx/sites-enabled'. Change the port to e.g. 81 if you have another server running on 80 and **place the mediawiki installation in a subfolder**.
+```
+server {
+	listen 81 default_server;
+	listen [::]:81 default_server ipv6only=on;
+
+	root /home/jim/work/sites/www/mediawiki;
+
+	index index.html index.htm index.php;
+
+	# Make site accessible from http://localhost/
+	server_name localhost;
+	client_max_body_size 5m;
+        client_body_timeout 60;
+ 
+        location / {
+                try_files $uri $uri/ @rewrite;
+        }
+ 
+        location @rewrite {
+                rewrite ^/(.*)$ /index.php?title=$1&$args;
+        }
+  
+        location ~ \.php$ {
+                include fastcgi_params;
+		fastcgi_index index.php;
+		try_files $uri =404;
+                fastcgi_split_path_info ^(.+\.php)(/.+)$;
+                fastcgi_pass unix:/var/run/php5-fpm.sock;
+		fastcgi_buffers 32 16k;
+        }
+}
+```
+
+
 ## Notes by Christopher
 
 Here are a few more notes I took when I ran the abstract extraction in summer 2012.
@@ -238,3 +285,4 @@ Install Ubuntu package ploticus (for Timeline extension)
 Add APC setting to php.ini: apc.stat = 0
 
 To make extraction faster, we should try [HipHop](https://github.com/facebook/hiphop-php), the PHP compiler / virtual machine created by Facebook. I tried to follow the instructions at https://github.com/facebook/hiphop-php/wiki/Building-and-installing-on-ubuntu-10.10 but didn't succeed.
+
