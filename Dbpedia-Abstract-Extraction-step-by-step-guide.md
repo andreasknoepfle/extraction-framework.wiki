@@ -214,16 +214,16 @@ If you use the `LuaSandbox` option for the Scrbibunto mw extension (recommended)
 Add the following configuration in `/etc/nginx/sites-enabled'. Change the port to e.g. 81 if you have another server running on 80 and **place the mediawiki installation in a subfolder**.
 ```
 server {
-	listen 81 default_server;
-	listen [::]:81 default_server ipv6only=on;
+        listen 81 default_server;
+        listen [::]:81 default_server ipv6only=on;
 
-	root /home/jim/work/sites/www/mediawiki;
+        root /var/www/abstracts;
 
-	index index.html index.htm index.php;
+        index index.html index.htm index.php;
 
-	# Make site accessible from http://localhost/
-	server_name localhost;
-	client_max_body_size 5m;
+        # Make site accessible from http://localhost/
+        server_name localhost;
+        client_max_body_size 5m;
         client_body_timeout 60;
  
         location / {
@@ -235,12 +235,12 @@ server {
         }
   
         location ~ \.php$ {
-		include fastcgi_params;
-		fastcgi_index index.php;
-		try_files $uri =404;
-		fastcgi_split_path_info ^(.+\.php)(/.+)$;
-		fastcgi_pass unix:/var/run/php5-fpm.sock;
-		fastcgi_buffers 32 16k;
+                include fastcgi_params;
+                fastcgi_index index.php;
+                try_files $uri =404;
+                fastcgi_split_path_info ^(.+\.php)(/.+)$;
+                fastcgi_pass unix:/var/run/php5-fpm.sock;
+                fastcgi_buffers 32 16k;
         }
 }
 ```
