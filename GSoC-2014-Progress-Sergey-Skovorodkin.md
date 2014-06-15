@@ -36,3 +36,7 @@ The goal of the project is to create a system that automatically maps items and 
 Some keywords: continuous system evaluation, precision/recall measure, F1 score.
 
 ###Week 4 (June 9 - June 16)
+* Manually map properties that have exact label matching
+* Manually map classes that have exact label matching
+
+###Week 5 (June 16 - June 23)
