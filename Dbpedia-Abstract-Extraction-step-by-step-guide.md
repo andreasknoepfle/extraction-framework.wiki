@@ -120,7 +120,7 @@ git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/timeline.git
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/CharInsert.git
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/MobileFrontend.git
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/CategoryTree.git
-git clone  https://gerrit.wikimedia.org/git/mediawiki/extensions/Cite.git
+git clone  https://gerrit.wikimedia.org/r/mediawiki/extensions/Cite.git
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/Interwiki.git
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/SyntaxHighlight_GeSHi.git
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/php/luasandbox.git
