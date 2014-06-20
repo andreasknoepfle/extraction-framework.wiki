@@ -129,7 +129,7 @@ git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/GeoData.git
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/ExpandTemplates.git
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/Babel.git
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/Scribunto.git
-git clone  https://gerrit.wikimedia.org/git/mediawiki/extensions/ParserFunctions.git
+git clone  https://gerrit.wikimedia.org/r/mediawiki/extensions/ParserFunctions.git
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/Poem.git
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/TextExtracts.git
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/ImageMap.git
