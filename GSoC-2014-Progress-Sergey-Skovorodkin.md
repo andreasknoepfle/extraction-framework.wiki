@@ -38,3 +38,6 @@ I'm building a little tool that's useful for manual validation. It's quite borin
 
 ### Week 6 (June 23 - June 30)
 * Load Wikidata exports to Virtuoso instance - I want to get examples of usages of Wikidata property (many properties don't have enough information on their pages, especially on DBPedia). I use online SPARQL endpoint to get examples for DBPedia.
+
+### Week 7 (June 30 - Jule 7)
+I'm still validating the mapping of properties (it's a part of making test set). I don't want to lose any knowledge about DBpedia ontology I get in this process so I'm writing a [document](https://github.com/dbpedia/wikidata-mapper/wiki/Mapping-uncertainties) that gathers any uncertainties I see. I edit some of the mappings right away, but most of the time I have some doubts, so I just collect them in the document and then I want the community to help me to resolve those uncertainties. (I hope it's the hardest part of the project, it takes a lot of time and concentration).
