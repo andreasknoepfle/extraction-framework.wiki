@@ -90,7 +90,9 @@ Adjust the settings in _live.ini_ and _live.xml_ according to your language and 
 
 Create a MySQL database for caching extracted triples, e.g. `dbpedia_live_cache`, and load the [dbstructure.sql](https://github.com/dbpedia/extraction-framework/blob/master/live/src/main/SQL/dbstructure.sql) in that database.
 
-    $ mysql dbpedia_live_cache -uroot -p < dbstructure.sql (in case you get an error when importing the sql file, change the "SET SESSION" entries with "SET GLOBAL" in the dbstructure.sql file)
+    $ mysql dbpedia_live_cache -uroot -p < dbstructure.sql 
+
+(NOTE: in case you get an error when importing the sql file, change the "SET SESSION" entries with "SET GLOBAL" in the dbstructure.sql file)
 
 ## Apache configuration
 
