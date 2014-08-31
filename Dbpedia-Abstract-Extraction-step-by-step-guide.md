@@ -23,7 +23,7 @@ cd dump
 ../clean-install-run download config=download.minimal.properties
 ```
 
-There are already some configuration files in the extraction framework (e.g. download.minimal.properties).
+There are already some configuration files in the extraction framework (e./g. download.minimal.properties).
 Customize file according to your need and fire the above command to download the dumps you need.
 In download configuration file (i.e. download.minimal.properties) there is a property named base-dir which specify the directory where the dump files will be stored.
 The DBpedia extraction framework uses the following structure when storing dump files:
@@ -54,7 +54,7 @@ These next step are made for those who installed mysql by hand. Otherwise if you
 * step 8 : set `datadir` parameter to `$MYDIR/data`
 * step 9 : open your `~/.bashrc` file to add : `export MYDIR=/path/where/you/installed/mysql`
 
-Now you need to install PHP and Apache. The installation of these tools is out of scope for this guide. Please refer to the tools documentation.
+Now you need to install PHP and Apache. The installation of these tools is out of scope for this guide. Please refer to the tools documentation. (note! php5-mysql is missing from metapackage lamp-server^ in ubuntu  )
 
 You are also requested to install `php-xml` and `php-apc` to avoid some error and performance issues which will be described later in this document.
 
@@ -135,6 +135,7 @@ git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/TextExtracts.gi
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/ImageMap.git
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/Math.git
 git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/wikihiero.git
+git clone  https://gerrit.wikimedia.org/r/p/mediawiki/extensions/Mantle.git
 ```
 
 **Set up MediaWiki**
