@@ -65,7 +65,7 @@ There exists also a script which may be used for this setup. It has not been tes
 https://github.com/saxenap/install-php-apc-mysql-amazon-linux-centos/blob/master/php-apc-mysql-script.sh
 
 Finally download MediaWiki from http://www.mediawiki.org/wiki/Download . 
-It is recommended to use the latest stable release. (Note! I have tried most of thr 2.something versions, I would recommend using the MediaWiki 1.19.11  legacy lts release since it seems to work best, early 2 releases seem to work too, but might require some changes)
+It is recommended to use the latest stable release. (Note! I have tried most of the 2.x versions, I would recommend using the MediaWiki 1.19.11  legacy lts release since it seems to work best, early 2.x releases seem to work too, but they might require some changes)
 
 You can also use download latest release from git: (Note! the current Git version does not work, do not use it)
 
