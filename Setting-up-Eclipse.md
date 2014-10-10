@@ -34,11 +34,13 @@ Select the Eclipse version you want to use.
 
 Download only the following:
 
-*Platform Runtime Binary
+*Platform Runtime Binary (a minimal Eclipse distribution)
 
-*JDT Runtime Binary.
+*JDT Runtime Binary (to support Java -and thus, Scala- as a developing language)
 
- To install this component from within Eclipse: Start Eclipse >> Help >> Install >> add New Update Site >> Archive... >> (select the ZIP file).
+-Extract the Platform Runtime Library (this will generate an "eclipse" folder)
+-Start Eclipse from "eclipse/eclipse"
+-Install the JDT Runtime Binary from within Eclipse: Start Eclipse >> Help >> Install >> add New Update Site >> Archive... >> (select the ZIP file).
 Deactivate “Contact all update sites”!!! Otherwise installation takes forever. Deactivate “group items”, otherwise Eclipse won’t list any items in the archive.
 
 *Install [the Scala IDE] (http://scala-ide.org/download/current.html)
