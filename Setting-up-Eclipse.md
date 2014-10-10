@@ -45,6 +45,9 @@ Download only the following:
 3. Install the JDT Runtime Binary from within Eclipse:
 
 Start Eclipse >> Help >> Install >> add New Update Site >> Archive... >> (select the ZIP file).
-Deactivate “Contact all update sites”!!! Otherwise installation takes forever. Deactivate “group items”, otherwise Eclipse won’t list any items in the archive.
+
+Deactivate “Contact all update sites”!!! Otherwise installation takes forever.
+
+Deactivate “group items”, otherwise Eclipse won’t list any items in the archive.
 
 4. Install [the Scala IDE] (http://scala-ide.org/download/current.html)
