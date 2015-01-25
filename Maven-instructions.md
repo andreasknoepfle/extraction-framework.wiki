@@ -14,12 +14,12 @@ In order to use RDFUnit from Maven you can use the following in your pom.xml
       <repository>
       <id>maven.aksw.internal</id>
         <name>University Leipzig, AKSW Maven2 Repository</name>
-        <url>http://maven.aksw.org/archiva/repository/internal</url>
+        <url>http://maven.aksw.org/repository/internal</url>
       </repository>
       <repository>
         <id>maven.aksw.snapshots</id>
         <name>University Leipzig, AKSW Maven2 Repository</name>
-        <url>http://maven.aksw.org/archiva/repository/snapshots</url>
+        <url>http://maven.aksw.org/repository/snapshots</url>
       </repository>
      ...   
     </repositories>
