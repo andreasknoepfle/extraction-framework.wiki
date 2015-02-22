@@ -11,7 +11,7 @@ First download the following files from the latest [Wikipedia dump](http://dumps
 
 and unzip the latest [mediawiki](http://www.mediawiki.org/wiki/Download) into a folder visible to your Apache server.
 
-You can also use [this shell script](https://github.com/alexandrutodor/extraction-framework/blob/master/live/scripts/syncwiki/downloadDumps.sh) to download the latest dumps for your language. 
+You can also use [this shell script](https://gist.github.com/alexandrutodor/164308c23a6d2bfa61a1) to download the latest dumps for your language. 
 
 Edit the _maintenace/tables.sql_ file of your mediawiki installation and append `DEFAULT CHARACTER SET binary` after every table definition. E.g.:
 
@@ -57,7 +57,7 @@ Import some SQL to your Wikipedia database.
 
 Before we forget it, create a new file _pw.txt_ that contains your `<aPasswordForLocalOAI>`.
 
-You can also use [this shell script](https://github.com/alexandrutodor/extraction-framework/blob/master/live/scripts/syncwiki/databaseImport.sh) to load all the relevant files into your database.
+You can also use [this shell script](https://gist.github.com/alexandrutodor/6ff00ebf88b5ba67f67c) to load all the relevant files into your database.
 
 #### Running the synchronization
 
