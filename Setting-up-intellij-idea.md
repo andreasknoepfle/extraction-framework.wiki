@@ -36,22 +36,20 @@ Please select project SDK:
 
 * Run -> Edit Configurations... -> 
 
-* click "+" -> Application ->
-(set the config for download)
+* click "+" -> Application -> Set the parameters for download:
 Set the following : 
-Name: download
-Main class: org.dbpedia.extraction.dump.download.Download (type it yourself)
-program arguments ->  config = "your config file name"   (config=download.minimal.properties  for example)
-working directory  ->   path-to-your-extraction-framework/extraction-framework/dump
-use classpath of module  -> dump 
+ - *Name*: `Download`
+ - *Main class*: `org.dbpedia.extraction.dump.download.Download` (type it yourself)
+ - *Program arguments*:  `config = "your config file name"`   (`config=download.minimal.properties`  for example)
+ - *Working directory*:  `path-to-your-extraction-framework/extraction-framework/dump`
+ - *Use classpath of module*: `dump`
 
-* click "+" -> Application ->
-Set the following : 
-Name: extraction
-Main class: org.dbpedia.extraction.dump.extract.Extraction (type it yourself)
-program arguments ->  your config file name   (extraction.default.properties  for example)
-working directory  ->   path-to-your-extraction-framework/extraction-framework/dump
-use classpath of module  -> dump 
+* click "+" -> Application -> Set the following parameters:
+ - *Name*: extraction
+ - *Main class*: `org.dbpedia.extraction.dump.extract.Extraction` (type it yourself)
+ - *Program arguments* :  your config file name   (`extraction.default.properties`  for example)
+ - *Working directory* :   `path-to-your-extraction-framework/extraction-framework/dump`
+ - *Use classpath of module* : `dump `
 
 * click OK
 
