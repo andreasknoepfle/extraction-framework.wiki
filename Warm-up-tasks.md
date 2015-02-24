@@ -19,4 +19,4 @@ You will quickly fall in love with the elegance of Scala's functional programmin
 
 ### Fix some bugs / implement feature requests
 
-We already tagged some tasks with the "[GSoC Warm-Up Tasks](https://github.com/dbpedia/extraction-framework/issues?labels=GSoC+Warmup+task&page=1&state=open)". An easy task to start with could be [issue #33 (ontology enrichment)](https://github.com/dbpedia/extraction-framework/issues/33) or [issue #12 (Disambiguate configuration)](https://github.com/dbpedia/extraction-framework/issues/12). The former will give you an overview of the mapping process, while the latter of the framework internals.
+We already tagged some tasks with the "[GSoC Warm-Up Tasks](https://github.com/dbpedia/extraction-framework/issues?labels=GSoC+Warmup+task&page=1&state=open)". 
