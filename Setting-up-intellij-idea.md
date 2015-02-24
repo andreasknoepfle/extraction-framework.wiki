@@ -37,7 +37,6 @@ Please select project SDK:
 * Run -> Edit Configurations... -> 
 
 * click "+" -> Application -> Set the parameters for download:
-Set the following : 
  - *Name*: `Download`
  - *Main class*: `org.dbpedia.extraction.dump.download.Download` (type it yourself)
  - *Program arguments*:  `config = "your config file name"`   (`config=download.minimal.properties`  for example)
@@ -45,12 +44,18 @@ Set the following :
  - *Use classpath of module*: `dump`
 
 * click "+" -> Application -> Set the following parameters:
- - *Name*: extraction
+ - *Name*: `Extraction`
  - *Main class*: `org.dbpedia.extraction.dump.extract.Extraction` (type it yourself)
  - *Program arguments* :  your config file name   (`extraction.default.properties`  for example)
  - *Working directory* :   `path-to-your-extraction-framework/extraction-framework/dump`
  - *Use classpath of module* : `dump `
-
+* click "+" -> Application -> Set the following:
+ - *Name*: `Server`
+ - *Main class*: `org.dbpedia.extraction.server.Server`
+ - *VM options*: `-XX:+UseConcMarkSweepGC`
+ - *Program arguments*: server configuration file (for example `server.default.properties`)
+ - *Working directory*: `path-to-your-extraction-framework/extraction-framework/server`
+ - *Use classpath of module*: `server`
 * click OK
 
 *  Save this configuration ,  select it when running  run or Debug from the interface next time (next to the run green button above).
