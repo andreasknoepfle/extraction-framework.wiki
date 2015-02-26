@@ -8,7 +8,7 @@ The mappings wiki is just a MediaWiki instance that holds configuration data: th
 
 The DBpedia server is a little HTTP server written in Scala. It's basically a HTTP wrapper around the extraction framework: it provides HTTP APIs that allow a client to execute certain parts of the framework. It also handles the statistics and some other things.
 
-When we say "extraction framework", we usually mean the code in the [DBpedia code module](https://github.com/dbpedia/extraction-framework/tree/master/core). The DBpedia server and the other modules - like the dump and live extraction - use this code. The core module contains code to download the ontology and the mappings from the wiki and turn them into object structures that guide the extraction. It also contains many other extractors that are mostly independent of the ontology and mappings, and a lot of utility code, for example for serializing RDF triples.
+When we say "extraction framework", we usually mean the code in the [DBpedia core module](https://github.com/dbpedia/extraction-framework/tree/master/core). The DBpedia server and the other modules - like the dump and live extraction - use this code. The core module contains code to download the ontology and the mappings from the wiki and turn them into object structures that guide the extraction. It also contains many other extractors that are mostly independent of the ontology and mappings, and a lot of utility code, for example for serializing RDF triples.
 
 The dump extraction is another module that allows users to configure and run an extraction from a Wikipedia dump file. That's what we use to make a DBpedia release.
 
