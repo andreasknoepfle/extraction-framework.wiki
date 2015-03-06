@@ -43,7 +43,7 @@ provides a graphical interface for formulating SPARQL queries against DBpedia.
 
 <a name="p17219-6"></a>
 
-Examples of different queries that can be asked against DBpedia are found on the [OnlineAccess](OnlineAccess.md?v=whw "Online Access") and [Datasets](Datasets.md?v=zf "Datasets") pages.
+Examples of different queries that can be asked against DBpedia are found on the [OnlineAccess](OnlineAccess?v=whw "Online Access") and [Datasets](Datasets?v=zf "Datasets") pages.
 
 <a name="h19-3"></a>
 
