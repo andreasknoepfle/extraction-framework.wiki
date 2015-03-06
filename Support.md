@@ -96,7 +96,7 @@ With the DBpedia 3.5 release, we introduced a public
 
 <a name="p15498-16"></a>
 
-We also discuss the project on our[Blog](http://blog.dbpedia.org "Outgoing link (in new window)").
+We also discuss the project on our [Blog](http://blog.dbpedia.org "Outgoing link (in new window)").
 
 <a name="h21-8"></a>
 
