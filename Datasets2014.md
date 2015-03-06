@@ -49,7 +49,7 @@ In addition, we provide localized versions of DBpedia in 125 languages. All thes
 
 <a name="p31398-2"></a>
 
-![](Datasets.md/files?get=wikipediatemplate.png)
+![](http://wiki.dbpedia.org/Datasets/files?get=wikipediatemplate.png)
 
 <a name="p31398-3"></a>
 
@@ -69,7 +69,7 @@ The English version of the DBpedia knowledge base describes 4.58 million things,
 
 <a name="p31398-6"></a>
 
-In addition, we provide localized versions of DBpedia in 125 languages. All these versions together describe [38.3 million things](Datasets.md/DatasetStatistics), out of which 23.8 million are localized descriptions of things that also exist in the English version of DBpedia. The full DBpedia data set features 38 million labels and abstracts in 125 different languages, 25.2 million links to images and 29.8 million links to external web pages; 80.9 million links to Wikipedia categories, and 41.2 million links to YAGO categories. DBpedia is connected with other [Linked Datasets](http://en.wikipedia.org/wiki/Linked_data "Outgoing link (in new window)") by around 50 million RDF links. Altogether the DBpedia 2014 release consists of 3 billion pieces of information (RDF triples) out of which 580 million were extracted from the English edition of Wikipedia, 2.46 billion were extracted from other language editions. Detailed statistics about the DBpedia datasets in 28 popular languages are provided at [Dataset Statistics](Datasets.md/DatasetStatistics?v=lcc "Datasets / Dataset Statistics")
+In addition, we provide localized versions of DBpedia in 125 languages. All these versions together describe [38.3 million things](http://wiki.dbpedia.org/Datasets/DatasetStatistics), out of which 23.8 million are localized descriptions of things that also exist in the English version of DBpedia. The full DBpedia data set features 38 million labels and abstracts in 125 different languages, 25.2 million links to images and 29.8 million links to external web pages; 80.9 million links to Wikipedia categories, and 41.2 million links to YAGO categories. DBpedia is connected with other [Linked Datasets](http://en.wikipedia.org/wiki/Linked_data "Outgoing link (in new window)") by around 50 million RDF links. Altogether the DBpedia 2014 release consists of 3 billion pieces of information (RDF triples) out of which 580 million were extracted from the English edition of Wikipedia, 2.46 billion were extracted from other language editions. Detailed statistics about the DBpedia datasets in 28 popular languages are provided at [Dataset Statistics](http://wiki.dbpedia.org/Datasets/DatasetStatistics?v=lcc "Datasets / Dataset Statistics")
 .
 
 <a name="p31398-7"></a>
@@ -206,7 +206,7 @@ Wikipedia infoboxes contain very specific information about things and are thus 
 
 <a name="p31398-21"></a>
 
-All three data sets are available for [download](Downloads.md2014?v=jd3 "Downloads 2014") as well as being available for queries via the DBpedia SPARQL endpoint.
+All three data sets are available for [download](http://wiki.dbpedia.org/Datasets2014?v=jd3 "Downloads 2014") as well as being available for queries via the DBpedia SPARQL endpoint.
 
 <a name="p31398-22"></a>
 
@@ -276,7 +276,7 @@ There are two types of links to HTML pages: `dbpedia:reference` links point to s
 
 <a name="p31398-31"></a>
 
-RDF links are represented using the `owl:sameAs` property. Please refer to [Interlinking](Interlinking.md2014?v=ma7 "Interlinking 2014") for more information about RDF links and the interlinked data sets.
+RDF links are represented using the `owl:sameAs` property. Please refer to [Interlinking](Interlinking?v=ma7 "Interlinking 2014") for more information about RDF links and the interlinked data sets.
 
 <a name="h434-14"></a>
 
@@ -352,11 +352,11 @@ The IRIs identifying entities in these internationalized datasets are constructe
 
 <a name="p31398-40"></a>
 
-We also extract the inter-language links from the different Wikipedia editions. Thus, whenever an inter-language links between a non-English Wikipedia page and its English equivalent exists, the resulting owl:sameAs link can be used to relate the localized DBpedia URI to the equivalent in the main (English) DBpedia edition. The localized DBpedia editions are provided for download on the [DBpedia download page](Downloads.md2014?v=jd3 "Downloads 2014").
+We also extract the inter-language links from the different Wikipedia editions. Thus, whenever an inter-language links between a non-English Wikipedia page and its English equivalent exists, the resulting owl:sameAs link can be used to relate the localized DBpedia URI to the equivalent in the main (English) DBpedia edition. The localized DBpedia editions are provided for download on the [DBpedia download page](Downloads?v=jd3 "Downloads 2014").
 
 <a name="p31398-41"></a>
 
-Note that not all localized editions provide public SPARQL endpoints, nor do all localized URIs dereference. This might change in the future, as more local DBpedia chapters are set up in different countries as part of the [DBpedia internationalization effort](Intern.mdationalization?v=kme "Internationalization").
+Note that not all localized editions provide public SPARQL endpoints, nor do all localized URIs dereference. This might change in the future, as more local DBpedia chapters are set up in different countries as part of the [DBpedia internationalization effort](http://wiki.dbpedia.org/Internationalization?v=kme "Internationalization").
 
 <a name="p31398-42"></a>
 
@@ -384,9 +384,9 @@ for the datasets using 'local' URIs. Since the 3.8 release, we abandoned this hi
 
 ### 6.2. Data Set Statistics
 
-* [Dataset Statistics](Datasets.md/DatasetStatistics?v=lcc "Datasets / Dataset Statistics")
+* [Dataset Statistics](http://wiki.dbpedia.org/Datasets/DatasetStatistics?v=lcc "Datasets / Dataset Statistics")
 provides detailed statistics about the DBpedia datasets in 28 languages.
-* [Cross-Language Statistics](Datasets.md/CrossLanguageOverlapStatistics?v=23h "Datasets / Cross Language Overlap Statistics")
+* [Cross-Language Statistics](http://wiki.dbpedia.org/Datasets/CrossLanguageOverlapStatistics?v=23h "Datasets / Cross Language Overlap Statistics")
 provides statistics about the cross-language overlap of instances and property values between these lanuages.
 
 <a name="h434-21"></a>
@@ -403,7 +403,7 @@ provides statistics about the cross-language overlap of instances and property v
 
 <a name="p31398-46"></a>
 
-Each and every dataset from DBpedia is potentially useful for several tasks related to Natural Language Processing (NLP) and Computational Linguistics. We have described in [Datasets/NLP](Datasets.md/NLP?v=yqj "Datasets / NLP") a few examples of how to use these datasets. Moreover, we describe a number of extended datasets that were generated during the creation of DBpedia Spotlight and other NLP-related projects.
+Each and every dataset from DBpedia is potentially useful for several tasks related to Natural Language Processing (NLP) and Computational Linguistics. We have described in [Datasets/NLP](http://wiki.dbpedia.org/Datasets/NLP?v=yqj "Datasets / NLP") a few examples of how to use these datasets. Moreover, we describe a number of extended datasets that were generated during the creation of DBpedia Spotlight and other NLP-related projects.
 
 <a name="h434-23"></a>
 
