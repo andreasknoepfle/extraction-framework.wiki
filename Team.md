@@ -5,7 +5,7 @@
 <a name="p22388-1"></a>
 
 DBpedia is an open community project and highly welcomes new contributors.
-[Learn how to get involved!](Development.md?v=znl "Development")
+[Learn how to get involved!](Development?v=znl "Development")
 
 <a name="h16-2"></a>
 
