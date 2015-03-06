@@ -42,11 +42,11 @@ The English version of the DBpedia knowledge base describes 4.58 million things,
 
 <a name="p25125-6"></a>
 
-In addition, we provide localized versions of DBpedia in 125 languages. All these versions together describe [38.3 million things](Datasets.md2014/DatasetStatistics), out of which 23.8 million are localized descriptions of things that also exist in the English version of DBpedia. The full DBpedia data set features 38 million labels and abstracts in 125 different languages, 25.2 million links to images and 29.8 million links to external web pages; 80.9 million links to Wikipedia categories, and 41.2 million links to YAGO categories. DBpedia is connected with other [Linked Datasets](http://en.wikipedia.org/wiki/Linked_data "Outgoing link (in new window)") by around 50 million RDF links. Altogether the DBpedia 2014 release consists of 3 billion pieces of information (RDF triples) out of which 580 million were extracted from the English edition of Wikipedia, 2.46 billion were extracted from other language editions. Detailed statistics about the DBpedia datasets in 24 popular languages are provided at [Dataset Statistics](Datasets.md2014/DatasetStatistics?v=ow "Datasets 2014 / Dataset Statistics").
+In addition, we provide localized versions of DBpedia in 125 languages. All these versions together describe [38.3 million things](http://wiki.dbpedia.org/Datasets/DatasetStatistics), out of which 23.8 million are localized descriptions of things that also exist in the English version of DBpedia. The full DBpedia data set features 38 million labels and abstracts in 125 different languages, 25.2 million links to images and 29.8 million links to external web pages; 80.9 million links to Wikipedia categories, and 41.2 million links to YAGO categories. DBpedia is connected with other [Linked Datasets](http://en.wikipedia.org/wiki/Linked_data "Outgoing link (in new window)") by around 50 million RDF links. Altogether the DBpedia 2014 release consists of 3 billion pieces of information (RDF triples) out of which 580 million were extracted from the English edition of Wikipedia, 2.46 billion were extracted from other language editions. Detailed statistics about the DBpedia datasets in 24 popular languages are provided at [Dataset Statistics](http://wiki.dbpedia.org/Datasets2014/DatasetStatistics?v=ow "Datasets 2014 / Dataset Statistics").
 
 <a name="p25125-7"></a>
 
-The DBpedia knowledge base has several advantages over existing knowledge bases: it covers many domains; it represents real community agreement; it automatically evolves as Wikipedia changes, and it is truly multilingual. The DBpedia knowledge base allows you to ask quite surprising queries against Wikipedia, for instance &#147;Give me all cities in New Jersey with more than 10,000 inhabitants&#148; or &#147;Give me all Italian musicians from the 18th century&#148;. Altogether, the [use cases](UseCases.md?v=275 "Use Cases") of the DBpedia knowledge base are widespread and range from enterprise knowledge management, over Web search to revolutionizing Wikipedia search.
+The DBpedia knowledge base has several advantages over existing knowledge bases: it covers many domains; it represents real community agreement; it automatically evolves as Wikipedia changes, and it is truly multilingual. The DBpedia knowledge base allows you to ask quite surprising queries against Wikipedia, for instance &#147;Give me all cities in New Jersey with more than 10,000 inhabitants&#148; or &#147;Give me all Italian musicians from the 18th century&#148;. Altogether, the [use cases](UseCases?v=275 "Use Cases") of the DBpedia knowledge base are widespread and range from enterprise knowledge management, over Web search to revolutionizing Wikipedia search.
 
 <a name="h431-2"></a>
 
@@ -68,20 +68,20 @@ The DBpedia knowledge base is served as Linked Data on the Web. As DBpedia defin
 
 This Wiki provides information about the DBpedia community project:
 
-* [Datasets](Datasets.md2014?v=x4h "Datasets 2014") gives an overview about the DBpedia knowledge base.
+* [Datasets](http://wiki.dbpedia.org/Datasets2014?v=x4h "Datasets 2014") gives an overview about the DBpedia knowledge base.
 * [Ontology](http://wiki.dbpedia.org/Ontology2014?v=l4h "Ontology 2014") gives an overview about the DBpedia ontology.
-* [Online Access](OnlineAccess.md?v=whw "Online Access") describes how the data set can be accessed via a SPARQL endpoint and as Linked Data.
-* [Downloads](Downloads.md2014?v=jd3 "Downloads 2014") provides the DBpedia data sets for download.
-* [Interlinking](Interlinking.md?v=18v8 "Interlinking") describes how the DBpedia data set is interlinked with various other datasets on the Web.
-* [Use Cases](UseCases.md?v=275 "Use Cases") lists different use cases for the DBpedia data set.
-* [Extraction Framework](Documentation.md?v=11kh "Documentation") describes the DBpedia information extraction framework.
+* [Online Access](OnlineAccess?v=whw "Online Access") describes how the data set can be accessed via a SPARQL endpoint and as Linked Data.
+* [Downloads](Downloads2014?v=jd3 "Downloads 2014") provides the DBpedia data sets for download.
+* [Interlinking](Interlinking?v=18v8 "Interlinking") describes how the DBpedia data set is interlinked with various other datasets on the Web.
+* [Use Cases](UseCases?v=275 "Use Cases") lists different use cases for the DBpedia data set.
+* [Extraction Framework](Documentation?v=11kh "Documentation") describes the DBpedia information extraction framework.
 * [Data Provision Architecture](http://wiki.dbpedia.org/Architecture?v=14cg "Architecture") paints a picture of the software and protocols used to serve DBpedia on the Web.
-* [Community](Support.md?v=cta "Support") explains how the DBpedia community collaborates and how people can contribute to the DBpedia effort.
+* [Community](Support?v=cta "Support") explains how the DBpedia community collaborates and how people can contribute to the DBpedia effort.
 * [DBpedia Mapping Wiki](http://mappings.dbpedia.org/index.php/Main_Page "Outgoing link (in new window)") containing the mappings used by the DBpedia extraction.
 * [DBpedia Internationalization Effort](http://dbpedia.org/Internationalization "Outgoing link (in new window)") working towards providing multiple language-specific versions of DBpedia.
-* [DBpedia-Live](DBpediaLive.md?v=k62 "DBpedia Live") presents the new DBpedia-Live framework.
+* [DBpedia-Live](DBpediaLive?v=k62 "DBpedia Live") presents the new DBpedia-Live framework.
 * [DBpedia Spotlight](http://spotlight.dbpedia.org "Outgoing link (in new window)") presents the DBpedia Spotlight tool for the semantic annotation of textual content.
-* [Credits](Team.md?v=ane "Team") lists the people and institutions that have contributed to DBpedia so far.
+* [Credits](Team?v=ane "Team") lists the people and institutions that have contributed to DBpedia so far.
 * [Change Log](http://wiki.dbpedia.org/Changelog?v=x0k "Changelog") lists the DBpedia releases and gives an overview about the changes for earch release.
 * [Next steps](http://wiki.dbpedia.org/NextSteps?v=8ld "Next Steps") describes ideas and future plans for the DBpedia project.
 
