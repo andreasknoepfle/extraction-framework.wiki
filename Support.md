@@ -75,7 +75,7 @@ One useful tool for stress-testing the extraction process is the [Random DBpedia
 The DBpedia Extraction framework tries to extract as much information as possible from Wikipedia. However, there are plenty of interesting facts on Wikipedia that are currently not included in DBpedia, for a variety of reasons.
 
 <a name="p15498-13"></a>
-The framework is easily extended and we offer the possibility to do this yourself, increasing the likelihood of your desired data being included in the next DBpedia release.  The setup process and a guide to creating a new extractor can be found on the [Famework documentation](Documentation.md) pages.
+The framework is easily extended and we offer the possibility to do this yourself, increasing the likelihood of your desired data being included in the next DBpedia release.  The setup process and a guide to creating a new extractor can be found on the [Famework documentation](Documentation) pages.
 
 <a name="p15498-14"></a>
 
