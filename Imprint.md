@@ -14,14 +14,14 @@ The community project DBpedia was started and is administered by research groups
 
 <a name="p30088-2"></a>
 
-If you have any questions and need assistance please visit our [support page](Support.md). If you are interested in details or have ideas and suggestions, please visit the [development page](Development.md).
+If you have any questions and need assistance please visit our [support page](Support). If you are interested in details or have ideas and suggestions, please visit the [development page](Development).
 
 <a name="h41-3"></a>
 
 ## Contact
 
 <a name="p30088-3"></a>
-Please note that in most cases, the DBpedia mailing list (see the [support page](Support.md)) is the appropriate place to ask technical questions.
+Please note that in most cases, the DBpedia mailing list (see the [support page](Support)) is the appropriate place to ask technical questions.
 
 
 | Prof. Dr. S&#246;ren Auer | Prof. Dr. Christian Bizer | Kingsley Idehen | Sebastian Hellmann | Dr. Jens Lehmann | 
