@@ -12,19 +12,19 @@ In addition to the RDF version of the data, we also provide a tabular version of
 
 Older Versions:
 
-* [DBpedia 3.9](Downloads.md39?v=2zd "Downloads 39")
-* [DBpedia 3.8](Downloads.md38?v=6c5 "Downloads 38")
-* [DBpedia 3.7](Downloads.md37?v=u9u "Downloads 37")
-* [DBpedia 3.6](Downloads.md36?v=ebv "Downloads 36")
-* [DBpedia 3.5.1](Downloads.md351?v=13ws "Downloads 351")
-* [DBpedia 3.5](Downloads.md35?v=pb8 "Downloads 35")
-* [DBpedia 3.4](Downloads.md34?v=hmc "Downloads 34")
-* [DBpedia 3.3](Downloads.md33?v=sxh "Downloads 33")
-* [DBpedia 3.2](Downloads.md32?v=18x3 "Downloads 32")
-* [DBpedia 3.1](Downloads.md31?v=a41 "Downloads 31")
-* [DBpedia 3.0](Downloads.md30?v=17x1 "Downloads 30")
-* [DBpedia 3.0RC](Downloads.md30RC?v=k04 "Downloads 30 RC")
-* [DBpedia 2.0](Downloads.md20?v=167f "Downloads 20")
+* [DBpedia 3.9](http://wiki.dbpedia.org/Downloads39?v=2zd "Downloads 39")
+* [DBpedia 3.8](http://wiki.dbpedia.org/Downloads38?v=6c5 "Downloads 38")
+* [DBpedia 3.7](http://wiki.dbpedia.org/Downloads37?v=u9u "Downloads 37")
+* [DBpedia 3.6](http://wiki.dbpedia.org/Downloads36?v=ebv "Downloads 36")
+* [DBpedia 3.5.1](http://wiki.dbpedia.org/Downloads351?v=13ws "Downloads 351")
+* [DBpedia 3.5](http://wiki.dbpedia.org/Downloads35?v=pb8 "Downloads 35")
+* [DBpedia 3.4](http://wiki.dbpedia.org/Downloads34?v=hmc "Downloads 34")
+* [DBpedia 3.3](http://wiki.dbpedia.org/Downloads33?v=sxh "Downloads 33")
+* [DBpedia 3.2](http://wiki.dbpedia.org/Downloads32?v=18x3 "Downloads 32")
+* [DBpedia 3.1](http://wiki.dbpedia.org/Downloads31?v=a41 "Downloads 31")
+* [DBpedia 3.0](http://wiki.dbpedia.org/Downloads30?v=17x1 "Downloads 30")
+* [DBpedia 3.0RC](http://wiki.dbpedia.org/Downloads30RC?v=k04 "Downloads 30 RC")
+* [DBpedia 2.0](http://wiki.dbpedia.org/Downloads20?v=167f "Downloads 20")
 
 <a name="p36369-3"></a>
 
@@ -72,7 +72,7 @@ The datasets were extracted from [Wikipedia dumps](http://dumps.wikimedia.org/ "
 <a name="p27028-2"></a>
 
 These datasets contain triples extracted from the respective Wikipedia whose subject and object resource have an equivalent English article.
-[more...](Datasets.md?v=zf#h18-19 "Datasets")
+[more...](Datasets?v=zf#h18-19 "Datasets")
 
 <a name="p27028-3"></a>
 
@@ -97,7 +97,7 @@ _Click on the dataset names to obtain additional information. Click on the quest
 <a name="p39167-2"></a>
 
 These datasets contain triples extracted from the respective Wikipedia, including the ones whose URIs do not have an equivalent English article.
-[more...](Datasets.md?v=zf#h18-19 "Datasets")
+[more...](Datasets?v=zf#h18-19 "Datasets")
 
 <a name="p39167-3"></a>
 
@@ -632,7 +632,7 @@ _Dataset containing the hierarchy of [YAGO](http://www.mpi-inf.mpg.de/yago-naga/
 
 <a name="p27850-2"></a>
 
-DBpedia also includes a number of [NLP Datasets](Datasets.md/NLP?v=yqj "Datasets / NLP") &#8212; datasets specifically targeted at supporting Computational Linguistics and Natural Language Processing (NLP) tasks. Among those, we highlight the Lexicalization Dataset, Topic Signatures, Thematic Concepts and Grammatical Genders.
+DBpedia also includes a number of [NLP Datasets](http://wiki.dbpedia.org/Datasets/NLP?v=yqj "Datasets / NLP") &#8212; datasets specifically targeted at supporting Computational Linguistics and Natural Language Processing (NLP) tasks. Among those, we highlight the Lexicalization Dataset, Topic Signatures, Thematic Concepts and Grammatical Genders.
 
 <a name="p36369-7"></a>
 
