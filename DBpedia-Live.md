@@ -1,7 +1,7 @@
 ## Local Wikipedia mirror of Wikipedia
 To setup a running DBpedia Live instance you need to setup a local Wikipedia mirror. We use the [mwdumper](https://www.mediawiki.org/wiki/Manual:MWDumper) for this job.
 
-First download the following files from the latest [Wikipedia dump](http://dumps.wikimedia.org/)
+First download the following files from the latest [Wikipedia dump](http://dumps.wikimedia.org/) for the language you desire.
 
 1. _pages-articles.xml.bz2_
 1. _imagelinks.sql.gz_
@@ -23,7 +23,7 @@ Edit the _maintenace/tables.sql_ file of your mediawiki installation and append 
 
 Create a MySQL database, e.g. `dbpedia_live`, and load the _tables.sql_ in that database. Then run the following command:
 
-    $ java -jar mwdumper.jar --format=sql:1.5 pages_full.xml.bz2 | mysql -u <username> -p -f --default-character-set=utf8 <databasename>
+    $ java -jar mwdumper.jar --format=sql:1.5 <dump-lang>-pages-articles.xml.bz2 | mysql -u <username> -p -f --default-character-set=utf8 <databasename>
 
 If the import fails due to UTF-8 errors, try to "clean" the XML dump with the following command ` iconv -f utf-8 -t utf-8 -c` (or try a different dump). After a successful import, load the other tables dumps (image, imagelinks, langlinks, templatelinks) into the database.
 
@@ -34,6 +34,8 @@ Since your Wikipedia mirror needs to keep track with the changes made to its sou
     $ cd /var/www/wikipedia/extensions/
     $ git clone http://git.wikimedia.org/git/mediawiki/extensions/OAI.git
 
+In your browser, go to the page [http://localhost/wikipedia/](http://localhost/wikipedia/) (or wherever you installed mediawiki) and configure your copy of wikipedia. Download _LocalSettings.php_ and place it in your wikipedia folder. 
+
 The configuration happens in the _LocalSettings.php_ file (adjust the credentials for the OAI source repository):
 
     require_once("$IP/extensions/OAI/OAIHarvest.php");
@@ -42,8 +44,6 @@ The configuration happens in the _LocalSettings.php_ file (adjust the credential
     require_once("$IP/extensions/OAI/OAIRepo.php");
     $oaiAuth = true;
     $wgDebugLogGroups['oai'] = '<pathToLog>/oai.log';
-
-A preconfigured wiki can be found [here](https://github.com/alexandrutodor/extraction-framework/tree/master/live/scripts/syncwiki/wiki)
 
 #### MySQL part
 
@@ -56,6 +56,8 @@ Import some SQL to your Wikipedia database.
     $ echo "INSERT INTO /*$wgDBprefix*/oaiuser(ou_name, ou_password_hash) VALUES ('dbpedia', md5('<aPasswordForLocalOAI>') );" | mysql dbpedia_live -u root -p
 
 Before we forget it, create a new file _pw.txt_ that contains your `<aPasswordForLocalOAI>`.
+
+Import the previously downloaded files to the database. If you're using phpmyadmin you'll most likely have to edit php.ini to increase the maximum POST size and my.ini to increase the maximum memory available. The [BigDump](http://www.ozerov.de/bigdump/) script can help when importing big files.
 
 You can also use [this shell script](https://gist.github.com/alexandrutodor/6ff00ebf88b5ba67f67c) to load all the relevant files into your database.
 
@@ -158,10 +160,9 @@ You must place the following in you apache website configuration
     ProxyPass        /wikicompany http://localhost:XXXX/wikicompany
     ProxyPassReverse /wikicompany http://localhost:XXXX/wikicompany
 
-### NginX configuration
- ???
-
 ## Virtuoso setup
+
+Install [Virtuoso](https://github.com/openlink/virtuoso-opensource) and configure it as follows, where XX is the ISO 639-1 code of your clone.
 
     DB.DBA.RDF_GRAPH_GROUP_CREATE ('http://XX.dbpedia.org',1);
     DB.DBA.RDF_GRAPH_GROUP_INS ('http://XX.dbpedia.org','http://live.XX.dbpedia.org');
