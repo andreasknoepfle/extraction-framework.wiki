@@ -19,19 +19,19 @@ The DBpedia knowledge base is served as Linked Data on the Web. As DBpedia defin
 
 ## Wiki Contents
 This Wiki provides information about the DBpedia community project:
-<a href="http://wiki.dbpedia.org/Datasets2014">Datasets</a> gives an overview about the DBpedia knowledge base.
-<a href="http://wiki.dbpedia.org/Ontology2014">Ontology</a> gives an overview about the DBpedia ontology.
-<a href="http://wiki.dbpedia.org/OnlineAccess">Online Access</a> describes how the data set can be accessed via a SPARQL endpoint and as Linked Data.
-<a href="http://wiki.dbpedia.org/Downloads2014">Downloads</a> provides the DBpedia data sets for download.
-<a href="http://wiki.dbpedia.org/Interlinking">Interlinking</a> describes how the DBpedia data set is interlinked with various other datasets on the Web.
-<a href="http://wiki.dbpedia.org/UseCases">Use Cases</a> lists different use cases for the DBpedia data set.
-<a href="http://wiki.dbpedia.org/Documentation">Extraction Framework</a> describes the DBpedia information extraction framework.
-<a href="http://wiki.dbpedia.org/Architecture">Data Provision Architecture</a> paints a picture of the software and protocols used to serve DBpedia on the Web.
-<a href="http://wiki.dbpedia.org/Support">Community</a> explains how the DBpedia community collaborates and how people can contribute to the DBpedia effort.
-<a href="http://mappings.dbpedia.org/index.php/Main_Page">DBpedia Mapping Wiki</a> containing the mappings used by the DBpedia extraction.
-<a href="http://dbpedia.org/Internationalization">DBpedia Internationalization Effort</a> working towards providing multiple language-specific versions of DBpedia.
-<a href="http://wiki.dbpedia.org/DBpediaLive">DBpedia-Live</a> presents the new DBpedia-Live framework.
-<a href="http://spotlight.dbpedia.org/">DBpedia Spotlight</a> presents the DBpedia Spotlight tool for the semantic annotation of textual content.
-<a href="http://wiki.dbpedia.org/Team">Credits lists</a> the people and institutions that have contributed to DBpedia so far.
-<a href="http://wiki.dbpedia.org/Changelog">Change Log</a> lists the DBpedia releases and gives an overview about the changes for earch release.
-<a href="http://wiki.dbpedia.org/NextSteps">Next steps</a> describes ideas and future plans for the DBpedia project.
+<a href="http://wiki.dbpedia.org/Datasets2014">Datasets</a> gives an overview about the DBpedia knowledge base.<br/>
+<a href="http://wiki.dbpedia.org/Ontology2014">Ontology</a> gives an overview about the DBpedia ontology.<br/>
+<a href="http://wiki.dbpedia.org/OnlineAccess">Online Access</a> describes how the data set can be accessed via a SPARQL endpoint and as Linked Data.<br/>
+<a href="http://wiki.dbpedia.org/Downloads2014">Downloads</a> provides the DBpedia data sets for download.<br/>
+<a href="http://wiki.dbpedia.org/Interlinking">Interlinking</a> describes how the DBpedia data set is interlinked with various other datasets on the Web.<br/>
+<a href="http://wiki.dbpedia.org/UseCases">Use Cases</a> lists different use cases for the DBpedia data set.<br/>
+<a href="http://wiki.dbpedia.org/Documentation">Extraction Framework</a> describes the DBpedia information extraction framework.<br/>
+<a href="http://wiki.dbpedia.org/Architecture">Data Provision Architecture</a> paints a picture of the software and protocols used to serve DBpedia on the Web.<br/>
+<a href="http://wiki.dbpedia.org/Support">Community</a> explains how the DBpedia community collaborates and how people can contribute to the DBpedia effort.<br/>
+<a href="http://mappings.dbpedia.org/index.php/Main_Page">DBpedia Mapping Wiki</a> containing the mappings used by the DBpedia extraction.<br/>
+<a href="http://dbpedia.org/Internationalization">DBpedia Internationalization Effort</a> working towards providing multiple language-specific versions of DBpedia.<br/>
+<a href="http://wiki.dbpedia.org/DBpediaLive">DBpedia-Live</a> presents the new DBpedia-Live framework.<br/>
+<a href="http://spotlight.dbpedia.org/">DBpedia Spotlight</a> presents the DBpedia Spotlight tool for the semantic annotation of textual content.<br/>
+<a href="http://wiki.dbpedia.org/Team">Credits lists</a> the people and institutions that have contributed to DBpedia so far.<br/>
+<a href="http://wiki.dbpedia.org/Changelog">Change Log</a> lists the DBpedia releases and gives an overview about the changes for earch release.<br/>
+<a href="http://wiki.dbpedia.org/NextSteps">Next steps</a> describes ideas and future plans for the DBpedia project.<br/>
