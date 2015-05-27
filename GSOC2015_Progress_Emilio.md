@@ -1,0 +1,2 @@
+**Warmup Period (until 25th of May)**
+Warm up tickets on GitHub, made an experimental date normalization module using the ANTLR4 bindings for Python and the provided grammar. We decided to abandon this approach and create our own regular expressions directly via Python.
