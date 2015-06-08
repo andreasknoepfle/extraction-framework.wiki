@@ -3,3 +3,6 @@ Warm up tickets on GitHub, made an experimental date normalization module using 
 
 **First Week (25/5 - 31/5)**
 Some ideas about the date normalizer, meeting at FBK with mentor Marco Fossati.
+
+**Second Week (1/6 - 7/6)**
+First prototype of the date normalizer, reviewed crowd annotated gold standard.
