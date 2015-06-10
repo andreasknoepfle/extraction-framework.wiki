@@ -11,6 +11,7 @@ If you are a **developer**:
 * [Development Environment Setup](wiki/Development-Environment-Setup)
 * Some [extraction instructions](wiki/Extraction-Instructions)
 * Use [DBpedia from Maven](wiki/Maven-Instructions)
+* Write you own [new extractor](wiki/New-Extractor)
 * See some tips on [how to join the community](wiki/Joining-the-Community)
 * Read the guide lines of [how to contribute](wiki/Contributing)
 * How to set up your dev environment with [IntelliJ](wiki/Setting-up-IntelliJ-IDEA) or [Eclipse](wiki/Setting-up-eclipse)
