@@ -9,3 +9,6 @@ First prototype of the date normalizer, reviewed crowd annotated gold standard.
 
 **Third Week (8/6 - 14/6)**
 Exams!
+
+**Fourth and Fifht Weeks (15/6 - 28/6)**
+Almost finished and tested the date normalizer as well as the code using it.
