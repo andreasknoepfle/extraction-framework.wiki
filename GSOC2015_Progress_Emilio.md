@@ -12,3 +12,6 @@ Exams!
 
 **Fourth and Fifht Weeks (15/6 - 28/6)**
 Almost finished and tested the date normalizer as well as the code using it.
+
+** Fifth Week (29/6 - 5/7)**
+Final refinements for the mid-term: successfully outputting reified triples and script for transforming the wikipedia dump in sentences about soccer.
