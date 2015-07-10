@@ -17,4 +17,4 @@ Almost finished and tested the date normalizer as well as the code using it.
 Final refinements for the mid-term: successfully outputting reified triples and script for transforming the wikipedia dump in sentences about soccer.
 
 **Sixth Week (6/7 - 12/7)**
-Refactoring and cleaning of the code base
+Refactoring and cleaning of the code base, experiments with the unsupervised classifier. As it turned out it is heavily dependent on the quality of the entities linked by the linker (for example `stagione 2010-2011` was linked to [Serie B](https://it.wikipedia.org/wiki/Serie_B)) and on the mapping between frame elements and ontology types in dbpedia
