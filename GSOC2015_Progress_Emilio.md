@@ -21,3 +21,12 @@ Refactoring and cleaning of the code base, experiments with the unsupervised cla
 
 **Seventh Week (13/7 - 19/7)**
 Script to compute Fleiss's Kappa on the crowdflower results, slowly refactoring the code base 
+
+**Eight Week (20/7 - 26/7)**
+Holidays.
+
+**Ninth Week (27/7 - 2/8)**
+Created rules to run the supervised classifier, thoughts about scoring triples' confidence and implementation of score for unsupervised classification using the entity linking score.
+
+**Tenth Week (3/8 - 9/8)**
+Scoring supervised classification facts and serializing triples' score in a separated dataset
