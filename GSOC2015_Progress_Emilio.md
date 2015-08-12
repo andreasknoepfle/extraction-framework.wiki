@@ -30,3 +30,6 @@ Created rules to run the supervised classifier, thoughts about scoring triples' 
 
 **Tenth Week (3/8 - 9/8)**
 Scoring supervised classification facts and serializing triples' score in a separated dataset, heavy refactoring of the classifier.
+
+**Eleventh Week (10/8 - 16/8)**
+Integrated the mappings to DBPO into the output triples, found some critical bugs which might be responsible for the low frame classification performances.
