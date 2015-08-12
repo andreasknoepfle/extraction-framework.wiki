@@ -29,4 +29,4 @@ Holidays.
 Created rules to run the supervised classifier, thoughts about scoring triples' confidence and implementation of score for unsupervised classification using the entity linking score.
 
 **Tenth Week (3/8 - 9/8)**
-Scoring supervised classification facts and serializing triples' score in a separated dataset
+Scoring supervised classification facts and serializing triples' score in a separated dataset, heavy refactoring of the classifier.
