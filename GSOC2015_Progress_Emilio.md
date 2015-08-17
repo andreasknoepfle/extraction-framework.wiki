@@ -35,3 +35,13 @@ Scoring supervised classification facts and serializing triples' score in a sepa
 Integrated the mappings to DBPO into the output triples, found some critical bugs which might be responsible for the low frame classification performances.
 Fixed the bugs and computed confusion matrix for the classifier. Performances are good, but not exceptional, perhaps due to some problems in how the training set was built wrt to the gold standard
 (i.e. some labels in the gold standard do not appear in the training set)
+
+**Twelfth Week (17/8 - 23/8)**
+As we are using the 'C-SVC' flavour of libsvm I explored the classifier's performances as C varies taking values 0.001, 0.01, 0.1, 1, 10, 100 and 1000.
+
+As for roles, the best performances are obtained using C values near 1 (0.1, 1, 10). Here, most roles keep good precision and recall (0.7 or higher) except for `Agente`, `Premio` and `Perdente` (but, curiously, not `Vincitore`).
+`Perdente` has low recalls (less than 0.25) with all values of C but 1, in which it has 0.45 while its precision is always stable at 0.8. `Agente` and `Premio` always have low (< 0.35) recall while their precision reach a peak at C = 10 (respectively 0.8 and 0.67 precision).
+The confusion matrix shows a lot of activity around these classes and `Competizione` and `O` (i.e. not tagged) which is understandable as they require some semantic understanding of the sentence. For example `Competizione` is often mistaken as `Premio` and, in fact, the distinction is not clear at all (think of `Ha vinto la Champions League`). `Squadra`, `Agente` `Vincitore` and `Perdente` are another example of classes which are frequently misunderstood by the classifier.
+The classifier tends to tag a significant amount of `Competizione`, `Agente` and `O` classes as `Entità` which is understandable considering the scarce and ambiguous training examples tagged as `Entità` (34 out of more than 55000 roles examples in almost 3000 sentences). Two distinct strips can be noticed in the row and column of the `O` role, representing missed tokens or tokens classified by mistake.
+
+Frame classification is very stable with very high precision and recall (more than 0.8) for all classes but `Stato`, having a precision smaller than 0.4; it is often mistaken for `Attività`.
