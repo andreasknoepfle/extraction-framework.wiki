@@ -26,13 +26,13 @@ Script to compute Fleiss's Kappa on the crowdflower results, slowly refactoring 
 Holidays.
 
 **Ninth Week (27/7 - 2/8)**
-Created rules to run the supervised classifier, thoughts about scoring triples' confidence and implementation of score for unsupervised classification using the entity linking score.
+Created makefile rules to run the supervised classifier, thoughts about how to score triples' confidence and implementation of score for unsupervised classification using the entity linking score.
 
 **Tenth Week (3/8 - 9/8)**
 Scoring supervised classification facts and serializing triples' score in a separated dataset, heavy refactoring of the classifier.
 
 **Eleventh Week (10/8 - 16/8)**
-Integrated the mappings to DBPO into the output triples, found some critical bugs which might be responsible for the low frame classification performances.
+Integrated the mappings to DBPO into the output triples, found some critical bugs related to the feature extraction for the SVM which might be responsible for the low frame classification performances.
 Fixed the bugs and computed confusion matrix for the classifier. Performances are good, but not exceptional, perhaps due to some problems in how the training set was built wrt to the gold standard
 (i.e. some labels in the gold standard do not appear in the training set)
 
