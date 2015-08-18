@@ -37,7 +37,7 @@ Fixed the bugs and computed confusion matrix for the classifier. Performances ar
 (i.e. some labels in the gold standard do not appear in the training set)
 
 **Twelfth Week (17/8 - 23/8)**
-As we are using the 'C-SVC' flavour of libsvm I explored the classifier's performances as C varies taking values 0.001, 0.01, 0.1, 1, 10, 100 and 1000.
+As we are using the 'C-SVC' flavour of libsvm I explored the classifier's performances as C varies taking values 0.001, 0.01, 0.1, 1, 10, 100 and 1000 and using a linear kernel.
 
 As for roles, the best performances are obtained using C values near 1 (0.1, 1, 10). Here, most roles keep good precision and recall (0.7 or higher) except for `Agente`, `Premio` and `Perdente` (but, curiously, not `Vincitore`).
 `Perdente` has low recalls (less than 0.25) with all values of C but 1, in which it has 0.45 while its precision is always stable at 0.8. `Agente` and `Premio` always have low (< 0.35) recall while their precision reach a peak at C = 10 (respectively 0.8 and 0.67 precision).
