@@ -37,7 +37,24 @@ Fixed the bugs and computed confusion matrix for the classifier. Performances ar
 (i.e. some labels in the gold standard do not appear in the training set)
 
 **Twelfth Week (17/8 - 23/8)**
-As we are using the 'C-SVC' flavour of libsvm I explored the classifier's performances as C varies taking values 0.001, 0.01, 0.1, 1, 10, 100 and 1000 and using a linear kernel.
+As we are using the 'C-SVC' flavour of libsvm I explored the classifier's performances as the SVM parameters vary. First, I explored how different kernels perform, then I moved on and explore how the best performing kernel reacts to parameter tuning.
+
+The available kernels are polynomial, sigmoid, linear and radial basis and were tried with the default libsvm parameters (degree=3 and coef0=0 using C=1).
+
+|   |   |  Precision | Recall | F1 |
+|---|------|-------|--------|-----|
+| Polynomial | Frames | 0.41 | 0.31 | 0.35 |
+|   | Roles | 0.78 | 0.16 | 0.26 |
+|  Sigmoid | Frames | 0.76 | 0.76 | 0.76 |
+|   | Roles | 0.7 | 0.62 | 0.66 |
+| Linear  | Frames | 0.8 | 0.79 | 0.8 |
+|   | Roles | 0.78 | 0.68 | 0.73 |
+| RBF  | Frames | 0.76 | 0.76 | 0.76 |
+|   | Roles | 0.7 | 0.62 | 0.66 |
+
+By far the worst performing kernel is the Polynomial kernel. It did not recognize any role and it obtained these modest performances thanks to the automatically annotated numerical FEs; this might suggest that the default parameters were unsuitable for this task. Other kernels have fairly good performances overall with the sigmoid and RBF ones showing very similar results, only differing by a couple of instances. The best performances overall are obtained by the linear kernel both in terms of precision and recall, both on frames and on roles, therefore this will be used throughout the rest of this work.
+
+Next, the performances of the linear kernel are investigated as C varies taking values 0.001, 0.01, 0.1, 1, 10, 100 and 1000.
 
 As for roles, the best performances are obtained using C values near 1 (0.1, 1, 10). Here, most roles keep good precision and recall (0.7 or higher) except for `Agente`, `Premio` and `Perdente` (but, curiously, not `Vincitore`).
 `Perdente` has low recalls (less than 0.25) with all values of C but 1, in which it has 0.45 while its precision is always stable at 0.8. `Agente` and `Premio` always have low (< 0.35) recall while their precision reach a peak at C = 10 (respectively 0.8 and 0.67 precision).
