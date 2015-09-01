@@ -115,12 +115,12 @@ When the above link is 100% complete, we will remove this section.
 
 The framework is undergoing a lot of refactoring, and the following sections are not 100% correct. For now, you should use the 'dump' branch for bump-based extraction.
 
-`$ git clone git://github.com/dbpedia/extraction-framework.git`
-`$ cd extraction-framework`
-`$ mvn clean install`
-`$ cd dump`
-`$ ../run download config=download.properties.file`
-`$ ../run extraction extraction.properties.file`
+    $ git clone git://github.com/dbpedia/extraction-framework.git
+    $ cd extraction-framework
+    $ mvn clean install
+    $ cd dump
+    $ ../run download config=download.properties.file
+    $ ../run extraction extraction.properties.file
 
 <a name="p27582-14"></a>
 
@@ -224,4 +224,3 @@ The extraction server is started by running `mvn scala:run` from the directory `
 <a name="p27582-27"></a>
 
 A browser window should open in which you can specify the language and the URI that you would like to extract.
-
