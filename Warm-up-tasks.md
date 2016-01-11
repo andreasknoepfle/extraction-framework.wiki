@@ -1,4 +1,3 @@
-(Copied from spotlight, adapt)
 
 If you are going to develop with the DBpedia team, it is important that you do the "everybody should do" tasks. It will be nice to look for tasks in our [**issue tracker**](https://github.com/dbpedia/extraction-framework/issues/), assign yourself, if nobody already is, and start discussing/working on the issue.
 
@@ -6,8 +5,13 @@ If you are going to develop with the DBpedia team, it is important that you do t
 
 ## Everybody should do 
 
+### Read about DBpedia
+Please skim through our latest publication: http://svn.aksw.org/papers/2013/SWJ_DBpedia/public.pdf
+It describes the general DBpedia architecture and once you read it you will get familiar with all the DBpedia terms.
+
 ### Documentation
-The best warm up task is to polish the user documentation. Read it up, ask questions, add the answers to these questions to the documentation so that the next guy doesn't have to ask them. We are slowly moving our documentation from [the old wiki](http://wiki.dbpedia.org/) to the [new wiki on Github](https://github.com/dbpedia/extraction-framework/wiki). Please get the content from there, put in a new page here, save. Go back there, delete the old content and only leave a link to the new page here. Then polish the content here to contain what you looked for, didn't find and had to figure out by yourself. Fix typos (we type fast!), rephrase confusing sentences.
+The best warm up task is to polish the user documentation. Read it up, ask questions, add the answers to these questions to the documentation so that the next guy doesn't have to ask them. Polish the content here to contain what you looked for, didn't find and had to figure out by yourself. Fix typos (we type fast!), rephrase confusing sentences.
+https://github.com/dbpedia/extraction-framework/wiki
 
 ### Build from source
 Download the [latest code](https://github.com/dbpedia/extraction-framework), build and try to run the software. Add to the documentation any error messages that you may find, or any information that we may have forgotten to add. Try first to run the server with files offered for download, instead of running the indexing process from scratch, because that can take a while.
