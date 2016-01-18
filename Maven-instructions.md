@@ -1,4 +1,4 @@
-In order to use RDFUnit from Maven you can use the following in your pom.xml
+In order to use DBpedia from Maven you can use the following in your pom.xml
 
     <dependencies>
       ...
