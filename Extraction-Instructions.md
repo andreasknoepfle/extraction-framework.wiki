@@ -17,7 +17,7 @@ In the root directory run the following commands
 
 For _download-config-file_ & _extract-config-file_ you can either re-use existing files from the repository or adapt them to your needs.
 
-Before running the existing config files, open the config file with a editor and modify according to your environment. 
+Before running the existing config files, open the config file with a editor and modify according to your environment. Make sure you **have the `base-dir` and `languages` options aligned** between the download and extraction configuration files
 
 For fine-grained serialization options you can [read this page](Serialization-format-properties).
 
