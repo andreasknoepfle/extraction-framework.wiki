@@ -1,4 +1,4 @@
-In order to use DBpedia from Maven you can use the following in your pom.xml
+DBpedia is now [available in maven central](http://search.maven.org/#search%7Cga%7C1%7Cdbpedia) and you can include it in your project like this:
 
     <dependencies>
       ...
@@ -9,6 +9,9 @@ In order to use DBpedia from Maven you can use the following in your pom.xml
       </dependency>
       ...
     </dependencies>
+
+For versions prior to 3.9 you need to include the following repositories
+
     <repositories>
       ...
       <repository>
@@ -24,8 +27,5 @@ In order to use DBpedia from Maven you can use the following in your pom.xml
      ...   
     </repositories>
 
-For `artifact` you can use any of `core, dump, server, live, wiktionary`
-and for `version` any of `3.7, 3.8, 3.9`
 
-We do not support snapshots at the moment but we plan in the near future. For the latest code you can use our github repo (but note that it might be unstable)
 
