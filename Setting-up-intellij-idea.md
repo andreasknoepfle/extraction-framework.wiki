@@ -1,4 +1,4 @@
-For developing DBpedia extraction-framework on Ubuntu. (The guide below was created using version 12.0 of IDEA.)
+For developing DBpedia extraction-framework on Ubuntu. (The guide below was created using version 15.0 of IDEA.)
 
 ## Download IDEA
 1. From http://www.jetbrains.com/idea/download/index.html download the Community version available for Ubuntu(Linux).
@@ -59,5 +59,11 @@ Please select project SDK:
 * click OK
 
 *  Save this configuration ,  select it when running  run or Debug from the interface next time (next to the run green button above).
+
+* Make sure you update your paths inside your configuration files, for example, in `download.minimal.properties`, replace `base-dir` by your target folder. This step is mandatory in order to avoid errors when running the project.
+
+* Another step to avoid missing mapping file errors is to download those missing files. You can get them this way (in your `extraction-framework` path):
+    1. cd core
+    2. ../run download-mappings
 
 You are good to go
