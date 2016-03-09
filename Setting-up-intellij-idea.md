@@ -60,12 +60,27 @@ Please select project SDK:
 
 *  Save this configuration ,  select it when running  run or Debug from the interface next time (next to the run green button above).
 
+## Avoiding missing file errors
+
 * Make sure you update your paths inside your configuration files, for example, in `download.minimal.properties`, replace `base-dir` by your target folder. This step is mandatory in order to avoid errors when running the project.
 
 * Another step to avoid missing mapping file errors is to download those missing files. You can get them following these steps (in your `extraction-framework` path):
 ```
 1. cd core
 2. ../run download-mappings
+```
+* Also, you could try limiting the languages to one only e.g. `en` instead of `@mappings` in your language configuration file:
+```
+# List of languages, e.g. 'en,de,fr' or '@mappings'
+languages=@mappings
+```
+* Or change the `mappingsDir` to something that does not exists to force downloading from the server:
+```
+# ontology file. if it doesn't exist, load from server
+ontologyFile=../doesnotexists/ontology.xml
+
+# mappings dir. if it doesn't exist, load from server
+mappingsDir=../doesnotexists/mappings
 ```
 
 Now, you are good to go!
