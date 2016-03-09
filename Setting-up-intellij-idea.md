@@ -67,4 +67,5 @@ Please select project SDK:
 1. cd core
 2. ../run download-mappings
 ```
-You are good to go
+
+Now, you are good to go!
