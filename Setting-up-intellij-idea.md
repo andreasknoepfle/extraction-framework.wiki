@@ -62,8 +62,9 @@ Please select project SDK:
 
 * Make sure you update your paths inside your configuration files, for example, in `download.minimal.properties`, replace `base-dir` by your target folder. This step is mandatory in order to avoid errors when running the project.
 
-* Another step to avoid missing mapping file errors is to download those missing files. You can get them this way (in your `extraction-framework` path):
-    1. cd core
-    2. ../run download-mappings
-
+* Another step to avoid missing mapping file errors is to download those missing files. You can get them following these steps (in your `extraction-framework` path):
+```
+1. cd core
+2. ../run download-mappings
+```
 You are good to go
