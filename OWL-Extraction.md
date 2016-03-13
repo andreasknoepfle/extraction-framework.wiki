@@ -17,7 +17,7 @@ Download the Ontology as usual with the `OntologyDownloader` class
 
 ## Download OWL Mappings:
 Download the Mappings as OWL files:
-  - class: org.dbpedia.extraction.owlmappingsMappingsOwlDownloader
+  - class: org.dbpedia.extraction.owlmappings.MappingsOwlDownloader
   - arguments: owlmappings ontology.owl 
   - module: core
   - working directory: path-to-your-extraction-framework/extraction-framework/
